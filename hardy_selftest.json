@@ -1,0 +1,104 @@
+{
+  "version": "hardy-1.0.0",
+  "status": "PASS",
+  "trials": 500,
+  "seed": 20261201,
+  "sat_models": 5982,
+  "rup_proofs": 377,
+  "rejected": 138,
+  "structural": 2,
+  "envelopes": 3,
+  "integration_checks": [
+    {
+      "name": "ProofBridge parity cycle 400 variables UNSAT",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "UNSAT",
+      "format": "xor-contradiction-v1",
+      "binding": "normalized-input-sha256"
+    },
+    {
+      "name": "ProofBridge parity cycle 400 variables SAT",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "SAT",
+      "format": "model",
+      "binding": "normalized-input-sha256"
+    },
+    {
+      "name": "ProofBridge PHP(32,31)",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "UNSAT",
+      "format": "hall-v1",
+      "binding": "normalized-input-sha256"
+    },
+    {
+      "name": "ProofBridge tampered digest",
+      "expected_verified": false,
+      "version": "hardy-1.0.0",
+      "verified": false,
+      "reason": "input digest mismatch",
+      "verdict": "UNSAT",
+      "format": "hall-v1",
+      "binding": "normalized-input-sha256"
+    },
+    {
+      "name": "Orchestra UNSAT envelope",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "UNSAT",
+      "format": "rup-v1",
+      "binding": "exact-input-sha256"
+    },
+    {
+      "name": "Orchestra reordered envelope",
+      "expected_verified": false,
+      "version": "hardy-1.0.0",
+      "verified": false,
+      "reason": "input digest mismatch",
+      "verdict": "UNSAT",
+      "format": "rup-v1",
+      "binding": "exact-input-sha256"
+    },
+    {
+      "name": "Cultivator SAT envelope",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "SAT",
+      "format": "model",
+      "binding": "normalized-input-sha256"
+    },
+    {
+      "name": "contradiction_proof.json",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "UNSAT",
+      "format": "rup-v1",
+      "binding": "direct-evidence"
+    },
+    {
+      "name": "example_php_16_15_proof.json",
+      "expected_verified": true,
+      "version": "hardy-1.0.0",
+      "verified": true,
+      "reason": "mathematical evidence accepted",
+      "verdict": "UNSAT",
+      "format": "hall-v1",
+      "binding": "normalized-input-sha256"
+    }
+  ],
+  "source_sha256": "09a2511fff7343a692d6830f58130e64f3495664b44a3f9753bb257e49ed78b7"
+}
