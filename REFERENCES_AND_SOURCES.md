@@ -1,0 +1,144 @@
+# CornfieldLabs Collatz Omega XXI — References and Sources
+
+Robert W. Jones | CornfieldLabs LLC | December 2026
+
+The following bibliography consolidates references cited in the historical Collatz research notes. External results retain their original authorship. The historical notes are preserved unchanged; no comprehensive priority search or independent mathematical re-audit is claimed.
+
+## Mathematical literature and background
+
+1. I. Krasikov and J. C. Lagarias, *Bounds for the 3x+1 Problem Using Difference Inequalities*, Acta Arithmetica 109 (2003), 237–258. https://arxiv.org/abs/math/0205002 ; https://websites.umich.edu/lagarias/doc/krasikov.pdf . Fixed-target inverse population lower bound; used by modules 18–21.
+2. Terence Tao, *Almost all orbits of the Collatz map attain almost bounded values*, Forum of Mathematics, Pi 10 (2022), e12. https://doi.org/10.1017/fmp.2022.8 ; https://arxiv.org/abs/1909.03562 . Valuation cylinders, Syracuse offsets and almost-all behavior; not a universal proof.
+3. Kenneth M. Monks, *The sufficiency of arithmetic progressions for the 3x+1 conjecture*, Proceedings of the American Mathematical Society 134 (2006), 2861–2872. https://monks.scranton.edu/content/pubs/SufficiencyRev4.pdf . Related to module 18. Bibliographic correction: the historical module 18 README misidentifies the author initials and journal; its bytes remain unchanged.
+4. David Barina, *Improved verification limit for the convergence of the Collatz conjecture* (2025). https://doi.org/10.1007/s11227-025-07337-0 . External numerical verification context, not reproduced in this bundle.
+5. Jean Berstel, *The origins of combinatorics on words* (2007). https://igm.univ-mlv.fr/~berstel/Articles/2007Origins.pdf . Word complexity background.
+6. Polson and Sokolov, *On the Collatz Conjecture: Martingales, Momentum and Continued Fractions*. https://vsokolov.org/books/collatz/results.html . Reference-model martingales; not a pointwise integer-orbit theorem.
+7. J. C. Lagarias, *The 3x+1 problem and its generalizations*, American Mathematical Monthly 92 (1985), 3–23. Background for parity-vector methods.
+8. Wolfram MathWorld, *Collatz Stopping Time*. https://mathworld.wolfram.com/CollatzStoppingTime.html . Background definitions.
+9. Research Station, *A subspace criterion and factor-complexity barrier for Collatz parity words*. https://rstation.ai/r/collatz/posts/6 . Historical related discussion, not a proof dependency.
+10. Research Station, *Closed-Form Rearrangement Brackets, Dual Simplex Extrema, Stern–Brocot Parent Determinants, and Single-Transposition Exclusions for Collatz Cycles*. https://rstation.ai/problems/collatz/papers/4 . Historical related discussion, not a proof dependency.
+
+## Original source lineage and reproducibility
+
+The original 20-module Final Harvest archive and the subsequent Critical Mass Extinction archive are the source of the 85 historical files embedded in this distribution. Agent GI (including GI 13 extensions) and the Ramanujan Protocol are preserved as supporting sources, not counted among the 21 Collatz architectures. The full Ramanujan SAT workflow requires additional non-Collatz engines not included here; its ledger utilities are included and used by the Collatz modules.
+
+Historical source archive names:
+- CornfieldLabs_Collatz_Omega_XX_The_Final_Harvest_Bundle.zip
+- CornfieldLabs_Collatz_Critical_Mass_Extinction_Bundle.zip
+
+### Architecture index (development order)
+
+1. `CornfieldLabs_Collatz_Omega.py` — `README_COLLATZ_OMEGA.md`
+2. `CornfieldLabs_Collatz_Persistent_Descent.py` — `README_COLLATZ_PERSISTENT_DESCENT.md`
+3. `CornfieldLabs_Collatz_Collective_Convergence.py` — `README_COLLATZ_COLLECTIVE_CONVERGENCE.md`
+4. `CornfieldLabs_Collatz_Recursive_Closure.py` — `README_COLLATZ_RECURSIVE_CLOSURE.md`
+5. `CornfieldLabs_Collatz_Arithmetic_Extinction.py` — `README_COLLATZ_ARITHMETIC_EXTINCTION.md`
+6. `CornfieldLabs_Collatz_Arithmetic_Rigidity.py` — `README_COLLATZ_ARITHMETIC_RIGIDITY.md`
+7. `CornfieldLabs_Collatz_Spectral_Equilibrium.py` — `README_COLLATZ_SPECTRAL_EQUILIBRIUM.md`
+8. `CornfieldLabs_Collatz_Spectral_Carry_Closure.py` — `README_COLLATZ_SPECTRAL_CARRY_CLOSURE.md`
+9. `CornfieldLabs_Collatz_Binary_Extinction.py` — `README_COLLATZ_BINARY_EXTINCTION.md`
+10. `CornfieldLabs_Collatz_Complexity_Contraction.py` — `README_COLLATZ_COMPLEXITY_CONTRACTION.md`
+11. `CornfieldLabs_Collatz_Spectral_Discrepancy.py` — `README_COLLATZ_SPECTRAL_DISCREPANCY.md`
+12. `CornfieldLabs_Collatz_Arithmetic_Transport.py` — `README_COLLATZ_ARITHMETIC_TRANSPORT.md`
+13. `CornfieldLabs_Collatz_Singularity_Exclusion.py` — `README_COLLATZ_SINGULARITY_EXCLUSION.md`
+14. `CornfieldLabs_Collatz_Dual_Arithmetic_Closure.py` — `README_COLLATZ_DUAL_ARITHMETIC_CLOSURE.md`
+15. `CornfieldLabs_Collatz_Adaptive_Equilibrium.py` — `README_COLLATZ_ADAPTIVE_EQUILIBRIUM.md`
+16. `CornfieldLabs_Collatz_Spectral_Memory_Collapse.py` — `README_COLLATZ_SPECTRAL_MEMORY_COLLAPSE.md`
+17. `CornfieldLabs_Collatz_Arithmetic_Burst_Extinction.py` — `README_COLLATZ_ARITHMETIC_BURST_EXTINCTION.md`
+18. `CornfieldLabs_Collatz_Inverse_Basin_Completion.py` — `README_COLLATZ_INVERSE_BASIN_COMPLETION.md`
+19. `CornfieldLabs_Collatz_Population_Collapse.py` — `README_COLLATZ_POPULATION_COLLAPSE.md`
+20. `CornfieldLabs_Collatz_Final_Harvest.py` — `README_COLLATZ_FINAL_HARVEST.md`
+21. `CornfieldLabs_Collatz_Critical_Mass_Extinction.py` — `README_COLLATZ_CRITICAL_MASS_EXTINCTION.md`
+
+### SHA-256 of original source, evidence and documentation files
+
+```text
+7d46b606eb47264332bc2121afb3b1bcc7ae2eef602531a38e41882965c96966  COLLATZ_ADAPTIVE_EVIDENCE.json
+a33e56ae4aa1001c3fb208c04bca16862edfe2f228b01f8df817c0d52b66719a  COLLATZ_ADAPTIVE_RESULTS.txt
+7dd79056adc8cf2943b29ad682e9c47cf2ba40d7fdd88f1670ee4c0f35a59c91  COLLATZ_BASIN_EVIDENCE.json
+e0ad029b65977d8226657abd3d229af60a261ddcf49b85c245b0f64737540d3e  COLLATZ_BASIN_RESULTS.txt
+ce7c1402904036d545edced1825eecd7763f5e3e0d462f3949a552f6cd5034c6  COLLATZ_BURST_EVIDENCE.json
+9469fb3597ed29c1936d8a7041290868ba6488d10620cd7d9177f60491d7f04c  COLLATZ_BURST_RESULTS.txt
+1f3055e26cb228596c157246037e4f634297991b478d0cdce184d9d269a88202  COLLATZ_CARRY_EVIDENCE.json
+4e0eecb55e358fbfe710f74d5b2a3bb1527c0a6c4bfc91ddff8304f27fb337b8  COLLATZ_CARRY_RESULTS.txt
+9e17f367695fb839f3ad086bfda9a3632cc902b1a6c0c145e78d96ff768cf113  COLLATZ_CHI_EVIDENCE.json
+ca0998269023a7c27600b0a0f59abf4e750131d3873c96f85012b47ccc9c60d6  COLLATZ_CHI_RESULTS.txt
+c944de36c670770122ee2775173456cd4b51bc8ba7537308cb66788f3432c20e  COLLATZ_COLLECTIVE_EVIDENCE.json
+3bc41d9820216bb2580f4a4a4faec80de3ef419a4bfc2431ddc6d1237f98332f  COLLATZ_COLLECTIVE_RESULTS.txt
+7a002f751081072eca3a74e807a263b1ce4e2c9d6658f4b7e05efc9694dd3ac0  COLLATZ_CRITICAL_MASS_EVIDENCE.json
+d60a703e1aa8b0acbf1c56f0a89912a07946d5341dc6b0f6e90cafd874a9405e  COLLATZ_CRITICAL_MASS_RESULTS.txt
+340b2b1512eab4d0ceba856964f6c0783afcd32ee696b8e84dcf03ce0379fdbe  COLLATZ_DUAL_EVIDENCE.json
+1a7669d3faa5676425ba4984d38afb4fcf33591c2c5f72841c1cce353cd31f14  COLLATZ_DUAL_RESULTS.txt
+4f2724542f5583713e0a14b6bc6149e8c5dca9a4fb2522445e025761f0a3dcc6  COLLATZ_EXTINCTION_DELTA_EVIDENCE.json
+02eeaf05a65da40a36552b95a73e2c6736bfe33299146ce651c6ce9eecbac1d9  COLLATZ_FINAL_HARVEST_EVIDENCE.json
+6a715b082c1d0952bee3f91170e09117c4aacbf85bca1ab79482ff6f85cc5988  COLLATZ_FINAL_HARVEST_RESULTS.txt
+ebb52930cb0e3636276d48169b49b8d2ba03f534a1f8c1e5633cceb2280e9330  COLLATZ_INFINITY_EVIDENCE.json
+9ab62788dcd35d9ed98c591b06e2ed8034e744562448962aa96ccf798a7655a2  COLLATZ_INFINITY_RESULTS.txt
+f63ea29112aace1434860fa96b3a0d9cb63a2dd4a4712111717870e3341bd54a  COLLATZ_MEMORY_COLLAPSE_EVIDENCE.json
+608c0d8654d3029b579c3ba094d6cc0ff46f9b78938c2f03b4493737eb366658  COLLATZ_MEMORY_COLLAPSE_RESULTS.txt
+ce35b4a5d68f588a52c410ca35f543a4dd7346722a0113732ab819efd1d8accc  COLLATZ_OMEGA_EVIDENCE.json
+9cf480ecd7e03c0dfcf07c778c2420a9184a4bf253ecd394db94ce02ee6b5155  COLLATZ_OMEGA_RESULTS.txt
+74a8fc812b3b933f5e1b456cd25b9e35bc109e9c7c845d46f5ec9376a6aa32a8  COLLATZ_PERSISTENT_EVIDENCE.json
+fe806c439effebae33eb78c987f6981ad5f4e1e8b79462a95bd149f912b3a52e  COLLATZ_PERSISTENT_RESULTS.txt
+9c918c63503224c50da556365af75cb1b014a6bb4e97f568eb7ce59af0b94c42  COLLATZ_POPULATION_EVIDENCE.json
+bd4de4ea17f105a9720a613e988e1d823f0bfd7bb81b473c1fc36e20e617ff9f  COLLATZ_POPULATION_RESULTS.txt
+dc1eb6e88dd9d7da26d266d54c59513cfdeb056d9c28242808a172e9e4ef20de  COLLATZ_PSI_EVIDENCE.json
+e3496f0252150f7a65bdc7f6150ea22f90e312df2daec36b527b51e9370a4c3d  COLLATZ_PSI_RESULTS.txt
+d0db73956b3fdbb6bc9b1f267a79d4f5cbc715a192f5b3cb058c06e4f0814621  COLLATZ_RECURSIVE_RESULTS.json
+957a476aca043ab113afa7c3be11bb6de4934206199dcc670cb0038724dca7f2  COLLATZ_RIGIDITY_EVIDENCE.json
+6d90005f44aedd109968ccd2e2f517bd9b9d6a94bc1666a9ae15a6050c873760  COLLATZ_SPECTRAL_EQUILIBRIUM_EVIDENCE.json
+0f56dca9dc1ebc52f5a70925120fbc32f8af3c0a7e4b4aa799855adf7aa0afd5  COLLATZ_SPECTRAL_EQUILIBRIUM_RESULTS.txt
+ce4520792ddc2d160e3c67d99e33a267f04fb74e4058245a241a8b14dfe12460  COLLATZ_THETA_EVIDENCE.json
+ad15e55ca70311100d6c63e90f5f1e04aff68b2c44b6e9b94cc3cb8c691a6583  COLLATZ_THETA_RESULTS.txt
+efefc310a9dcbe610b7ef12968fe621b7585a5da74e60adaa4e7cf606def7c66  COLLATZ_Z_EVIDENCE.json
+28d918dc7d91151520471c8245f0c37fddc522d4396eddc737dc9b20692a452a  COLLATZ_Z_RESULTS.txt
+43548aeb8e79850c5edab7458a37812d25e2a02ee02df077424798f5bb9f888b  CornfieldLabs_Collatz_Adaptive_Equilibrium.py
+14b1d1db4df9b2db980ab38be3982079d6fb0c4df7edf5c183719dc31fc7cd24  CornfieldLabs_Collatz_Arithmetic_Burst_Extinction.py
+26e420ef0f86447a4541f517a94a018819b95b53ae3b32bc008717b1f56dbcf9  CornfieldLabs_Collatz_Arithmetic_Extinction.py
+ef26abeb9a9985ecd2b10edf58c604554ececdbe2add7dac5d717a627f33e854  CornfieldLabs_Collatz_Arithmetic_Rigidity.py
+38f6dbc3e7cf36bc73451c1eb0e55130a6f7401cee20b045a0d776180ed8330e  CornfieldLabs_Collatz_Arithmetic_Transport.py
+b28c490e554262c4bd68e2aa0f5cc92e62d0da99e47cd1ebf15497ed0a39c47b  CornfieldLabs_Collatz_Binary_Extinction.py
+1e0f2535f108c8e3a10545aa02e251656127d6290e6b83d26358703c92f6f329  CornfieldLabs_Collatz_Collective_Convergence.py
+833fdd41db0dad3c61e1fc0aceade22d9c6bb2d9113a8ac9d8b2739851ea5380  CornfieldLabs_Collatz_Complexity_Contraction.py
+d84c96f83e66ea4045b6c1e0eb58561d0b8d3a86a0b0cc86708e0805bd472658  CornfieldLabs_Collatz_Critical_Mass_Extinction.py
+eb3f59e03be7d48ef490a747b4ef175427f80f4464cb797fff9c1f875ed93cc6  CornfieldLabs_Collatz_Dual_Arithmetic_Closure.py
+592d33828f82bbde373b10dc9f420e7cdf6166284c76187be252fcb963590850  CornfieldLabs_Collatz_Final_Harvest.py
+c9085a17ea9286d35198696afb267c2563f297236d64ee280eaad12606bcd8eb  CornfieldLabs_Collatz_Inverse_Basin_Completion.py
+7b6e582d503c4763bffdecf056bd33b892f8a41f233ae86273115a43d0754ebe  CornfieldLabs_Collatz_Omega.py
+929394d79caf76652a9c2f5898ba88416ce021d0a37f3ec9064fe217276ebdcc  CornfieldLabs_Collatz_Persistent_Descent.py
+3f925beb5b6cc0c7c5197066d9e65b9443fe542ef047d5cca8875bc8024c5232  CornfieldLabs_Collatz_Population_Collapse.py
+f26d3b8b37a9e75285a1e152d6a669f900f52b1e0233d13a905fb20581725899  CornfieldLabs_Collatz_Recursive_Closure.py
+7ff560950dc8eff3692fd843bd0a1e02b2bf59c973de44b84efc1c51cc96e29b  CornfieldLabs_Collatz_Singularity_Exclusion.py
+571d84fbea440bfc92ad2db942e7ab9d8d2a544d88a22c2151062188b5510029  CornfieldLabs_Collatz_Spectral_Carry_Closure.py
+7c5bc9f0f536efbc132662bf1efd6f419a41cc3acbfbef027175ca9c5e902d71  CornfieldLabs_Collatz_Spectral_Discrepancy.py
+68d0590146c017f141b42d6ecd6fef222c24f7f7682e65e5cdcd68ea7ff13535  CornfieldLabs_Collatz_Spectral_Equilibrium.py
+9ff1d47ef2b8a637e7e08e48863ec190d54c6ec2590f44eeb6cfb0dd57fe311d  CornfieldLabs_Collatz_Spectral_Memory_Collapse.py
+c7b4ab96aec44b17946a09d80f23a3cb2a4a85e7689daee8babdc1c901ee9629  CornfieldLabs_Ramanujan_Protocol.py
+695724ee461b4f2e864e37dc49e5afc4fdb50684c0a8515124ab4761e2129870  README_COLLATZ_ADAPTIVE_EQUILIBRIUM.md
+a542ebafc3721225dda3bd9f014f4c58acaf78ec8e0b939b1a1c96308a444228  README_COLLATZ_ARITHMETIC_BURST_EXTINCTION.md
+8a14e76ef92b7c23bb04fed9f12949f5a31e117f88eef59b8e2206bc2b813db4  README_COLLATZ_ARITHMETIC_EXTINCTION.md
+b99ef10d2fc3deaff1af139d46054a244baf5dc99595f3753e5ed157b9583a9a  README_COLLATZ_ARITHMETIC_RIGIDITY.md
+5888f2ae7517ccedcf0dbe662458cfc174d99c29605ce3ee9450d9ba48defdd0  README_COLLATZ_ARITHMETIC_TRANSPORT.md
+bc4813bc1ea641d074dc8407c941cf47a21d7a859353ef2379d39e39bf7fa924  README_COLLATZ_BINARY_EXTINCTION.md
+3ef46c12cec7c4c412beeab1d49a7d739a5afc86a73150b0f325ccf98f84f017  README_COLLATZ_COLLECTIVE_CONVERGENCE.md
+bf60ff5d2554cb109e2b803f8c93768c7e738e8bc856af3ac547860ec700387c  README_COLLATZ_COMPLEXITY_CONTRACTION.md
+72ab7843b84b32ae3467463f7ac0106003fef935753abc69bf0f773b4f407f84  README_COLLATZ_CRITICAL_MASS_EXTINCTION.md
+da5a75ba622afaa1e8c7a32c87de0c373cdaaebe960362128bd20bb266e33157  README_COLLATZ_DUAL_ARITHMETIC_CLOSURE.md
+fc5bd032329e9d224aaad850bdcc9f0becb0aa370bf04715b710f9616571dfb5  README_COLLATZ_FINAL_HARVEST.md
+5975370e9f415ed453a8a65e6886ab88fe84a8956d35155ab4400bc7fb0d5620  README_COLLATZ_INVERSE_BASIN_COMPLETION.md
+134829a6034708d70ece6875ebb3d210a22d86b971d54270fd0fbd880bd623f7  README_COLLATZ_OMEGA.md
+5fc438fcfce4bd157a81d69ce7ed405f644290b877123676275abe723f077ed1  README_COLLATZ_PERSISTENT_DESCENT.md
+7d886b9e8d796d44a9e4980d2c9d95f2bd21f8b9b24d34af2690b4fa82b65917  README_COLLATZ_POPULATION_COLLAPSE.md
+090711a0f16f21c96fd46e6f9d405c5a9f7a29a5b477811a0624a5de90de4d3b  README_COLLATZ_RECURSIVE_CLOSURE.md
+72e58a3b5ba3251bea8ab0d8589aec912475d737bee62b12ef24b9d0edb8b766  README_COLLATZ_SINGULARITY_EXCLUSION.md
+7906c1d3041b5c6e55f55bebe1bd16bb197574676a92ac69b546e07a5bc69876  README_COLLATZ_SPECTRAL_CARRY_CLOSURE.md
+e1ea7aed356fd395dd99233060f987074216bd28a8e5f1a59e582e3eb669e990  README_COLLATZ_SPECTRAL_DISCREPANCY.md
+83ee7c935d2eb62d01838d63ed268f30959b173ed9908554fe7a892ed5800f71  README_COLLATZ_SPECTRAL_EQUILIBRIUM.md
+9a95a9aa60ca1af2333ea9191c017a98c16f67335b505cbca7b1b68c71443aa4  README_COLLATZ_SPECTRAL_MEMORY_COLLAPSE.md
+d27a5eb1e6ce177bcdab1807fb70ca68a733eb82657d8137883db8e1187ac0ce  agent_gi_conjecture_generator.py
+21e0fbdc06e7c5175587967c7a520d50c7d884551a1212020a4e4cb77486d0ca  critical_mass_replay.log
+ae2e9e5016aeaad36c3fe0c2f2f15bae5ee322e8c0c187f4a58ad3c506df90b0  final_harvest_replay.log
+```
+
+## Research status
+
+OPEN. The independent summable upper bound for the complete infinite survivor population remains unproved. The final module bounds a specified high-early-excursion subset only. Finite experiments, deterministic replay and hash integrity must not be interpreted as a universal proof.
