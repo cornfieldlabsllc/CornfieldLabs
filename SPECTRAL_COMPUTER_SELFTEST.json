@@ -1,0 +1,64 @@
+{
+  "external_core_and_hardy": true,
+  "geometric_twin_trials": 1000,
+  "ideal_analog_trials": 1000,
+  "max_ideal_analog_error": 0.0004968457976339824,
+  "operator_checks": 500,
+  "pairing_checks": 10000,
+  "physical_measurements": 0,
+  "proofs": {
+    "equality": {
+      "instances": 83,
+      "rup_steps": 278,
+      "stage_trace": [
+        {
+          "atoms": 12,
+          "core": "SAT",
+          "depth": 0,
+          "instances": 15
+        },
+        {
+          "atoms": 32,
+          "core": "UNSAT",
+          "depth": 1,
+          "instances": 83
+        }
+      ]
+    },
+    "function_chain": {
+      "instances": 4,
+      "rup_steps": 3,
+      "stage_trace": [
+        {
+          "atoms": 3,
+          "core": "SAT",
+          "depth": 0,
+          "instances": 3
+        },
+        {
+          "atoms": 3,
+          "core": "UNSAT",
+          "depth": 1,
+          "instances": 4
+        }
+      ]
+    },
+    "syllogism": {
+      "instances": 3,
+      "rup_steps": 2,
+      "stage_trace": [
+        {
+          "atoms": 2,
+          "core": "UNSAT",
+          "depth": 0,
+          "instances": 3
+        }
+      ]
+    }
+  },
+  "resealed_or_rebound_attacks_rejected": 9,
+  "status": "PASS",
+  "truth_table_controls": 300,
+  "universal_problem_status": "OPEN",
+  "version": "spectral-physical-1.0"
+}
