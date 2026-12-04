@@ -1,0 +1,735 @@
+{
+  "byte_preserved_extraction": 15,
+  "conflicting_extraction_rejected": true,
+  "embedded_lines": 6191,
+  "isolated_execution": true,
+  "native_cli_checks": 15,
+  "native_harvest": {
+    "audit_attacks_rejected": 4,
+    "comparison": {
+      "cost_categories_not_combined": true,
+      "generation_count": 3,
+      "head": "5e3e7985fed145b6b19960b004c96c2c61452b756e7c764e231811dc53f542ca",
+      "rounds": [
+        {
+          "cold_compiled_ops": 24,
+          "cold_dictionary_inclusive_nodes": 124,
+          "cold_grid_points": 3,
+          "cold_multiplications": 5,
+          "cold_oracle_calls": 16,
+          "exponent": 15,
+          "native_engines": 14,
+          "native_world_records": 17,
+          "prior_algorithm_dependencies": 0,
+          "raw_expression_nodes": 290,
+          "round": 0,
+          "warm_compiled_ops": 24,
+          "warm_dictionary_inclusive_nodes": 124,
+          "warm_expression_nodes_before_learning": 290,
+          "warm_grid_points": 0,
+          "warm_multiplications": 5,
+          "warm_oracle_calls": 16,
+          "warm_witness_checks": 3
+        },
+        {
+          "cold_compiled_ops": 25,
+          "cold_dictionary_inclusive_nodes": 124,
+          "cold_grid_points": 3,
+          "cold_multiplications": 14,
+          "cold_oracle_calls": 16,
+          "exponent": 255,
+          "native_engines": 14,
+          "native_world_records": 22,
+          "prior_algorithm_dependencies": 1,
+          "raw_expression_nodes": 290,
+          "round": 1,
+          "warm_compiled_ops": 25,
+          "warm_dictionary_inclusive_nodes": 124,
+          "warm_expression_nodes_before_learning": 90,
+          "warm_grid_points": 0,
+          "warm_multiplications": 10,
+          "warm_oracle_calls": 0,
+          "warm_witness_checks": 3
+        },
+        {
+          "cold_compiled_ops": 25,
+          "cold_dictionary_inclusive_nodes": 124,
+          "cold_grid_points": 3,
+          "cold_multiplications": 18,
+          "cold_oracle_calls": 16,
+          "exponent": 3825,
+          "native_engines": 14,
+          "native_world_records": 26,
+          "prior_algorithm_dependencies": 2,
+          "raw_expression_nodes": 290,
+          "round": 2,
+          "warm_compiled_ops": 25,
+          "warm_dictionary_inclusive_nodes": 124,
+          "warm_expression_nodes_before_learning": 90,
+          "warm_grid_points": 0,
+          "warm_multiplications": 15,
+          "warm_oracle_calls": 0,
+          "warm_witness_checks": 3
+        }
+      ]
+    },
+    "deterministic_full_replay": "PASS",
+    "general_intelligence": "NOT_ESTABLISHED",
+    "generations": 3,
+    "native_engines_exercised": 14,
+    "physical_validation": "NOT_PERFORMED",
+    "reports": [
+      {
+        "comparison": {
+          "algorithm": {
+            "cold_operations": 5,
+            "cold_route": "addition-chain-search",
+            "exponent": 15,
+            "reference_fold_operations": 14,
+            "reused_prior_dependencies": [],
+            "saved_operations": 0,
+            "value_mod_prime": 65328,
+            "warm_operations": 5,
+            "warm_route": "addition-chain-search"
+          },
+          "circuits": {
+            "cold": {
+              "and": 2,
+              "depth": 4,
+              "gates": 10,
+              "not": 0,
+              "stored_gates": 10,
+              "xor": 8
+            },
+            "original": {
+              "and": 6,
+              "depth": 5,
+              "gates": 15,
+              "not": 0,
+              "stored_gates": 15,
+              "xor": 9
+            },
+            "reused_certificates": [],
+            "warm": {
+              "and": 2,
+              "depth": 4,
+              "gates": 10,
+              "not": 0,
+              "stored_gates": 10,
+              "xor": 8
+            }
+          },
+          "cognition": {
+            "cold_oracle_calls": 16,
+            "new_queries": [
+              0,
+              3,
+              31
+            ],
+            "reused_observations": 0,
+            "same_oracle_assumption": true,
+            "warm_oracle_calls": 16
+          },
+          "counterexamples": {
+            "cold_new_grid_points": 3,
+            "route": "verified-witness-transfer",
+            "warm_new_grid_points": 0,
+            "warm_reuse_checks": 3
+          },
+          "language": {
+            "cold_total_with_dictionary": 124,
+            "held_out_encoded_nodes_before_learning": 290,
+            "new_definitions": 3,
+            "prior_definitions_used": [],
+            "prior_dictionary_nodes": 0,
+            "raw_nodes": 290,
+            "warm_total_with_dictionary": 124
+          },
+          "software": {
+            "cold_compiled_ops": 24,
+            "raw_tree_ops": 244,
+            "vocabulary_dependencies": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "600903585cd2269f971c8b43b2d678f0d9c7be9927872fe655872e9d85cec12f"
+            ],
+            "warm_compiled_ops": 24
+          },
+          "spectral_geometry": {
+            "assignment_space": 340282366920938463463374607431768211456,
+            "cold_basis_discoveries": 1,
+            "cold_codewords": 8,
+            "same_histogram": true,
+            "warm_basis_discoveries": 1,
+            "warm_codewords": 8
+          }
+        },
+        "cross_engine": {
+          "01_to_02_to_04": "136e3ce96395e5fad774d78502467bcebdba5c5aa8027e11a2a7bb100dd8912d",
+          "04_to_08_to_13": {
+            "archive_invariant": true,
+            "recovered_identity": "320a39f69541b284fd18b22e40e4a4c10b01b5a97ab3f1c076c94d58bde817e6"
+          },
+          "07_to_03_to_04": "e86da3f79a432ecbaafb15c6a04a853c9a638228d1ec65d2bb787b21360e8d86",
+          "07_to_14": {
+            "book": "9d7f60676cdd19ba9b3e5d45b8ff9354c6a5cd1f39a927bd8497d8fe986f48e4",
+            "spectral_proof": "5b1e0fddb8ac1662022eafa0b861ac95955582c7191e35aa811180075c3706f2"
+          },
+          "09_to_10": {
+            "circuit": "e810448eb0f6a4adb4c5077633a05a86f392c9d830301c8435cac137d59c91f9",
+            "law": "505afed75fc7e48ad727dab6c051832f44d3dd9a5c42e3f93b944613f2a34d8f"
+          },
+          "11_to_12": {
+            "definitions": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "600903585cd2269f971c8b43b2d678f0d9c7be9927872fe655872e9d85cec12f"
+            ],
+            "software": "79a20322a79868227a19a7ec76f6001695325b618946a9d5c4106d7f1765148a"
+          }
+        },
+        "native_engines": {
+          "01": {
+            "associativity": "beae943a21840cf3a7e875cee0f75b5f36722831729baadbb91c5f00b54b0ef7",
+            "definition": "a62c2b8d741c43c7f157428c06982ab12e003c06502103f62c27bbb3f55126d0",
+            "engine": "Mathematical_Genesis",
+            "new_observations": 9,
+            "refutation": "f2258c18f721ea3a1c19ad8e5e58dd06a00997ab6feb023b012438c9dd3da67a"
+          },
+          "02": {
+            "certificate": "20d862b47943499249eb64c8f02591cb98c64a98f6d61fa2c53de6720369c3c9",
+            "engine": "Algorithm_Genesis",
+            "records": 1
+          },
+          "03": {
+            "certificate": "3f80bef7c6473da74506d5bcf88b842d715a6f17251ea3c475151e07dec88a19",
+            "engine": "Hidden_Structure",
+            "rank": 8
+          },
+          "04": {
+            "engine": "Mathematical_Civilization",
+            "generations": 1,
+            "head": "7889d464e579268973d1208475153b1b453b93e26da134bb46f89b09996099e2",
+            "records": 17
+          },
+          "05": {
+            "engine": "Eternal_Research",
+            "events": {
+              "VERIFIED": 1
+            },
+            "tickets": 1,
+            "verified_objects": 4
+          },
+          "06": {
+            "certificate": "e0399e0ccbb3ef547b38a7d620637a258b823f5b01eb301e59ef0b5b2f16ad3f",
+            "engine": "Negative_Knowledge",
+            "native_imports": 4,
+            "records": 6
+          },
+          "07": {
+            "certificate": "5b1e0fddb8ac1662022eafa0b861ac95955582c7191e35aa811180075c3706f2",
+            "codewords": 8,
+            "count": 1329227995784915872903807060280344576,
+            "engine": "Cross_Domain_Resonance",
+            "geometry_reused": false,
+            "rank": 8
+          },
+          "08": {
+            "checkpoint": "06f19d66a1b7af8eced1237f0da6c07623b23651e4ef0db7e4747c2e69217629",
+            "engine": "Mathematical_Regeneration",
+            "quarantined_in_copy": 8,
+            "restored": 1,
+            "verified_after": 17
+          },
+          "09": {
+            "certificate": "505afed75fc7e48ad727dab6c051832f44d3dd9a5c42e3f93b944613f2a34d8f",
+            "engine": "Spectral_Cognition",
+            "hypotheses": 1,
+            "native_count": 1
+          },
+          "10": {
+            "certificate": "e810448eb0f6a4adb4c5077633a05a86f392c9d830301c8435cac137d59c91f9",
+            "controls": 32,
+            "engine": "Spectral_Circuit_Genesis"
+          },
+          "11": {
+            "certificate": "33886ff54c707849a86a9ffb4e66cd57b86f1ea6a243bf73fae9201769042f7f",
+            "definitions": 3,
+            "engine": "Mathematical_Language_Genesis"
+          },
+          "12": {
+            "certificate": "79a20322a79868227a19a7ec76f6001695325b618946a9d5c4106d7f1765148a",
+            "engine": "Mathematical_Incarnation",
+            "outputs": 12,
+            "source_sha256": "0f6377e7fce301e4f29d83ddea9247d0d3ba6c0698dc1ea0b5064c180595cc90"
+          },
+          "13": {
+            "archive": "4de87b36816837f2f88618d86453027c6bb6a142b2710355902e556f9120aed0",
+            "engine": "Mathematical_Immortality",
+            "invariant_preserved": true,
+            "migration": "63b542778dfcbdd0f6a49ab5cb5a010fee9cfdf4ce73280607872fd33c79c775"
+          },
+          "14": {
+            "corrected_selection": 0,
+            "digital_count": 1329227995784915872903807060280344576,
+            "engine": "Cognitive_Matter",
+            "mode": "SIMULATED",
+            "physical_validation": "NOT_PERFORMED"
+          }
+        },
+        "task": {
+          "exponent": 15,
+          "modulus": 65521,
+          "oracle_terms": [
+            0,
+            1,
+            3,
+            12,
+            24,
+            16
+          ],
+          "round": 0
+        }
+      },
+      {
+        "comparison": {
+          "algorithm": {
+            "cold_operations": 14,
+            "cold_route": "binary",
+            "exponent": 255,
+            "reference_fold_operations": 254,
+            "reused_prior_dependencies": [
+              "20d862b47943499249eb64c8f02591cb98c64a98f6d61fa2c53de6720369c3c9"
+            ],
+            "saved_operations": 4,
+            "value_mod_prime": 52702,
+            "warm_operations": 10,
+            "warm_route": "learned-factor-15"
+          },
+          "circuits": {
+            "cold": {
+              "and": 2,
+              "depth": 4,
+              "gates": 10,
+              "not": 0,
+              "stored_gates": 10,
+              "xor": 8
+            },
+            "original": {
+              "and": 6,
+              "depth": 6,
+              "gates": 17,
+              "not": 0,
+              "stored_gates": 17,
+              "xor": 11
+            },
+            "reused_certificates": [],
+            "warm": {
+              "and": 2,
+              "depth": 4,
+              "gates": 10,
+              "not": 0,
+              "stored_gates": 10,
+              "xor": 8
+            }
+          },
+          "cognition": {
+            "cold_oracle_calls": 16,
+            "new_queries": [
+              1,
+              10,
+              31
+            ],
+            "reused_observations": 16,
+            "same_oracle_assumption": true,
+            "warm_oracle_calls": 0
+          },
+          "counterexamples": {
+            "cold_new_grid_points": 3,
+            "route": "verified-witness-transfer",
+            "warm_new_grid_points": 0,
+            "warm_reuse_checks": 3
+          },
+          "language": {
+            "cold_total_with_dictionary": 124,
+            "held_out_encoded_nodes_before_learning": 90,
+            "new_definitions": 0,
+            "prior_definitions_used": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "ff005976d27b3781612f14c18eef8321981b98eb6dc0256156a96bad2e67628f"
+            ],
+            "prior_dictionary_nodes": 34,
+            "raw_nodes": 290,
+            "warm_total_with_dictionary": 124
+          },
+          "software": {
+            "cold_compiled_ops": 25,
+            "raw_tree_ops": 244,
+            "vocabulary_dependencies": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "600903585cd2269f971c8b43b2d678f0d9c7be9927872fe655872e9d85cec12f"
+            ],
+            "warm_compiled_ops": 25
+          },
+          "spectral_geometry": {
+            "assignment_space": 340282366920938463463374607431768211456,
+            "cold_basis_discoveries": 1,
+            "cold_codewords": 8,
+            "same_histogram": true,
+            "warm_basis_discoveries": 0,
+            "warm_codewords": 8
+          }
+        },
+        "cross_engine": {
+          "01_to_02_to_04": "b115a9960894e8dc9b727581b6fa64c7bb780b02e6fdbaf01920c0505bf5a2e3",
+          "04_to_08_to_13": {
+            "archive_invariant": true,
+            "recovered_identity": "320a39f69541b284fd18b22e40e4a4c10b01b5a97ab3f1c076c94d58bde817e6"
+          },
+          "07_to_03_to_04": "f949795081627efc7a10863a3dcca392392cef6eac5d77b10264c7a380b165fa",
+          "07_to_14": {
+            "book": "d786e58392d47e9fecfbd3bb03fdc7cca7423709ecb171378c98499fc34ba657",
+            "spectral_proof": "e0a54f7947e35de19749e9b51adf2dfec630d5a665d1c1db6372d96ceb825939"
+          },
+          "09_to_10": {
+            "circuit": "1b90055cca5a2a828eb97bbdc4918e6592c0028326e58718b4de4997c064ede0",
+            "law": "d1760623b8e03ba983102514171d810af074056fdedd2887990c50003531bab0"
+          },
+          "11_to_12": {
+            "definitions": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "600903585cd2269f971c8b43b2d678f0d9c7be9927872fe655872e9d85cec12f"
+            ],
+            "software": "5ac65093713dcc2b5875d2748e997a2c39cd8fa497ecfdbc0c7f7c5ed7bef48f"
+          }
+        },
+        "native_engines": {
+          "01": {
+            "associativity": "beae943a21840cf3a7e875cee0f75b5f36722831729baadbb91c5f00b54b0ef7",
+            "definition": "a62c2b8d741c43c7f157428c06982ab12e003c06502103f62c27bbb3f55126d0",
+            "engine": "Mathematical_Genesis",
+            "new_observations": 0,
+            "refutation": "f2258c18f721ea3a1c19ad8e5e58dd06a00997ab6feb023b012438c9dd3da67a"
+          },
+          "02": {
+            "certificate": "069a4f84f21075fbe2b27ddb1ae27707c7b4b78d82ad2f2db50111e3c99b751b",
+            "engine": "Algorithm_Genesis",
+            "records": 2
+          },
+          "03": {
+            "certificate": "a566a47a9ade1cb85ff8c0050c79d920317f02be3849991c5ae525d6788d2384",
+            "engine": "Hidden_Structure",
+            "rank": 8
+          },
+          "04": {
+            "engine": "Mathematical_Civilization",
+            "generations": 2,
+            "head": "d58b060d900eedf24dc468e536a1236b595f8209c6632294db8286a7093ce95e",
+            "records": 22
+          },
+          "05": {
+            "engine": "Eternal_Research",
+            "events": {
+              "VERIFIED": 2
+            },
+            "tickets": 2,
+            "verified_objects": 18
+          },
+          "06": {
+            "certificate": "f75fcad9c85d94839a753d0238b249c2e291acd41c9076dd50231ed38a9793df",
+            "engine": "Negative_Knowledge",
+            "native_imports": 4,
+            "records": 7
+          },
+          "07": {
+            "certificate": "e0a54f7947e35de19749e9b51adf2dfec630d5a665d1c1db6372d96ceb825939",
+            "codewords": 8,
+            "count": 0,
+            "engine": "Cross_Domain_Resonance",
+            "geometry_reused": true,
+            "rank": 8
+          },
+          "08": {
+            "checkpoint": "93ae5030561ea0c1f3eb6f02131247f70618a59a08f054eea6745d2a6ccd1c74",
+            "engine": "Mathematical_Regeneration",
+            "quarantined_in_copy": 9,
+            "restored": 1,
+            "verified_after": 22
+          },
+          "09": {
+            "certificate": "d1760623b8e03ba983102514171d810af074056fdedd2887990c50003531bab0",
+            "engine": "Spectral_Cognition",
+            "hypotheses": 1,
+            "native_count": 1
+          },
+          "10": {
+            "certificate": "1b90055cca5a2a828eb97bbdc4918e6592c0028326e58718b4de4997c064ede0",
+            "controls": 32,
+            "engine": "Spectral_Circuit_Genesis"
+          },
+          "11": {
+            "certificate": "e7b127335185cb319e6d9ed855df1df2fd6e2acb195f2aa3aa38bc295535371c",
+            "definitions": 3,
+            "engine": "Mathematical_Language_Genesis"
+          },
+          "12": {
+            "certificate": "5ac65093713dcc2b5875d2748e997a2c39cd8fa497ecfdbc0c7f7c5ed7bef48f",
+            "engine": "Mathematical_Incarnation",
+            "outputs": 12,
+            "source_sha256": "92f81215d24f66f29866d89e4ee19fdc5e9e35a7f9138e5fbb4cfda1cbb760da"
+          },
+          "13": {
+            "archive": "99d8c124b4d1521eb1312fec66d8dc1b782ef8d7409b2955da7b84cab63b33d5",
+            "engine": "Mathematical_Immortality",
+            "invariant_preserved": true,
+            "migration": "78147595a209652d33c587e388aeb8c5be59bb02af0cea4b8b938ed23a1d49e6"
+          },
+          "14": {
+            "corrected_selection": 1,
+            "digital_count": 0,
+            "engine": "Cognitive_Matter",
+            "mode": "SIMULATED",
+            "physical_validation": "NOT_PERFORMED"
+          }
+        },
+        "task": {
+          "exponent": 255,
+          "modulus": 65521,
+          "oracle_terms": [
+            0,
+            1,
+            3,
+            12,
+            24,
+            16
+          ],
+          "round": 1
+        }
+      },
+      {
+        "comparison": {
+          "algorithm": {
+            "cold_operations": 18,
+            "cold_route": "binary",
+            "exponent": 3825,
+            "reference_fold_operations": 3824,
+            "reused_prior_dependencies": [
+              "069a4f84f21075fbe2b27ddb1ae27707c7b4b78d82ad2f2db50111e3c99b751b",
+              "20d862b47943499249eb64c8f02591cb98c64a98f6d61fa2c53de6720369c3c9"
+            ],
+            "saved_operations": 3,
+            "value_mod_prime": 8939,
+            "warm_operations": 15,
+            "warm_route": "learned-radix-15"
+          },
+          "circuits": {
+            "cold": {
+              "and": 2,
+              "depth": 4,
+              "gates": 10,
+              "not": 0,
+              "stored_gates": 10,
+              "xor": 8
+            },
+            "original": {
+              "and": 6,
+              "depth": 6,
+              "gates": 17,
+              "not": 0,
+              "stored_gates": 17,
+              "xor": 11
+            },
+            "reused_certificates": [],
+            "warm": {
+              "and": 2,
+              "depth": 4,
+              "gates": 10,
+              "not": 0,
+              "stored_gates": 10,
+              "xor": 8
+            }
+          },
+          "cognition": {
+            "cold_oracle_calls": 16,
+            "new_queries": [
+              2,
+              17,
+              31
+            ],
+            "reused_observations": 16,
+            "same_oracle_assumption": true,
+            "warm_oracle_calls": 0
+          },
+          "counterexamples": {
+            "cold_new_grid_points": 3,
+            "route": "verified-witness-transfer",
+            "warm_new_grid_points": 0,
+            "warm_reuse_checks": 3
+          },
+          "language": {
+            "cold_total_with_dictionary": 124,
+            "held_out_encoded_nodes_before_learning": 90,
+            "new_definitions": 0,
+            "prior_definitions_used": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "ff005976d27b3781612f14c18eef8321981b98eb6dc0256156a96bad2e67628f"
+            ],
+            "prior_dictionary_nodes": 34,
+            "raw_nodes": 290,
+            "warm_total_with_dictionary": 124
+          },
+          "software": {
+            "cold_compiled_ops": 25,
+            "raw_tree_ops": 244,
+            "vocabulary_dependencies": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "600903585cd2269f971c8b43b2d678f0d9c7be9927872fe655872e9d85cec12f"
+            ],
+            "warm_compiled_ops": 25
+          },
+          "spectral_geometry": {
+            "assignment_space": 340282366920938463463374607431768211456,
+            "cold_basis_discoveries": 1,
+            "cold_codewords": 8,
+            "same_histogram": true,
+            "warm_basis_discoveries": 0,
+            "warm_codewords": 8
+          }
+        },
+        "cross_engine": {
+          "04_to_08_to_13": {
+            "archive_invariant": true,
+            "recovered_identity": "320a39f69541b284fd18b22e40e4a4c10b01b5a97ab3f1c076c94d58bde817e6"
+          },
+          "07_to_03_to_04": "dae081ce3bfa6ae3070507c4ebe3aee62af239f67a3ae2f5c15ca1d57ce548ef",
+          "07_to_14": {
+            "book": "a1a5aa60f0440935ae9aa432956caa9b5216a0a46842a155c982ffac00055b7d",
+            "spectral_proof": "11dbddd5ae1f2895bfc095809244b0bc28b6dc671d31d3c88ccd652b490b8fbd"
+          },
+          "09_to_10": {
+            "circuit": "8bdb3abbac476e3d07790cb914b0a4b33dd076409baae80ea54b272e368e26a7",
+            "law": "369c0c07b76f05e9bc504954207f41f1d346aed1c8bb36e0a569d71a26eddba6"
+          },
+          "11_to_12": {
+            "definitions": [
+              "565646d86c8d23d2ad754c967ad7d3ac3d2f9ed2755add3b59a45373924e4723",
+              "600903585cd2269f971c8b43b2d678f0d9c7be9927872fe655872e9d85cec12f"
+            ],
+            "software": "04c3b9c77a87518f36edc822105d92be4d5d79140ac039c326bbe387996b5206"
+          }
+        },
+        "native_engines": {
+          "01": {
+            "associativity": "beae943a21840cf3a7e875cee0f75b5f36722831729baadbb91c5f00b54b0ef7",
+            "definition": "a62c2b8d741c43c7f157428c06982ab12e003c06502103f62c27bbb3f55126d0",
+            "engine": "Mathematical_Genesis",
+            "new_observations": 0,
+            "refutation": "f2258c18f721ea3a1c19ad8e5e58dd06a00997ab6feb023b012438c9dd3da67a"
+          },
+          "02": {
+            "certificate": "30088ce3b843f72322f51c85c7ae39a87faa23e4aa8994d49ef4a3b0306a4d13",
+            "engine": "Algorithm_Genesis",
+            "records": 3
+          },
+          "03": {
+            "certificate": "f42db40c3256d469c5b90256da5eb259189814a5ab814377f781d2e1e0c43853",
+            "engine": "Hidden_Structure",
+            "rank": 8
+          },
+          "04": {
+            "engine": "Mathematical_Civilization",
+            "generations": 3,
+            "head": "b59e4c43b4a2eab2f874d866d2ee257e1c564a02cb8a71a10c6255fceec12e0b",
+            "records": 26
+          },
+          "05": {
+            "engine": "Eternal_Research",
+            "events": {
+              "VERIFIED": 3
+            },
+            "tickets": 3,
+            "verified_objects": 23
+          },
+          "06": {
+            "certificate": "360166a187ac43d6b86f047bb79d97cfb6af3d090ccae20d0c477d17022b66f2",
+            "engine": "Negative_Knowledge",
+            "native_imports": 4,
+            "records": 8
+          },
+          "07": {
+            "certificate": "11dbddd5ae1f2895bfc095809244b0bc28b6dc671d31d3c88ccd652b490b8fbd",
+            "codewords": 8,
+            "count": 0,
+            "engine": "Cross_Domain_Resonance",
+            "geometry_reused": true,
+            "rank": 8
+          },
+          "08": {
+            "checkpoint": "b7bb2e9e4ee2a0409cdeef2881b3de8670ad866d01d1a5f9ad1ca2fc840db1bf",
+            "engine": "Mathematical_Regeneration",
+            "quarantined_in_copy": 9,
+            "restored": 1,
+            "verified_after": 26
+          },
+          "09": {
+            "certificate": "369c0c07b76f05e9bc504954207f41f1d346aed1c8bb36e0a569d71a26eddba6",
+            "engine": "Spectral_Cognition",
+            "hypotheses": 1,
+            "native_count": 1
+          },
+          "10": {
+            "certificate": "8bdb3abbac476e3d07790cb914b0a4b33dd076409baae80ea54b272e368e26a7",
+            "controls": 32,
+            "engine": "Spectral_Circuit_Genesis"
+          },
+          "11": {
+            "certificate": "dffaa1604468f1857a13b916eaf904d4d8f370948a24b4f6f96340998d07f3e7",
+            "definitions": 3,
+            "engine": "Mathematical_Language_Genesis"
+          },
+          "12": {
+            "certificate": "04c3b9c77a87518f36edc822105d92be4d5d79140ac039c326bbe387996b5206",
+            "engine": "Mathematical_Incarnation",
+            "outputs": 12,
+            "source_sha256": "b2c73c639b78af50ffcae7a3223099ee5bb6c58f16fecebe151df04ca3afa276"
+          },
+          "13": {
+            "archive": "1ef290a8a90670afdcde6d9e5d38cdfc15abe6e64a2a112f7a8b2608586f282b",
+            "engine": "Mathematical_Immortality",
+            "invariant_preserved": true,
+            "migration": "0369985714485bbd17c99b8dd20581a18c8573b5c68d4622464940a31dfef40b"
+          },
+          "14": {
+            "corrected_selection": 2,
+            "digital_count": 0,
+            "engine": "Cognitive_Matter",
+            "mode": "SIMULATED",
+            "physical_validation": "NOT_PERFORMED"
+          }
+        },
+        "task": {
+          "exponent": 3825,
+          "modulus": 65521,
+          "oracle_terms": [
+            0,
+            1,
+            3,
+            12,
+            24,
+            16
+          ],
+          "round": 2
+        }
+      }
+    ],
+    "restarted_between_generations": true,
+    "scope": "structured synthetic tasks, native exact certificates, same-engine cold controls; no universal speedup",
+    "status": "PASS",
+    "version": "intelligence-compounding-1.0"
+  },
+  "omega_pin_verified": true,
+  "physical_validation": "NOT_PERFORMED",
+  "scope": "packaging checks and native structured mathematical research tests",
+  "sources_compiled": 15,
+  "sources_verified": 15,
+  "status": "PASS",
+  "version": "living-harvest-1.0"
+}
