@@ -1,0 +1,144 @@
+{
+  "checks": {
+    "cascading_quarantine": {
+      "independent_nodes_survive": 32,
+      "invalid_ancestor": "607ae6e686331553cb60232dfb098c1f4d4830db7fc3414f0199196cd2a842aa",
+      "quarantined": 6
+    },
+    "cross_domain_polynomial_walsh_truth_table": 30,
+    "graph": {
+      "edges": 11,
+      "migration_receipts": 38,
+      "old_schema_replay": "PASS",
+      "records": 38,
+      "research_restart": "PASS"
+    },
+    "graph_native_nested_proofs": "PASS",
+    "graph_native_transfer": "PASS",
+    "operator_genesis": {
+      "baseline": 3,
+      "exact_executions": 100,
+      "generalized_template": [
+        "+",
+        [
+          "*",
+          [
+            "v",
+            "gen0"
+          ],
+          [
+            "v",
+            "gen1"
+          ]
+        ],
+        [
+          "*",
+          [
+            "v",
+            "gen0"
+          ],
+          [
+            "v",
+            "gen2"
+          ]
+        ]
+      ],
+      "learned_operator_reused_on_held_out_expression": true,
+      "nested_verified": true,
+      "observed_max_bits": 17,
+      "optimized": 2,
+      "program": {
+        "baseline_dag_ops": 3,
+        "baseline_tree_ops": 7,
+        "program_ops": 3,
+        "registers": 5
+      },
+      "transport": "PASS"
+    },
+    "original_omega": {
+      "mutation_attacks_rejected": 25,
+      "random_exact_counts": 180,
+      "resealed_forgeries_rejected": 24,
+      "results": {
+        "affine_128": {
+          "count": 256,
+          "cube": "340282366920938463463374607431768211456",
+          "dimension_reduction": 120,
+          "free": 8,
+          "native": "SAT"
+        },
+        "axioms": {
+          "deletion_models": 2,
+          "selected": [
+            1,
+            3
+          ]
+        },
+        "functional": {
+          "count": 64,
+          "free": 6,
+          "learned_definitions_reused": 64,
+          "new_problem_count": 32,
+          "partial_definition_control": "PASS",
+          "random_exact_counts": 90,
+          "variables": 70
+        },
+        "induction": {
+          "discovered": 9,
+          "false_claims_refuted": 2,
+          "finite_identity_controls": 144
+        },
+        "memory": {
+          "quarantine": "PASS",
+          "queue_resolved": 4,
+          "restart": "PASS",
+          "reuse": "PASS"
+        },
+        "native": {
+          "agent_gi": "PASS",
+          "first_order": "PASS",
+          "operator": "PASS",
+          "oracle": "PASS",
+          "physical": {
+            "analog": 0.28424908424908424,
+            "duties": [
+              16384,
+              2217,
+              5,
+              0
+            ],
+            "geometric_memory": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "proof_authority": false,
+            "status": "SIMULATED"
+          },
+          "ramanujan_ledger": "PASS"
+        },
+        "portfolio": {
+          "counts_agree": true,
+          "routes": [
+            "affine",
+            "functional"
+          ],
+          "selected": "functional"
+        },
+        "xor_contradiction": "PASS"
+      },
+      "status": "PASS",
+      "universal_proof_status": "OPEN",
+      "version": "spectral-intelligence-omega-1.0"
+    },
+    "typed_domain_jobs": 12
+  },
+  "new_resealed_or_dependency_attacks_rejected": 116,
+  "physical_validation": "NOT_PERFORMED",
+  "random_expression_controls": 100,
+  "scope": "internal scoped mathematical controls, not external benchmarks",
+  "status": "PASS",
+  "unrestricted_reasoning": "NOT_ESTABLISHED",
+  "version": "omega-genesis-1.0"
+}

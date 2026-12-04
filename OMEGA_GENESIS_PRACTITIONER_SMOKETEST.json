@@ -1,0 +1,266 @@
+{
+  "algorithm": {
+    "node": {
+      "dependencies": [
+        "a054166bd693d770a7465645a9bf6684353608a0647cb10ad7ddf0653185f1a8"
+      ],
+      "evidence": {
+        "baseline_dag_ops": 3,
+        "baseline_tree_ops": 3,
+        "normal_form": [
+          [
+            [
+              "x",
+              "y"
+            ],
+            "1"
+          ],
+          [
+            [
+              "x",
+              "z"
+            ],
+            "1"
+          ]
+        ],
+        "program_ops": 2,
+        "registers": 5
+      },
+      "job": {
+        "kind": "algorithm",
+        "original": [
+          "+",
+          [
+            "*",
+            [
+              "v",
+              "x"
+            ],
+            [
+              "v",
+              "y"
+            ]
+          ],
+          [
+            "*",
+            [
+              "v",
+              "x"
+            ],
+            [
+              "v",
+              "z"
+            ]
+          ]
+        ],
+        "program": {
+          "code": [
+            [
+              "v",
+              "y"
+            ],
+            [
+              "v",
+              "z"
+            ],
+            [
+              "+",
+              0,
+              1
+            ],
+            [
+              "v",
+              "x"
+            ],
+            [
+              "*",
+              2,
+              3
+            ]
+          ],
+          "result": 4
+        },
+        "trace": [
+          "a054166bd693d770a7465645a9bf6684353608a0647cb10ad7ddf0653185f1a8"
+        ]
+      },
+      "ruleset": "genesis-kernel-2",
+      "schema": 1,
+      "sha256": "82c0e8b84b4bf46cd6c1dee73db87854390522eb4982dce5ed6437c7967bb0f3",
+      "verdict": "PROVED"
+    },
+    "search": {
+      "baseline_ops": 3,
+      "candidates": 7,
+      "selected_ops": 2,
+      "strategy": "learned-composition"
+    }
+  },
+  "audit": {
+    "edges": [
+      [
+        "4a74b733df232a8389aa2bb1a048cf82b026f9c407a6525036afe7d4b65e5c62",
+        "734cfe292d64b98a13a773efb968995045da8e4b9efbfb52303a25284cad987d"
+      ],
+      [
+        "a054166bd693d770a7465645a9bf6684353608a0647cb10ad7ddf0653185f1a8",
+        "82c0e8b84b4bf46cd6c1dee73db87854390522eb4982dce5ed6437c7967bb0f3"
+      ]
+    ],
+    "kinds": {
+      "algorithm": 1,
+      "boolean-polynomial": 1,
+      "conditional": 1,
+      "cone-density": 1,
+      "definition": 3,
+      "derivative": 1,
+      "identity": 4,
+      "integral": 1,
+      "legacy": 2,
+      "recurrence": 1
+    },
+    "quarantined": {},
+    "resealed_mutations_rejected": 48,
+    "verified": 16
+  },
+  "invent": {
+    "node": {
+      "dependencies": [],
+      "evidence": {
+        "body_ops": 2,
+        "input_ops": 3,
+        "normal_form": [
+          [
+            [
+              "x",
+              "y"
+            ],
+            "1"
+          ],
+          [
+            [
+              "x",
+              "z"
+            ],
+            "1"
+          ]
+        ]
+      },
+      "job": {
+        "body": [
+          "*",
+          [
+            "+",
+            [
+              "v",
+              "y"
+            ],
+            [
+              "v",
+              "z"
+            ]
+          ],
+          [
+            "v",
+            "x"
+          ]
+        ],
+        "kind": "definition",
+        "name": "factor",
+        "original": [
+          "+",
+          [
+            "*",
+            [
+              "v",
+              "x"
+            ],
+            [
+              "v",
+              "y"
+            ]
+          ],
+          [
+            "*",
+            [
+              "v",
+              "x"
+            ],
+            [
+              "v",
+              "z"
+            ]
+          ]
+        ],
+        "params": [
+          "x",
+          "y",
+          "z"
+        ],
+        "trace": []
+      },
+      "ruleset": "genesis-kernel-2",
+      "schema": 1,
+      "sha256": "a054166bd693d770a7465645a9bf6684353608a0647cb10ad7ddf0653185f1a8",
+      "verdict": "PROVED"
+    },
+    "search": {
+      "baseline_ops": 3,
+      "candidates": 6,
+      "selected_ops": 2,
+      "strategy": "horner"
+    }
+  },
+  "migrate": {
+    "quarantined": {},
+    "receipts": [
+      "31f5342a2cd30ca934ff09118c31940d46200b0e854d95909efbfecd1a7d4a69",
+      "d59fca5d230119f104ada2b7c1189468ce84d380e7c4632a535877dfc26c33c9",
+      "c699306b0562485535bbd6a2b8095ee394eaa9a00ecaa9e8451edb49e66c41a0",
+      "554e9b364654c84fea6fbacae00fe061cafd6ddcfed1296b6161966f63385e16",
+      "8494d8cd2b08496e62498d5417cbf83fd7a8b6704d146245f59d820c9a7cc934",
+      "4fe35774bb661de86d4afd89255d124d2ea83529a879414937f09c76477c1b90",
+      "4f3fa993fe7bfa3c877d40daca0dc69e6524a3cd0878b9c6be08c69ae3325350",
+      "c53bda8c84c8b354638763d553f7a8c4860d7a93c9eea0e0aff67b5a76bc391b",
+      "566cbb284eecf5cc3e5492845cd3cdfc00f3c82db13eafe61c547d643d1a9363",
+      "f87c4812e130f68cbddf7e8932a1756145654a6ee77f78471d93c2ac24a853d8",
+      "49df96caa0f4160adae955b7305d113811d68c6042fa85e880489c7a22f7d31d",
+      "1ab447f26bf9a7314bdd7d03deb32e526f76b21a2849df752ca6cc108448bcfc",
+      "273f04f2c284f5d1605f4f1d48ac540aa84fca108c60a43a1cfc3cea8a122fa1",
+      "e2e44e9958f6570c5814f05d5c0578636e4b33acbb881b9c0efeb3739166f310",
+      "b50dbb6d7a7d16258763240648166ff5f876707a0e3dc94e8ce3b1d87950e18e",
+      "16a6dfe5ccadf45170c7ff94d2fdfedd4f0a98787c50ac6203ebb6f3c05de6a4"
+    ],
+    "revalidated": 16
+  },
+  "research": {
+    "attempts": 10,
+    "edges": [
+      [
+        "4a74b733df232a8389aa2bb1a048cf82b026f9c407a6525036afe7d4b65e5c62",
+        "734cfe292d64b98a13a773efb968995045da8e4b9efbfb52303a25284cad987d"
+      ],
+      [
+        "a054166bd693d770a7465645a9bf6684353608a0647cb10ad7ddf0653185f1a8",
+        "82c0e8b84b4bf46cd6c1dee73db87854390522eb4982dce5ed6437c7967bb0f3"
+      ]
+    ],
+    "kinds": {
+      "algorithm": 1,
+      "boolean-polynomial": 1,
+      "conditional": 1,
+      "cone-density": 1,
+      "definition": 3,
+      "derivative": 1,
+      "identity": 4,
+      "integral": 1,
+      "legacy": 2,
+      "recurrence": 1
+    },
+    "new_nodes": 14,
+    "pending": [],
+    "quarantined": {},
+    "rounds": 2,
+    "verified": 16
+  }
+}

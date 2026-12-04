@@ -1,0 +1,56 @@
+{
+  "files": {
+    "CornfieldLabs_Omega_Genesis.py": {
+      "bytes": 1940594,
+      "sha256": "cb27378ae00f60b255e390ba3378963eccfb57fd21be67718bba6911929e7087"
+    },
+    "OMEGA_GENESIS_ARCHITECTURE.json": {
+      "bytes": 8464,
+      "sha256": "e71d69a1a66e8d48fa6f32b0b952d39ff3689b75aa21f9adeb0665f4a6139b11"
+    },
+    "OMEGA_GENESIS_ARGUMENTS.json": {
+      "bytes": 39,
+      "sha256": "a209be985ac38cad7ed05ed31f823fcc77479f99444639c3d0e3dbfb13bef9af"
+    },
+    "OMEGA_GENESIS_EMBEDDED_SOURCES.json": {
+      "bytes": 1167,
+      "sha256": "699a3bc928a3ae7fc0f617711e0b2d6048ba0190336fc1e0e319b8c60022317c"
+    },
+    "OMEGA_GENESIS_EXAMPLES.json": {
+      "bytes": 3185,
+      "sha256": "cd75509cd1d1d0513ec2f69823c32ec884903701fb68d088f7e580474f84d821"
+    },
+    "OMEGA_GENESIS_EXPRESSION.json": {
+      "bytes": 180,
+      "sha256": "95a4a1ac85c2ea2a2b9ff76285fe27c02a0134342d132022d242e204b0d87e9d"
+    },
+    "OMEGA_GENESIS_IDENTITY.json": {
+      "bytes": 431,
+      "sha256": "d6e38a0c2da41dc7bab02550f0d26018e1e1a05eb1b2d217fdc1dd8c2c3a53b2"
+    },
+    "OMEGA_GENESIS_PHYSICAL_GUIDE.md": {
+      "bytes": 18427,
+      "sha256": "190a43d4787d83be11a278357670eaceb1b5c2a34a433a9eb545b1c3f8290281"
+    },
+    "OMEGA_GENESIS_PICO_FIRMWARE.py": {
+      "bytes": 2199,
+      "sha256": "52f075e93587eaa501f668bb575372d28e0ccd6ada9a2d19321258432bd5d7b6"
+    },
+    "OMEGA_GENESIS_PRACTITIONER_SMOKETEST.json": {
+      "bytes": 6095,
+      "sha256": "ce4dd6644a219784d4d338a558680d5688ea28e87d3d98ef87c96b4362212416"
+    },
+    "OMEGA_GENESIS_SELFTEST.json": {
+      "bytes": 3580,
+      "sha256": "41a5f4c777c30e2eb32f8852e77a65a31623d42060cfd5368eb1c5a972307602"
+    },
+    "README_OMEGA_GENESIS.md": {
+      "bytes": 19492,
+      "sha256": "b1de551c72be93fc93bd4b3c29e00a71dc48afe73bfa6e490da745fca9364a40"
+    }
+  },
+  "manifest_scope": "Companion release files; manifest and ZIP excluded to avoid self-reference.",
+  "release": "omega-genesis-1.0",
+  "selftest_saved_replay_identical": true,
+  "source_lines": 32284
+}

@@ -1,0 +1,281 @@
+{
+  "layers": [
+    {
+      "architecture": "Spectral Universal Language",
+      "number": 1,
+      "scope": "typed JSON / rational polynomial AST; native jobs"
+    },
+    {
+      "architecture": "Living Axiom Geometry",
+      "number": 2,
+      "scope": "native inclusion-minimal premises / conditional ideals"
+    },
+    {
+      "architecture": "Spectral Deduction",
+      "number": 3,
+      "scope": "native Walsh and hinge extinction / certified rewrites"
+    },
+    {
+      "architecture": "Zero Phi Infinite Memory",
+      "number": 4,
+      "scope": "append-only digital Field; finite storage"
+    },
+    {
+      "architecture": "Recursive Abstraction",
+      "number": 5,
+      "scope": "antiunify, invent, functional quotient"
+    },
+    {
+      "architecture": "Traversal Singularity",
+      "number": 6,
+      "scope": "compose named computable operators; native numbered operators"
+    },
+    {
+      "architecture": "Spectral Induction",
+      "number": 7,
+      "scope": "native polynomial sums / recurrence preservation"
+    },
+    {
+      "architecture": "Universal Countermodel Engine",
+      "number": 8,
+      "scope": "Boolean / exact polynomial grid / finite structures; native GI fragments"
+    },
+    {
+      "architecture": "Cross-Domain Resonance",
+      "number": 9,
+      "scope": "Boolean polynomial quotient / Walsh hinge / transport substitution"
+    },
+    {
+      "architecture": "Spectral Compression Compiler",
+      "number": 10,
+      "scope": "native affine and nonlinear count preservation / DAG compiler"
+    },
+    {
+      "architecture": "Mathematical Evolution",
+      "number": 11,
+      "scope": "evolve candidate factoring / Horner / learned rewrites"
+    },
+    {
+      "architecture": "Autonomous Research Orchestra",
+      "number": 12,
+      "scope": "research dovetail / native jobs"
+    },
+    {
+      "architecture": "HARDY Absolute",
+      "number": 13,
+      "scope": "native HARDY / independent polynomial normal form"
+    },
+    {
+      "architecture": "Crucible Infinity",
+      "number": 14,
+      "scope": "audit resealed forgeries / dependency corruption"
+    },
+    {
+      "architecture": "Physical Spectral Interface",
+      "number": 15,
+      "scope": "native device and simulation; not lab validated"
+    },
+    {
+      "architecture": "Recursive Abstraction Omega",
+      "number": 16,
+      "scope": "syntactic anti-unification + certified definition"
+    },
+    {
+      "architecture": "Spectral Operator Genesis",
+      "number": 17,
+      "scope": "invent / exact identities"
+    },
+    {
+      "architecture": "Mathematical Evolution Omega",
+      "number": 18,
+      "scope": "evolve / measured arithmetic and register costs"
+    },
+    {
+      "architecture": "Cross-Domain Resonance Omega",
+      "number": 19,
+      "scope": "exact arithmetic-to-Walsh counting bridge / transport / native signed embeddings"
+    },
+    {
+      "architecture": "Living Mathematical Language",
+      "number": 20,
+      "scope": "typed call nodes, parameters and checked named definitions"
+    },
+    {
+      "architecture": "Recursive Operator Composition",
+      "number": 21,
+      "scope": "compose / nested call references"
+    },
+    {
+      "architecture": "Axiom Genesis",
+      "number": 22,
+      "scope": "conditional job verifies proposed sufficient assumptions, no automatic axiom acceptance"
+    },
+    {
+      "architecture": "Concept Crystallization",
+      "number": 23,
+      "scope": "antiunify and store verified abstraction"
+    },
+    {
+      "architecture": "Infinite Dependency Geometry",
+      "number": 24,
+      "scope": "Field graph for stored records, finite DAG"
+    },
+    {
+      "architecture": "Cascading Quarantine",
+      "number": 25,
+      "scope": "Field.scan topological replay"
+    },
+    {
+      "architecture": "Verifier Migration",
+      "number": 26,
+      "scope": "append-only replay receipts, supported schema versions"
+    },
+    {
+      "architecture": "Zero Phi Knowledge Crystals",
+      "number": 27,
+      "scope": "content-addressed records, immutable publication"
+    },
+    {
+      "architecture": "Negative Knowledge Memory",
+      "number": 28,
+      "scope": "REFUTED nodes and exact countermodels"
+    },
+    {
+      "architecture": "Geometric Knowledge Retrieval",
+      "number": 29,
+      "scope": "retrieve degree-distribution distance; advisory"
+    },
+    {
+      "architecture": "Mathematical Ancestry",
+      "number": 30,
+      "scope": "ancestry graph"
+    },
+    {
+      "architecture": "Persistent Research Context",
+      "number": 31,
+      "scope": "persisted records, skip prior generated jobs; no consciousness"
+    },
+    {
+      "architecture": "Conjecture Genesis",
+      "number": 32,
+      "scope": "conjectures generator"
+    },
+    {
+      "architecture": "Theorem Harvest",
+      "number": 33,
+      "scope": "research and native mine"
+    },
+    {
+      "architecture": "Proof Reversal",
+      "number": 34,
+      "scope": "conditional ideal obligations / native axiom deletion; not general backward prover"
+    },
+    {
+      "architecture": "Missing Lemma Discovery",
+      "number": 35,
+      "scope": "generated sub-identities / conditional obligations; limited"
+    },
+    {
+      "architecture": "Autonomous Problem Decomposition",
+      "number": 36,
+      "scope": "native factor elimination / DAG compile"
+    },
+    {
+      "architecture": "Counterexample Evolution",
+      "number": 37,
+      "scope": "grid witness / false conjecture generation"
+    },
+    {
+      "architecture": "Mathematical Curiosity",
+      "number": 38,
+      "scope": "novel hash / increasing degree schedule; not learned curiosity"
+    },
+    {
+      "architecture": "Infinite Research Traversal",
+      "number": 39,
+      "scope": "unbounded rounds optional; finite stage resources"
+    },
+    {
+      "architecture": "Spectral Quantification",
+      "number": 40,
+      "scope": "finite rational domain equality quantifiers / native first-order"
+    },
+    {
+      "architecture": "Spectral Induction Omega",
+      "number": 41,
+      "scope": "polynomial invariant preservation / native sums"
+    },
+    {
+      "architecture": "Spectral Differential Logic",
+      "number": 42,
+      "scope": "polynomial derivative and ODE candidate checking"
+    },
+    {
+      "architecture": "Spectral Integral Logic",
+      "number": 43,
+      "scope": "polynomial definite integrals / convergent geometric series"
+    },
+    {
+      "architecture": "Spectral Topological Reasoning",
+      "number": 44,
+      "scope": "finite simple graph isomorphism invariants"
+    },
+    {
+      "architecture": "Spectral Category Geometry",
+      "number": 45,
+      "scope": "finite function composition equation"
+    },
+    {
+      "architecture": "Infinite Cone Reasoning",
+      "number": 46,
+      "scope": "continuous polynomial density with nonnegative shifted coefficients"
+    },
+    {
+      "architecture": "Multiscale Mathematical Vision",
+      "number": 47,
+      "scope": "normal form, evaluation, finite difference and native spectral histogram"
+    },
+    {
+      "architecture": "Algorithm Genesis",
+      "number": 48,
+      "scope": "verified straight-line register program"
+    },
+    {
+      "architecture": "Computational Cost Intelligence",
+      "number": 49,
+      "scope": "arithmetic operations, registers, observed rational bit sizes"
+    },
+    {
+      "architecture": "Self-Optimizing Inference",
+      "number": 50,
+      "scope": "cost-selected certified polynomial algorithms"
+    },
+    {
+      "architecture": "HARDY Absolute Omega",
+      "number": 51,
+      "scope": "check_node exact semantics, native HARDY where applicable"
+    },
+    {
+      "architecture": "Crucible Infinity Omega",
+      "number": 52,
+      "scope": "Field.audit, adversarial selftest"
+    },
+    {
+      "architecture": "Traversal Singularity Omega",
+      "number": 53,
+      "scope": "nested macros, composition; not all endomorphisms"
+    },
+    {
+      "architecture": "Physical Zero Phi Interface",
+      "number": 54,
+      "scope": "native Pico protocol; manual physical writing; simulation"
+    },
+    {
+      "architecture": "Spectral Executive Intelligence",
+      "number": 55,
+      "scope": "research scheduler; no general intelligence guarantee"
+    }
+  ],
+  "limitations": "Scoped implementations and partial research mechanisms; no claim that all broad roadmap aspirations are complete.",
+  "version": "omega-genesis-1.0"
+}
