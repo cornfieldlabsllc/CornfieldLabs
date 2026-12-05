@@ -1,0 +1,65 @@
+CornfieldLabs Discovery Frontier 1.0 | The Living Mathematics
+Robert W. Jones | CornfieldLabs LLC | Copyright 2026
+PolyForm Noncommercial 1.0.0
+Commercial licensing: CornfieldLabsllc@gmail.com
+
+FULL BENCHMARK: 30 cases; 6 polynomials, 9 graphs, 15 exponents.
+Formal certificate and independent reference checks: PASS
+Deterministic full discovery replay (excluding timing): PASS
+Selected nine-term polynomial identity replay: PASS
+Generated polynomial and modular-power Python execution: PASS
+Python compilation: PASS
+
+BENCHMARK RESULTS (operation counts, not speedups)
+graph_vs_best_fixed_warshall_order_per_case: {"baseline_total": 219321, "cases": 9, "losses": 8, "reduction_percent": -7.981452, "synthesized_total": 236826, "ties": 0, "wins": 1}
+graph_vs_natural_warshall: {"baseline_total": 260034, "cases": 9, "losses": 4, "reduction_percent": 8.924987, "synthesized_total": 236826, "ties": 0, "wins": 5}
+graph_vs_scc_row_unions_only_not_equal_total_work: {"baseline_total": 4434, "cases": 9, "losses": 9, "reduction_percent": -5241.136671, "synthesized_total": 236826, "ties": 0, "wins": 0}
+macro_calls_on_holdout: 18767
+macro_primitive_cost_is_reported: true
+polynomial_vs_best_fixed_horner_or_direct_cse: {"baseline_total": 8034, "cases": 6, "losses": 0, "reduction_percent": 0.871297, "synthesized_total": 7964, "ties": 0, "wins": 6}
+power_vs_best_greedy_window_width_per_exponent: {"baseline_total": 13620, "cases": 15, "losses": 0, "reduction_percent": 0.748899, "synthesized_total": 13518, "ties": 6, "wins": 9}
+power_vs_binary: {"baseline_total": 17838, "cases": 15, "losses": 0, "reduction_percent": 24.217962, "synthesized_total": 13518, "ties": 1, "wins": 14}
+synthesized_scc_vs_best_guarded_scc_row_unions: {"baseline_total": 2614, "cases": 9, "losses": 0, "reduction_percent": 0.0, "synthesized_total": 2614, "ties": 9, "wins": 0}
+synthesized_scc_vs_standard_scc_row_unions: {"baseline_total": 4434, "cases": 9, "losses": 0, "reduction_percent": 41.046459, "synthesized_total": 2614, "ties": 0, "wins": 9}
+
+SELFTEST
+{
+  "exhaustive_graph_order_controls": 3072,
+  "nested_external_macro": "PASS",
+  "quick_cases": 8,
+  "rehashed_invalid_evidence_rejected": 8,
+  "status": "PASS",
+  "symbolic_power_controls": 1280
+}
+
+TIMING (single local run; no statistical speedup claims)
+polynomial: synthesized 21.170 ms, reference 46.728 ms (evaluation only)
+power: synthesized 130.203 ms, reference 108.661 ms (evaluation only)
+SCC: synthesized 11.669 ms, unguarded 8.499 ms; guard probes 4434
+Discovery overhead for polynomial and power cases (includes power testing): 9103.343 ms
+
+COMPACT FORMAL IDENTITY CANDIDATE
+P = 2*y*z^2 - 3*y^2*z^2 + 3*x*z^2 - 2*x*y - 2*x*y*z^2 + x*y^2 - 3*x^2 + 2*x^2*y^3*z + x^3*y^2*z^2
+Q = y*(y*(2*x^2*y*z + x + (x^3-3)*z^2) - 2*x + (2-2*x)*z^2) + 3*x*z^2 - 3*x^2
+P = Q as formal integer polynomials, hence in every commutative ring with identity.
+22 primitive arithmetic operations versus 23 for best included fixed Horner+CSE baseline and 29 for direct CSE.
+Selected first strict improvement from scan of four nine-term polynomials; not a holdout statistic.
+Historical originality: UNESTABLISHED. The generated factorization is a specific research artifact, not a claimed new universal law.
+
+REPRODUCE
+python CornfieldLabs_Discovery_Frontier.py selftest
+python CornfieldLabs_Discovery_Frontier.py demo --out fresh.json
+python CornfieldLabs_Discovery_Frontier.py verify DISCOVERY_FRONTIER_EVIDENCE.json
+python CornfieldLabs_Discovery_Frontier.py replay DISCOVERY_FRONTIER_EVIDENCE.json
+python CornfieldLabs_Discovery_Frontier.py identity --out new_identity.json
+
+LIMITS
+Generated circuits are problem-specific candidates, not claims of previously unknown mathematical laws.
+Synthetic held-out families; no industrial or external benchmark.
+Fixed Horner+CSE orders and greedy windows are meaningful but not optimal or exhaustive competitors.
+Graph row unions are not total runtime; SCC condensation and fixed guarded SCC are stronger baselines. Skipping redundant reachable sets is known, not a claimed new theorem.
+Synthesis overhead is reported separately; operation savings need not imply wall-clock savings.
+Foundational arithmetic, graph invariants and finite search budgets remain.
+The learned guarded SCC policy ties the strongest included guarded baseline on all nine graphs; its ordinary Warshall policy loses eight of nine comparisons against best fixed order. Modular multiplication counts improve on some exponents; built-in pow remains a serious runtime competitor. No claim of superiority to optimized external implementations.
+
+The harvest becomes the seed. The seed becomes the harvest.
