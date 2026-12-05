@@ -1,0 +1,57 @@
+{
+  "xor_training_attempts": 77,
+  "cold": [
+    "UNRESOLVED",
+    1000
+  ],
+  "warm": [
+    "PROVED_FINITE_TARGET",
+    25
+  ],
+  "warm_including_xor_training": 102,
+  "cold_extended": [
+    "PROVED_FINITE_TARGET",
+    37848
+  ],
+  "parity_truth_table_000_to_111": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "targetless_attempts": 201,
+  "certified_laws": 7,
+  "addition_program": [
+    [
+      "D",
+      1,
+      2,
+      1
+    ],
+    [
+      "I",
+      0,
+      0
+    ],
+    [
+      "H"
+    ]
+  ],
+  "addition_status": "PROVED_ALL_NATURALS",
+  "termination_ranking": {
+    "weights": [
+      0,
+      2
+    ],
+    "offsets": [
+      0,
+      1,
+      0
+    ]
+  },
+  "certificate_verification_and_replay": "PASS"
+}
