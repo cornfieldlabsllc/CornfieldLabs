@@ -1,0 +1,51 @@
+{
+  "add_candidates": 178,
+  "add_program": [
+    [
+      "D",
+      1,
+      2,
+      1
+    ],
+    [
+      "I",
+      0,
+      0
+    ],
+    [
+      "H"
+    ]
+  ],
+  "add_status": "PROVED_ALL_NATURALS",
+  "autonomous_definitions_installed": 4,
+  "equational_proof_steps": 3,
+  "equational_result_nodes": 5,
+  "equational_start_nodes": 11,
+  "execution_controls": 458,
+  "finite_definitions": 5,
+  "finite_identities_checked": 132,
+  "inferred_addition_law": [
+    0,
+    1,
+    1
+  ],
+  "invalid_evidence_rejected": 15,
+  "parity_cold_attempts": 37848,
+  "parity_cold_nodes": 29,
+  "parity_warm_attempts": 25,
+  "parity_warm_nodes": 5,
+  "persistent_dependency_replay": "PASS",
+  "quotient_carrier_after": 2,
+  "quotient_carrier_before": 6,
+  "quotient_child_verified": true,
+  "quotient_partitions_tested": 203,
+  "scope": "arbitrary supported finite signatures and quotients; equations conditional on supplied axioms; bounded universal-machine synthesis and affine proof fragment",
+  "status": "PASS",
+  "successor_candidates": 2,
+  "targetless_discovery_replay": "PASS",
+  "targetless_program_candidates": 201,
+  "targetless_program_laws": 7,
+  "unbounded_affine_program_proofs": 2,
+  "version": "open-genesis-1.0",
+  "xor_nodes": 11
+}
