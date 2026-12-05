@@ -1,0 +1,314 @@
+{
+  "release": "CornfieldLabs_Rhizome_BSD_OS.py",
+  "size_bytes": 24035093,
+  "sha256": "c74081b60e56bcb03af431c384e00fd0f957671608b2e048646fb9397c2814c9",
+  "python_compile": "PASS",
+  "embedded_sources_compiled": 55,
+  "embedded_files": 306,
+  "bsd_python_files": 12,
+  "source_archive_preservation": {
+    "Last Harvest": 257,
+    "Determinant Singularity": 52,
+    "Genesis": 7,
+    "Rank Ascension": 10
+  },
+  "process_receipts": [
+    {
+      "argv": [
+        "CornfieldLabs_Rhizome_OS.py",
+        "selftest"
+      ],
+      "elapsed_seconds": 0.92,
+      "job": "selftest_rhizome_kernel",
+      "log": "logs/selftest_rhizome_kernel/1796455632058769720.log",
+      "log_hash": "ff228077d576eaa0e00bca362e8363bc858695608c27d5a259357eea2977daf6",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Open_Genesis.py",
+        "selftest"
+      ],
+      "elapsed_seconds": 1.423,
+      "job": "selftest_open_genesis",
+      "log": "logs/selftest_open_genesis/1796455633112108930.log",
+      "log_hash": "8a2900380ce23b4c46d023421876b8e969f1ed6328c0e1e83fae3e18ec75bf10",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "native/CornfieldLabs_Hardy.py",
+        "selftest"
+      ],
+      "elapsed_seconds": 1.02,
+      "job": "selftest_hardy",
+      "log": "logs/selftest_hardy/1796455634656011587.log",
+      "log_hash": "8136f44cb4ec7c46a8f43a8c241f0e5cd1c1eeaf6ffff043bd9ba72167220133",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Character_Genesis.py",
+        "selftest"
+      ],
+      "elapsed_seconds": 2.324,
+      "job": "selftest_character",
+      "log": "logs/selftest_character/1796455635798525274.log",
+      "log_hash": "ae805e4c448835359c52382b2febd915fe3f80059e85dd1ace532769220e261e",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Genesis.py",
+        "selftest"
+      ],
+      "elapsed_seconds": 8.752,
+      "job": "selftest_genesis",
+      "log": "logs/selftest_genesis/1796455638278986742.log",
+      "log_hash": "d626302022cbb87a0bfdf1b57e6bb2772b145f0fae62a9173111bc72f7992605",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Perpetual_Genesis.py",
+        "init",
+        "--root",
+        "/mnt/data/bsd_os_test/suite",
+        "--state",
+        "/mnt/data/bsd_os_test/perpetual"
+      ],
+      "elapsed_seconds": 0.775,
+      "job": "perpetual_init",
+      "log": "logs/perpetual_init/1796455650821055140.log",
+      "log_hash": "c111fb5dccca2f27a22465f106c13ff2b4f72f954bc9cdc2e77c3a76c66ad875",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Rhizome_OS.py",
+        "--db",
+        "/mnt/data/bsd_os_test/rhizome.sqlite",
+        "demo"
+      ],
+      "elapsed_seconds": 0.735,
+      "job": "rhizome_init",
+      "log": "logs/rhizome_init/1796455651714170675.log",
+      "log_hash": "3bd98b890046d5b8da63e3f1f3140d5c6dccf07f8ba20d6182c048a41140ade1",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Perpetual_Genesis.py",
+        "run",
+        "--trust-source",
+        "--root",
+        "/mnt/data/bsd_os_test/suite",
+        "--state",
+        "/mnt/data/bsd_os_test/perpetual",
+        "--steps",
+        "1",
+        "--slice-seconds",
+        "15.0"
+      ],
+      "elapsed_seconds": 2.971,
+      "job": "perpetual",
+      "log": "logs/perpetual/1796455655861017169.log",
+      "log_hash": "62d6a63dcab2b71afec40b887adcaf29e72bc5c4820fb0f08a410f5fc0b50f37",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Rhizome_OS.py",
+        "--db",
+        "/mnt/data/bsd_os_test/rhizome.sqlite",
+        "run",
+        "--steps",
+        "1"
+      ],
+      "elapsed_seconds": 0.722,
+      "job": "rhizome",
+      "log": "logs/rhizome/1796455658955696344.log",
+      "log_hash": "3d69428b714b7036c4953ef20cfdb5386020008f01e802a252455f51985a9164",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Genesis.py",
+        "verify",
+        "BSD_GENESIS_EVIDENCE.txt"
+      ],
+      "elapsed_seconds": 0.505,
+      "job": "genesis",
+      "log": "logs/genesis/1796455680524252340.log",
+      "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "returncode": null,
+      "scope": "process receipt, not a new theorem",
+      "status": "TIMEOUT"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Rank_Ascension.py",
+        "verify",
+        "BSD_RANK_ASCENSION_EVIDENCE.txt"
+      ],
+      "elapsed_seconds": 0.506,
+      "job": "rank_three",
+      "log": "logs/rank_three/1796455682216743231.log",
+      "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "returncode": null,
+      "scope": "process receipt, not a new theorem",
+      "status": "TIMEOUT"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Rhizome_OS.py",
+        "--db",
+        "/mnt/data/bsd_os_test/rhizome.sqlite",
+        "audit"
+      ],
+      "elapsed_seconds": 0.699,
+      "job": "rhizome_audit",
+      "log": "logs/rhizome_audit/1796455687273529882.log",
+      "log_hash": "69312845954838880542a19bd979631049c85ef56f4dbec3260e290d07b71be6",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Perpetual_Genesis.py",
+        "audit",
+        "--root",
+        "/mnt/data/bsd_os_test/suite",
+        "--state",
+        "/mnt/data/bsd_os_test/perpetual"
+      ],
+      "elapsed_seconds": 0.933,
+      "job": "perpetual_audit",
+      "log": "logs/perpetual_audit/1796455688078136211.log",
+      "log_hash": "8af9977bb3ef282561a5632d2c245cf57ae202a493adfc09fe6beef305dc6cbd",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Last_Harvest.py",
+        "verify",
+        "--out",
+        "LAST_HARVEST_EVIDENCE.txt",
+        "--field",
+        "{field}"
+      ],
+      "elapsed_seconds": 4.948,
+      "job": "replay_last_harvest",
+      "log": "logs/replay_last_harvest/1796455703367720893.log",
+      "log_hash": "4980c31c2592b2bd4daace07fa4aed8751d4630d7daa2abad2c5298bb3b6ac3f",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Determinant_Singularity.py",
+        "verify",
+        "BSD_DETERMINANT_SINGULARITY_EVIDENCE.txt"
+      ],
+      "elapsed_seconds": 7.051,
+      "job": "replay_determinant",
+      "log": "logs/replay_determinant/1796455713154068107.log",
+      "log_hash": "aec090aa135278dd2f70296efd9919d9542c5c31aa6fc20320d2e2da1700377f",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Arithmetic_Resonance.py",
+        "verify",
+        "BSD_ARITHMETIC_RESONANCE_EVIDENCE.txt"
+      ],
+      "elapsed_seconds": 1.27,
+      "job": "replay_arithmetic",
+      "log": "logs/replay_arithmetic/1796455754822537486.log",
+      "log_hash": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_BSD_Spectral_Extinction.py",
+        "verify",
+        "BSD_SPECTRAL_EXTINCTION_EVIDENCE.txt"
+      ],
+      "elapsed_seconds": 2.584,
+      "job": "replay_extinction",
+      "log": "logs/replay_extinction/1796455760198360950.log",
+      "log_hash": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Rhizome_OS.py",
+        "--db",
+        "/mnt/data/bsd_os_test/rhizome.sqlite",
+        "audit"
+      ],
+      "elapsed_seconds": 0.747,
+      "job": "rhizome_audit",
+      "log": "logs/rhizome_audit/1796455766120192983.log",
+      "log_hash": "69312845954838880542a19bd979631049c85ef56f4dbec3260e290d07b71be6",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    },
+    {
+      "argv": [
+        "CornfieldLabs_Perpetual_Genesis.py",
+        "audit",
+        "--root",
+        "/mnt/data/bsd_os_test/suite",
+        "--state",
+        "/mnt/data/bsd_os_test/perpetual"
+      ],
+      "elapsed_seconds": 0.783,
+      "job": "perpetual_audit",
+      "log": "logs/perpetual_audit/1796455766975316468.log",
+      "log_hash": "8af9977bb3ef282561a5632d2c245cf57ae202a493adfc09fe6beef305dc6cbd",
+      "returncode": 0,
+      "scope": "process receipt, not a new theorem",
+      "status": "EXIT_OK"
+    }
+  ],
+  "bounded_campaign": "Perpetual and Rhizome advanced one job each; Genesis and Rank Ascension replays deliberately used a 0.5-second slice and were requeued. An earlier combined command was interrupted by the outer execution environment.",
+  "tampered_log_rejection": "PASS; original log restored",
+  "restored_outer_journal_events": 27,
+  "outer_audit": "PASS",
+  "native_child_audits": "PASS",
+  "full_historical_replay": "NOT RUN",
+  "indefinite_run": "NOT TESTED",
+  "rank_four": "OPEN",
+  "universal_BSD": "OPEN",
+  "scope": "Process receipts and scoped mathematical replays; not a new BSD proof."
+}
