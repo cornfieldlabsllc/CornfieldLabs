@@ -1,0 +1,217 @@
+{
+  "audit_after": {
+    "event_chain": 60,
+    "external_observations": "not mathematical certificates",
+    "jobs_checked": 13,
+    "status": "PASS",
+    "verified_facts": 20
+  },
+  "audit_before": {
+    "event_chain": 56,
+    "external_observations": "not mathematical certificates",
+    "jobs_checked": 13,
+    "status": "PASS",
+    "verified_facts": 17
+  },
+  "discovery_slices": [
+    {
+      "attempt": 1,
+      "id": "4ebce49f9dae045673d6634a4edfa3e65f425f88a92fb47ce00344e2acb4fe24",
+      "kind": "discover",
+      "result": {
+        "candidates": 64,
+        "distinct_normal_forms": 31,
+        "generation": 1,
+        "new_facts": [
+          {
+            "id": "32d0a815917ff3fd6015a77af4ea8956af37bd59ac83189f2cae2b273a34badc",
+            "operation_reduction": 7
+          },
+          {
+            "id": "f0ab590f99d7972c426efe3be230f044c468aba995fd48e6d356f4b0ac4ec8a5",
+            "operation_reduction": 7
+          },
+          {
+            "id": "e33b89c6d02c395cee46e2bd86c332c28abfc4ef3a42af5383b1ec7dd1087dd0",
+            "operation_reduction": 5
+          }
+        ],
+        "strict_laws_found": 13
+      },
+      "status": "OPEN"
+    },
+    {
+      "attempt": 2,
+      "id": "4ebce49f9dae045673d6634a4edfa3e65f425f88a92fb47ce00344e2acb4fe24",
+      "kind": "discover",
+      "result": {
+        "candidates": 128,
+        "distinct_normal_forms": 38,
+        "generation": 2,
+        "new_facts": [
+          {
+            "id": "d836667d13bc7ec76501d164b7ff1ba29818d3ee880d2f1f47b001304a70deec",
+            "operation_reduction": 7
+          },
+          {
+            "id": "004f5ad5f0f126f9fa4597092c22d610cde2b7951ea044091f2b819ff711b125",
+            "operation_reduction": 6
+          },
+          {
+            "id": "78e31c748d44b5f220d12d3914790c3aafbceeee92d61f46647675bc06c030d8",
+            "operation_reduction": 6
+          }
+        ],
+        "strict_laws_found": 20
+      },
+      "status": "OPEN"
+    },
+    {
+      "attempt": 3,
+      "id": "4ebce49f9dae045673d6634a4edfa3e65f425f88a92fb47ce00344e2acb4fe24",
+      "kind": "discover",
+      "result": {
+        "candidates": 192,
+        "distinct_normal_forms": 78,
+        "generation": 3,
+        "new_facts": [
+          {
+            "id": "2ce22cf224cd0e3e1c489101d7501452e9f47f85fb441e0868d4f477fb9b49ea",
+            "operation_reduction": 5
+          },
+          {
+            "id": "439fc8908fef889e86cb2b7fa6282aba93c99b82c6497befb7063effb9f0452f",
+            "operation_reduction": 5
+          },
+          {
+            "id": "65a1ec099c38da82b36114e3a582c3c07fa7dcc65957978f9f37cf1a76c3188d",
+            "operation_reduction": 5
+          }
+        ],
+        "strict_laws_found": 53
+      },
+      "status": "OPEN"
+    },
+    {
+      "attempt": 4,
+      "id": "4ebce49f9dae045673d6634a4edfa3e65f425f88a92fb47ce00344e2acb4fe24",
+      "kind": "discover",
+      "result": {
+        "candidates": 256,
+        "distinct_normal_forms": 91,
+        "generation": 4,
+        "new_facts": [
+          {
+            "id": "211191aaaf43aebf43f582bf31cb1255d2280666bab073f61776c7a68c2cef46",
+            "operation_reduction": 7
+          },
+          {
+            "id": "bd818dcf7c92d2e0351ab96300f356af68c69c8e76c1bd534aad538b5a9ca0ee",
+            "operation_reduction": 7
+          },
+          {
+            "id": "66bf9b7c2efedcde098c9621e530a29205d8828bc8cc5d304acfe69c77dea03d",
+            "operation_reduction": 6
+          }
+        ],
+        "strict_laws_found": 46
+      },
+      "status": "OPEN"
+    }
+  ],
+  "elapsed_seconds": 3.223,
+  "initial_campaign": {
+    "events": 56,
+    "facts": {
+      "VERIFIED": 17
+    },
+    "jobs": {
+      "COMPUTED": 3,
+      "OBSERVED": 3,
+      "OPEN": 1,
+      "PROVED": 5,
+      "REFUTED": 1
+    },
+    "theories": 7,
+    "version": "rhizome-os-1.0"
+  },
+  "last_resumed_slice": {
+    "attempt": 5,
+    "id": "4ebce49f9dae045673d6634a4edfa3e65f425f88a92fb47ce00344e2acb4fe24",
+    "kind": "discover",
+    "result": {
+      "candidates": 320,
+      "distinct_normal_forms": 98,
+      "generation": 5,
+      "new_facts": [
+        {
+          "id": "1db239403234b536c87f0321f34a5f4d9aac40cfb4a5ff000ae47c637f53ff27",
+          "operation_reduction": 8
+        },
+        {
+          "id": "af50bc836bd2cc7fabbb04d819280820cc080e85dcd332f0463616b39406b6ab",
+          "operation_reduction": 7
+        },
+        {
+          "id": "ce624b24a4222122ad1390b147856ec037397952eeb86ba06e90cbdd1e6ab674",
+          "operation_reduction": 7
+        }
+      ],
+      "strict_laws_found": 70
+    },
+    "status": "OPEN"
+  },
+  "native_observations": [
+    {
+      "id": "09dab80ac1fafc49b0b35d26a906f36f60e2476866e00c13a2843dcd93ea4025",
+      "result": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\n  \"envelopes\": 3,\n  \"rejected\": 28,\n  \"rup_proofs\": 27,\n  \"sat_models\": 424,\n  \"seed\": 20261201,\n  \"status\": \"PASS\",\n  \"structural\": 2,\n  \"trials\": 40,\n  \"version\": \"hardy-1.0.0\"\n}\n",
+        "timeout_seconds": 5,
+        "type": "EXTERNAL_OBSERVATION_ONLY"
+      },
+      "status": "OBSERVED"
+    },
+    {
+      "id": "8ca980b4b29728dd61269110db4bff9ca99951328254546c976387c7548255a9",
+      "result": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\n  \"discovered_map\": [\n    \"0\",\n    \"0\",\n    \"1\",\n    \"-2\",\n    \"1\"\n  ],\n  \"first_degree\": 12,\n  \"second_degree\": 20,\n  \"learned_map_reused_without_discovery\": true,\n  \"identity_range_and_child_attacks_rejected\": 4,\n  \"negative_witness_replayed\": true,\n  \"RH\": \"UNRESOLVED\"\n}\n",
+        "timeout_seconds": 5,
+        "type": "EXTERNAL_OBSERVATION_ONLY"
+      },
+      "status": "OBSERVED"
+    },
+    {
+      "id": "cae3d04ce9046e71adf222db18d419753529a119ddce41ed1c35a42521b2bbe2",
+      "result": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\n  \"add_candidates\": 178,\n  \"add_program\": [\n    [\n      \"D\",\n      1,\n      2,\n      1\n    ],\n    [\n      \"I\",\n      0,\n      0\n    ],\n    [\n      \"H\"\n    ]\n  ],\n  \"add_status\": \"PROVED_ALL_NATURALS\",\n  \"autonomous_definitions_installed\": 4,\n  \"equational_proof_steps\": 3,\n  \"equational_result_nodes\": 5,\n  \"equational_start_nodes\": 11,\n  \"execution_controls\": 458,\n  \"finite_definitions\": 5,\n  \"finite_identities_checked\": 132,\n  \"inferred_addition_law\": [\n    0,\n    1,\n    1\n  ],\n  \"invalid_evidence_rejected\": 15,\n  \"parity_cold_attempts\": 37848,\n  \"parity_cold_nodes\": 29,\n  \"parity_warm_attempts\": 25,\n  \"parity_warm_nodes\": 5,\n  \"persistent_dependency_replay\": \"PASS\",\n  \"quotient_carrier_after\": 2,\n  \"quotient_carrier_before\": 6,\n  \"quotient_child_verified\": true,\n  \"quotient_partitions_tested\": 203,\n  \"scope\": \"arbitrary supported finite signatures and quotients; equations conditional on supplied axioms; bounded universal-machine synthesis and affine proof fragment\",\n  \"status\": \"PASS\",\n  \"successor_candidates\": 2,\n  \"targetless_discovery_replay\": \"PASS\",\n  \"targetless_program_candidates\": 201,\n  \"targetless_program_laws\": 7,\n  \"unbounded_affine_program_proofs\": 2,\n  \"version\": \"open-genesis-1.0\",\n  \"xor_nodes\": 11\n}\n",
+        "timeout_seconds": 5,
+        "type": "EXTERNAL_OBSERVATION_ONLY"
+      },
+      "status": "OBSERVED"
+    }
+  ],
+  "note": "Native exit codes/output are recorded observations, not accepted as proofs. All native mathematical claims remain scoped to their own checkers. This is a finite integration test, not an indefinite run.",
+  "resumed_campaign": {
+    "events": 60,
+    "facts": {
+      "VERIFIED": 20
+    },
+    "jobs": {
+      "COMPUTED": 3,
+      "OBSERVED": 3,
+      "OPEN": 1,
+      "PROVED": 5,
+      "REFUTED": 1
+    },
+    "theories": 7,
+    "version": "rhizome-os-1.0"
+  },
+  "source_sha256": "f705431aeca8b6bd1cfcc500c486fe14f3c7aaad060970f384eaadf7d06e8874",
+  "status": "PASS"
+}

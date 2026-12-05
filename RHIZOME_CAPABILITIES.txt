@@ -1,0 +1,31 @@
+{
+  "implemented": [
+    "many-sorted first-order logic",
+    "standard rational and natural arithmetic",
+    "natural induction rule",
+    "acyclic definitions",
+    "declared axiom theories",
+    "finite model certificates",
+    "polynomial law synthesis",
+    "exact finite spectral order",
+    "exact linear systems",
+    "descriptive sample regression",
+    "persistent job scheduler",
+    "theory extension and replay",
+    "trusted native subprocess adapters"
+  ],
+  "kernel": "rhizome-fol-1.0",
+  "not_implemented": [
+    "complete set theory or dependent type theory library",
+    "general analysis/analytic continuation proof library",
+    "general arithmetic geometry library",
+    "unrestricted semantic theory invention",
+    "complete proof search",
+    "independent formal verification of this kernel",
+    "automatic certification of arbitrary external verifiers",
+    "BSD or other Millennium Prize solution"
+  ],
+  "operational_limits": "No default global campaign cap. Finite CPU/memory/disk, Python recursion, per-slice budgets, explicit user interruptions and unsupported semantics remain.",
+  "trust": "Declared axioms remain assumptions. External outputs are observations; only native proof certificates can enter theorem memory.",
+  "version": "rhizome-os-1.0"
+}
