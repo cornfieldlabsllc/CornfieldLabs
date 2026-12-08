@@ -1,4 +1,4 @@
-# 🌽 The Law of Spectral Integrity
+Kiki# 🌽 The Law of Spectral Integrity
 
 ## The Living Mathematics | Complete 74-Law Practitioner Edition
 
@@ -1353,7 +1353,7 @@ Robert W. Jones. *The Law of Spectral Integrity: A Complete Operator-Theoretic R
 
 - Related OSF DOI recorded in the archived Jones research bibliography: [10.17605/OSF.IO/KP8BM](https://doi.org/10.17605/OSF.IO/KP8BM)
 - Archived file identifier: [osf.io/prb8m](https://osf.io/prb8m)
-- Bibliographic provenance: `Jones_Research_Lineage.bib` and `Jones_Before_the_Machine_Historical_Whitepaper.tex`.
+
 - Related earlier Riemann Hypothesis operator manuscript cited in the original paper: [10.17605/OSF.IO/E8VFB](https://doi.org/10.17605/OSF.IO/E8VFB).
 
 Live DOI resolution could not be independently confirmed at preparation of this README; the related DOI and file identifier above are reproduced from the archived records. The DOI is not represented as a DOI for the 2026 software.
