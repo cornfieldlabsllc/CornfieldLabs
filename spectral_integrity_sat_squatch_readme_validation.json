@@ -1,0 +1,1600 @@
+{
+  "scope": "Bounded tutorial laboratories, not universal problem proofs or historical benchmark reruns.",
+  "labs": [
+    {
+      "law": 75,
+      "title": "Prime-power modular rank reserve",
+      "status": "PASS",
+      "result": {
+        "masks": 272,
+        "counterexample_nullity": 2
+      }
+    },
+    {
+      "law": 76,
+      "title": "Frobenius inverse regeneration",
+      "status": "PASS",
+      "result": {
+        "inverses": 128
+      }
+    },
+    {
+      "law": 77,
+      "title": "Coprime-radix complete section visibility",
+      "status": "PASS",
+      "result": {
+        "depth": 1,
+        "period": 16,
+        "weight": 3,
+        "ternary_exponent": 4,
+        "rank": 16,
+        "inverse_weight": 3,
+        "inverse_hex": "0x2820"
+      }
+    },
+    {
+      "law": 78,
+      "title": "Finite matched-section insufficiency",
+      "status": "PASS",
+      "result": {
+        "depth": 1,
+        "period": 16,
+        "matched_columns": 3,
+        "exact_matched_rank": 2,
+        "full_ternary_rank": 16,
+        "missing_dimensions": 14,
+        "queries": [
+          {
+            "shift": 1,
+            "verdict": "UNSAT",
+            "dual_witness": [
+              4,
+              12
+            ]
+          },
+          {
+            "shift": 2,
+            "verdict": "UNSAT",
+            "dual_witness": [
+              3,
+              11
+            ]
+          },
+          {
+            "shift": 3,
+            "verdict": "UNSAT",
+            "dual_witness": [
+              2,
+              10
+            ]
+          },
+          {
+            "shift": 4,
+            "verdict": "UNSAT",
+            "dual_witness": [
+              1,
+              9
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "law": 79,
+      "title": "Prime-power cylinder self-inversion",
+      "status": "PASS",
+      "result": [
+        {
+          "depth": 1,
+          "shift": 6,
+          "weight": 3
+        },
+        {
+          "depth": 2,
+          "shift": 118,
+          "weight": 9
+        },
+        {
+          "depth": 3,
+          "shift": 374,
+          "weight": 27
+        }
+      ]
+    },
+    {
+      "law": 80,
+      "title": "Folded spectral inverse regeneration",
+      "status": "PASS",
+      "result": {
+        "folded_inverses": 128
+      }
+    },
+    {
+      "law": 81,
+      "title": "Permutation-invariant Gram inversion",
+      "status": "PASS",
+      "result": {
+        "dimension": 16,
+        "inverse_verified": true
+      }
+    },
+    {
+      "law": 82,
+      "title": "Certified inverse-program synthesis",
+      "status": "PASS",
+      "result": {
+        "minimum_j": 1,
+        "attempts": [
+          {
+            "j": 0,
+            "verdict": "SAT",
+            "counterexample_b": 239
+          },
+          {
+            "j": 1,
+            "verdict": "UNSAT"
+          }
+        ]
+      }
+    },
+    {
+      "law": 83,
+      "title": "Clause-to-spectral recovery",
+      "status": "PASS",
+      "result": {
+        "clauses": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            -1,
+            -2,
+            3
+          ],
+          [
+            -1,
+            2,
+            -3
+          ],
+          [
+            1,
+            -2,
+            -3
+          ]
+        ],
+        "recovered": [
+          [
+            7,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "law": 84,
+      "title": "Fail-closed spectral solving and conflict transport",
+      "status": "PASS",
+      "result": [
+        "SAT",
+        "UNSAT"
+      ]
+    },
+    {
+      "law": 85,
+      "title": "Low-rank spectral defect budget",
+      "status": "PASS",
+      "result": {
+        "perturbation_rank": 2,
+        "defect_rank": 8
+      }
+    },
+    {
+      "law": 86,
+      "title": "Matrix-free defect orbit compression",
+      "status": "PASS",
+      "result": {
+        "orbit_dimension": 5,
+        "defect_rank": 8,
+        "relation": 42
+      }
+    },
+    {
+      "law": 87,
+      "title": "Exact defect polynomial repair",
+      "status": "PASS",
+      "result": {
+        "degree": 5,
+        "relation": 32,
+        "repair_polynomial": 31,
+        "status": "SOLVED"
+      }
+    },
+    {
+      "law": 88,
+      "title": "Certified dual defect transport",
+      "status": "PASS",
+      "result": {
+        "verdict": "UNSAT",
+        "conflict": [
+          1,
+          -5,
+          8
+        ],
+        "forced": [
+          {
+            "variable": 0,
+            "combination": 32785,
+            "value": 0
+          },
+          {
+            "variable": 4,
+            "combination": 25088,
+            "value": 1
+          },
+          {
+            "variable": 7,
+            "combination": 1741,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "law": 89,
+      "title": "Low-dimensional invertibility witness",
+      "status": "PASS",
+      "result": {
+        "reduced_matrix": [
+          3,
+          2
+        ],
+        "reduced_dimension": 2
+      }
+    },
+    {
+      "law": 90,
+      "title": "Rectangular defect transport",
+      "status": "PASS",
+      "result": {
+        "status": "AFFINE",
+        "origin": 1,
+        "kernel": [
+          7
+        ],
+        "d": 1,
+        "reduced_rank": 0
+      }
+    },
+    {
+      "law": 91,
+      "title": "Exact nullspace conservation",
+      "status": "PASS",
+      "result": {
+        "status": "AFFINE",
+        "origin": 6,
+        "kernel": [
+          7
+        ],
+        "d": 1,
+        "reduced_rank": 0
+      }
+    },
+    {
+      "law": 92,
+      "title": "Dual inconsistency transport",
+      "status": "PASS",
+      "result": {
+        "status": "INCONSISTENT",
+        "witness": 3,
+        "d": 3
+      }
+    },
+    {
+      "law": 93,
+      "title": "Nonlinear affine quotient",
+      "status": "PASS",
+      "result": {
+        "original_variables": 3,
+        "free_parameters": 2,
+        "quotient_clauses": 1
+      }
+    },
+    {
+      "law": 94,
+      "title": "Defect budget under deletion and perturbation",
+      "status": "PASS",
+      "result": {
+        "reference_defect": 2,
+        "blind_defect": 2
+      }
+    },
+    {
+      "law": 95,
+      "title": "Certified affine freedom accumulation",
+      "status": "PASS",
+      "result": {
+        "status": "COMPLETE",
+        "models": [
+          5,
+          3,
+          6
+        ],
+        "origin": 5,
+        "basis": [
+          6,
+          3
+        ],
+        "terminal": "law95_outside_2"
+      }
+    },
+    {
+      "law": 96,
+      "title": "Dual separating-query completeness",
+      "status": "PASS",
+      "result": {
+        "dual_basis": [
+          7
+        ],
+        "separation": "UNSAT"
+      }
+    },
+    {
+      "law": 97,
+      "title": "Optimal exact affine compression",
+      "status": "PASS",
+      "result": {
+        "affine_dimension": 2,
+        "original_dimension": 3,
+        "quotient_variables": 5
+      }
+    },
+    {
+      "law": 98,
+      "title": "Affine regeneration and fixed-point integrity",
+      "status": "PASS",
+      "result": {
+        "origin": 5,
+        "basis": [
+          3
+        ]
+      }
+    },
+    {
+      "law": 99,
+      "title": "Local visibility obstruction",
+      "status": "PASS",
+      "result": {
+        "proper_projection_size": 4,
+        "global_size": 4
+      }
+    },
+    {
+      "law": 100,
+      "title": "Certified nonlinear spectral lifting",
+      "status": "PASS",
+      "result": {
+        "features": 7,
+        "identity_dimension": 3,
+        "evaluation_rank": 4
+      }
+    },
+    {
+      "law": 101,
+      "title": "Spectral Hilbert rank saturation",
+      "status": "PASS",
+      "result": {
+        "ranks": [
+          1,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "law": 102,
+      "title": "Degree-bounded Boolean closure",
+      "status": "PASS",
+      "result": {
+        "quadratic_closure": 8,
+        "cubic_closure": 7
+      }
+    },
+    {
+      "law": 103,
+      "title": "Nonlinear coordinate regeneration",
+      "status": "PASS",
+      "result": {
+        "coordinates": [
+          0,
+          1
+        ],
+        "trials": 5,
+        "polynomials": {
+          "2": 8
+        }
+      }
+    },
+    {
+      "law": 104,
+      "title": "Exact nonlinear quotient and freedom lower bound",
+      "status": "PASS",
+      "result": {
+        "optimal_parameters": 2,
+        "residual_clauses": 0,
+        "solutions": 4
+      }
+    },
+    {
+      "law": 105,
+      "title": "Boolean multiplication regeneration",
+      "status": "PASS",
+      "result": {
+        "regenerated_rank": 4,
+        "parents": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "law": 106,
+      "title": "Dual spectral deficit conservation",
+      "status": "PASS",
+      "result": {
+        "initial_deficit": 7,
+        "decided_queries": 7
+      }
+    },
+    {
+      "law": 107,
+      "title": "Proof-carrying spectral closure",
+      "status": "PASS",
+      "result": {
+        "rank": 4,
+        "identities": 3,
+        "features": 7
+      }
+    },
+    {
+      "law": 108,
+      "title": "Ideal closure versus one-step degree closure",
+      "status": "PASS",
+      "result": {
+        "solutions": 14,
+        "ideal_dimension": 18
+      }
+    },
+    {
+      "law": 109,
+      "title": "Irreducible generator reserve and sharp delayed discovery",
+      "status": "PASS",
+      "result": {
+        "identity_dimensions": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "final_reserve": 1
+      }
+    },
+    {
+      "law": 110,
+      "title": "Filtered Macaulay proof transport",
+      "status": "PASS",
+      "result": {
+        "nominal_rank": 10,
+        "reduced_rank": 12
+      }
+    },
+    {
+      "law": 111,
+      "title": "Cancellation reserve and exact degree-fall extraction",
+      "status": "PASS",
+      "result": {
+        "rank": 7,
+        "high_rank": 4,
+        "low_rank": 3,
+        "target": 3
+      }
+    },
+    {
+      "law": 112,
+      "title": "Dual degree-budget obstruction",
+      "status": "PASS",
+      "result": {
+        "dual_witness": 13
+      }
+    },
+    {
+      "law": 113,
+      "title": "Proof-support optimality via SAT",
+      "status": "PASS",
+      "result": {
+        "minimum": 3,
+        "selection": 100,
+        "queries": [
+          [
+            2,
+            "UNSAT",
+            "law113_search_2"
+          ],
+          [
+            3,
+            "SAT",
+            "law113_search_3"
+          ],
+          [
+            3,
+            "SAT",
+            "law113_endpoint_3"
+          ],
+          [
+            2,
+            "UNSAT",
+            "law113_endpoint_2"
+          ]
+        ]
+      }
+    },
+    {
+      "law": 114,
+      "title": "Boolean pointwise proof completeness and reusable multiplier programs",
+      "status": "PASS",
+      "result": {
+        "multipliers": [
+          204,
+          207,
+          0
+        ],
+        "target": 3
+      }
+    },
+    {
+      "law": 115,
+      "title": "Signed-cube proof regeneration",
+      "status": "PASS",
+      "result": {
+        "factored_module": 50332416,
+        "potential_products": 4
+      }
+    },
+    {
+      "law": 116,
+      "title": "Factored module support versus expanded support",
+      "status": "PASS",
+      "result": {
+        "minimum": 1,
+        "selection": 32768,
+        "queries": [
+          [
+            0,
+            "UNSAT",
+            "law116_search_0"
+          ],
+          [
+            1,
+            "SAT",
+            "law116_endpoint_1"
+          ],
+          [
+            0,
+            "UNSAT",
+            "law116_endpoint_0"
+          ]
+        ]
+      }
+    },
+    {
+      "law": 117,
+      "title": "Shared-prefix gate conservation",
+      "status": "PASS",
+      "result": {
+        "shared_gates": 3,
+        "separate_gates": 5
+      }
+    },
+    {
+      "law": 118,
+      "title": "Exact bounded shared-circuit synthesis",
+      "status": "PASS",
+      "result": {
+        "optimal": true,
+        "cost": 3,
+        "selections": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "queries": [
+          {
+            "budget": 2,
+            "verdict": "UNSAT",
+            "job": "law118_gates_2"
+          }
+        ],
+        "score": [
+          3,
+          5,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "law": 119,
+      "title": "Proof vocabulary obstruction and rank floor",
+      "status": "PASS",
+      "result": {
+        "target": 3,
+        "factored_gates": 2,
+        "previous_grammar_gates": 3
+      }
+    },
+    {
+      "law": 120,
+      "title": "Provenance-typed spectral circuits",
+      "status": "PASS",
+      "result": {
+        "unproved_target_rejected": true
+      }
+    },
+    {
+      "law": 121,
+      "title": "Exact bounded DAG synthesis",
+      "status": "PASS",
+      "result": {
+        "minimum": 1,
+        "program": [
+          [
+            "AND",
+            4,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "law": 122,
+      "title": "Exact tagged semantic state quotient",
+      "status": "PASS",
+      "result": {
+        "states_per_layer": [
+          1,
+          9,
+          54
+        ]
+      }
+    },
+    {
+      "law": 123,
+      "title": "Multiplicative proof novelty reserve",
+      "status": "PASS",
+      "result": {
+        "lower_bounds": {
+          "and_floor": 1,
+          "node_floor": 1
+        },
+        "proof_AND": 1
+      }
+    },
+    {
+      "law": 124,
+      "title": "Counterexample-guided spectral circuit completion",
+      "status": "PASS",
+      "result": {
+        "refinement_history": [
+          {
+            "job": "law124_k1_r0",
+            "rows": [
+              0
+            ],
+            "verdict": "SAT",
+            "counterexample": 1
+          },
+          {
+            "job": "law124_k1_r1",
+            "rows": [
+              0,
+              1
+            ],
+            "verdict": "SAT",
+            "counterexample": 3
+          },
+          {
+            "job": "law124_k1_r2",
+            "rows": [
+              0,
+              1,
+              3
+            ],
+            "verdict": "SAT"
+          }
+        ],
+        "program": [
+          [
+            "AND",
+            4,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "law": 125,
+      "title": "Typed spectral operator abstraction",
+      "status": "PASS",
+      "result": {
+        "name": "degree_fall",
+        "outputs": [
+          4
+        ],
+        "program": [
+          [
+            "XOR",
+            1,
+            2
+          ],
+          [
+            "AND",
+            0,
+            3
+          ]
+        ],
+        "roles": [
+          "~x1",
+          "G1",
+          "G2"
+        ],
+        "source_record_sha256": "5aa217a77560b772b4a2bb9a46804d3484d612dc289ad5d555d9ee61584862d4",
+        "tags": [
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "law": 126,
+      "title": "Exact spectral semantic fingerprint",
+      "status": "PASS",
+      "result": {
+        "tags": [
+          0,
+          1,
+          1
+        ],
+        "anf": [
+          40
+        ],
+        "output_tags": [
+          1
+        ]
+      }
+    },
+    {
+      "law": 127,
+      "title": "Zero Phi append-only integrity",
+      "status": "PASS",
+      "result": {
+        "records": 1025,
+        "historical_byte_drift": 0,
+        "checkpoint": [
+          1,
+          "a2a6ae437eb3fb90b0c1bccd429cceaa67dabece431124b90003cfd35a558138"
+        ]
+      }
+    },
+    {
+      "law": 128,
+      "title": "Certified transfer and amortized synthesis",
+      "status": "PASS",
+      "result": {
+        "verdict": "UNSAT",
+        "job": "law128",
+        "binding": [
+          [
+            "~x1",
+            15,
+            0
+          ],
+          [
+            "G1",
+            130,
+            1
+          ],
+          [
+            "G2",
+            42,
+            1
+          ]
+        ],
+        "target": [
+          8
+        ],
+        "n": 3,
+        "macro_sha256": "674b484f58e5a9845652acaa11fe437befe3b58d0742757419c8c44f8ed641e1"
+      }
+    },
+    {
+      "law": 129,
+      "title": "Context-bound negative memory and fail-closed recall",
+      "status": "PASS",
+      "result": {
+        "counterexample": 0,
+        "negative_rejected": true,
+        "positive_unchanged": true
+      }
+    }
+  ],
+  "passed": 55,
+  "failed": 0,
+  "native_jobs": [
+    {
+      "name": "law75_nontrivial_kernel",
+      "variables": 8,
+      "clauses": 21,
+      "verdict": "SAT",
+      "seconds": 0.0013215290000516688,
+      "cnf_sha256": "2e597cbe9b33b4c024f71e40dce4dc91758744eecc2eff8404d8a0753f5f69b1",
+      "verified": true
+    },
+    {
+      "name": "matched_L1_shift1",
+      "variables": 7,
+      "clauses": 19,
+      "verdict": "UNSAT",
+      "seconds": 0.0015603749998263083,
+      "cnf_sha256": "228a1ec063e23deea437ec3461a4c68abcf24c861630482f5981376209209147",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "5f1aff329a9feb1b96b54b61cb92e79bfe703965607f05959a5f23c681440169"
+    },
+    {
+      "name": "dual_L1_shift1",
+      "variables": 3,
+      "clauses": 7,
+      "verdict": "SAT",
+      "seconds": 0.0012683999993896578,
+      "cnf_sha256": "864638700e68e6d68c2c3c75fe26630a136534d4ea94cbff37b549a0a57d58ec",
+      "verified": true
+    },
+    {
+      "name": "matched_L1_shift2",
+      "variables": 9,
+      "clauses": 28,
+      "verdict": "UNSAT",
+      "seconds": 0.0012429620001057629,
+      "cnf_sha256": "ddfcacadf197ab3d9599892531b37056185e071ac425cbef1b4b50aa489d1eb3",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "5f1aff329a9feb1b96b54b61cb92e79bfe703965607f05959a5f23c681440169"
+    },
+    {
+      "name": "dual_L1_shift2",
+      "variables": 3,
+      "clauses": 7,
+      "verdict": "SAT",
+      "seconds": 0.0011215809990972048,
+      "cnf_sha256": "8deb6cb8050fad8a881f94638488291948b1aa56a01b5a9994a4404a879e70ad",
+      "verified": true
+    },
+    {
+      "name": "matched_L1_shift3",
+      "variables": 7,
+      "clauses": 19,
+      "verdict": "UNSAT",
+      "seconds": 0.0011237549988436513,
+      "cnf_sha256": "228a1ec063e23deea437ec3461a4c68abcf24c861630482f5981376209209147",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "5f1aff329a9feb1b96b54b61cb92e79bfe703965607f05959a5f23c681440169"
+    },
+    {
+      "name": "dual_L1_shift3",
+      "variables": 3,
+      "clauses": 7,
+      "verdict": "SAT",
+      "seconds": 0.0011315360006847186,
+      "cnf_sha256": "1fa67f031fb223f9f439109adf01eab21eea9813e568ea748f0eff835f8127b0",
+      "verified": true
+    },
+    {
+      "name": "matched_L1_shift4",
+      "variables": 7,
+      "clauses": 19,
+      "verdict": "UNSAT",
+      "seconds": 0.0009153939990937943,
+      "cnf_sha256": "228a1ec063e23deea437ec3461a4c68abcf24c861630482f5981376209209147",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "5f1aff329a9feb1b96b54b61cb92e79bfe703965607f05959a5f23c681440169"
+    },
+    {
+      "name": "dual_L1_shift4",
+      "variables": 3,
+      "clauses": 7,
+      "verdict": "SAT",
+      "seconds": 0.0012081599998055026,
+      "cnf_sha256": "55a0044155ce3fc2a99fb62c117fc699b6ecdbddd17599ec0141b515df7fd853",
+      "verified": true
+    },
+    {
+      "name": "law81_inverse",
+      "variables": 192,
+      "clauses": 561,
+      "verdict": "UNSAT",
+      "seconds": 0.008280929001557524,
+      "cnf_sha256": "347ad018f32c58741997e71e8849b1e04d846a52c777affd967f4060b63b4d0b",
+      "verified": true,
+      "rup_steps": 1102,
+      "proof_sha256": "d01edb87809c6d82db8766dda1337d6555ff8ba9180476db0d1e2c9bfc3b19c6"
+    },
+    {
+      "name": "law82_j0",
+      "variables": 96,
+      "clauses": 281,
+      "verdict": "SAT",
+      "seconds": 0.0017264430007344345,
+      "cnf_sha256": "bfae72bd90f7b62a6b992cc45d436ce96a264e2b5a063aa0a468024cc1f68a42",
+      "verified": true
+    },
+    {
+      "name": "law82_j1",
+      "variables": 96,
+      "clauses": 281,
+      "verdict": "UNSAT",
+      "seconds": 0.003016794998984551,
+      "cnf_sha256": "94d85394310743e7ed3aed8ce7231926a2a2b5d6d652a86556e633efc448ca47",
+      "verified": true,
+      "rup_steps": 272,
+      "proof_sha256": "278b95c8729486dfc5990aca310557fa7643a152cab8d00fd1b342fe5f34bb8c"
+    },
+    {
+      "name": "law93_quotient",
+      "variables": 2,
+      "clauses": 1,
+      "verdict": "SAT",
+      "seconds": 0.0014617359993280843,
+      "cnf_sha256": "0800169e860f9787c06f93fda5b53358492aa00f2ee2ce2e6931e4c6335ded7e",
+      "verified": true
+    },
+    {
+      "name": "law95_seed",
+      "variables": 3,
+      "clauses": 4,
+      "verdict": "SAT",
+      "seconds": 0.0012358099993434735,
+      "cnf_sha256": "035991cd8f6d3f4c305b06145bbaf3f7cb29cc3b3a43edb40838567f0d3a3319",
+      "verified": true
+    },
+    {
+      "name": "law95_outside_0",
+      "variables": 9,
+      "clauses": 20,
+      "verdict": "SAT",
+      "seconds": 0.0010695620003389195,
+      "cnf_sha256": "9891e0cf7fda2610b5028ed5c4286d635063325b305077d3a6538e1f7e713887",
+      "verified": true
+    },
+    {
+      "name": "law95_outside_1",
+      "variables": 8,
+      "clauses": 19,
+      "verdict": "SAT",
+      "seconds": 0.0011006679997080937,
+      "cnf_sha256": "fba07ff180ee1564080af11cc97f97783948c44ff839a9b5dc922be64752b47a",
+      "verified": true
+    },
+    {
+      "name": "law95_outside_2",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0011262470015935833,
+      "cnf_sha256": "f6c915c814dda8c1cede195321bed30ff363190b4ad7aa375ff093d9d9bcd09d",
+      "verified": true,
+      "rup_steps": 4,
+      "proof_sha256": "77aeb59dd2cddffe4fdd01b4110ca01ba1001fe6fc76e631185b827da455f813"
+    },
+    {
+      "name": "law96_complete",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.001466683001126512,
+      "cnf_sha256": "f6c915c814dda8c1cede195321bed30ff363190b4ad7aa375ff093d9d9bcd09d",
+      "verified": true,
+      "rup_steps": 4,
+      "proof_sha256": "77aeb59dd2cddffe4fdd01b4110ca01ba1001fe6fc76e631185b827da455f813"
+    },
+    {
+      "name": "law97_quotient",
+      "variables": 5,
+      "clauses": 13,
+      "verdict": "SAT",
+      "seconds": 0.0011892500006069895,
+      "cnf_sha256": "0e5f72598a4760b52ab72fc8e0dc51d43d4e1bae93bbfed27f5f877532c93ce0",
+      "verified": true
+    },
+    {
+      "name": "law100_seed",
+      "variables": 6,
+      "clauses": 13,
+      "verdict": "SAT",
+      "seconds": 0.0012134759999753442,
+      "cnf_sha256": "bd6da3effddacb8224ae34274d68bd52e29998e2b12fb1b6c07b5e94a489231b",
+      "verified": true
+    },
+    {
+      "name": "law100_outside_0",
+      "variables": 18,
+      "clauses": 44,
+      "verdict": "SAT",
+      "seconds": 0.0012848820006183814,
+      "cnf_sha256": "a059ebaecdc8ce0d09760aa9e2fcab81c4a6f78c6f153a4b0b1383c22d9731b6",
+      "verified": true
+    },
+    {
+      "name": "law100_outside_1",
+      "variables": 20,
+      "clauses": 55,
+      "verdict": "SAT",
+      "seconds": 0.0016773460010881536,
+      "cnf_sha256": "b5270fb2a7a29585343a191dbc8491b368b8d3433eb37df25fe776a8169c3d5f",
+      "verified": true
+    },
+    {
+      "name": "law100_outside_2",
+      "variables": 22,
+      "clauses": 66,
+      "verdict": "SAT",
+      "seconds": 0.00114625599962892,
+      "cnf_sha256": "b8c96cf0c1cffea8b6b1d6772c1d5970238c1a849cdaf13c1a2053a71e8df9b0",
+      "verified": true
+    },
+    {
+      "name": "law100_outside_3",
+      "variables": 15,
+      "clauses": 41,
+      "verdict": "UNSAT",
+      "seconds": 0.0012085689995728899,
+      "cnf_sha256": "83fb0a836cc7aa301baea104cf5309be30716abc4a0c469b744698037a4562b2",
+      "verified": true,
+      "rup_steps": 3,
+      "proof_sha256": "3e116029db6b009c04346ec51cbcac0209b63731c87971da3a7b0f82986bc8c1"
+    },
+    {
+      "name": "law106_d2_step0",
+      "variables": 6,
+      "clauses": 13,
+      "verdict": "SAT",
+      "seconds": 0.0014173489998938749,
+      "cnf_sha256": "bd6da3effddacb8224ae34274d68bd52e29998e2b12fb1b6c07b5e94a489231b",
+      "verified": true
+    },
+    {
+      "name": "law106_d2_step1",
+      "variables": 6,
+      "clauses": 14,
+      "verdict": "SAT",
+      "seconds": 0.0012495800001488533,
+      "cnf_sha256": "51f2c16fff4a0ace53301a2ac72843db32d0bfe20bfd36069be0fe337aa01f39",
+      "verified": true
+    },
+    {
+      "name": "law106_d2_step2",
+      "variables": 6,
+      "clauses": 14,
+      "verdict": "SAT",
+      "seconds": 0.0012525550009740982,
+      "cnf_sha256": "5d0d0d00db9306860da8f6bb1eb5434d06d5fcc8583d17d08a5da557849b0547",
+      "verified": true
+    },
+    {
+      "name": "law106_d2_step3",
+      "variables": 8,
+      "clauses": 22,
+      "verdict": "SAT",
+      "seconds": 0.0009981459988921415,
+      "cnf_sha256": "2124f8fb89aae09d1f208906008997974cb4de22c4ffceb34001526fbe57dcd5",
+      "verified": true
+    },
+    {
+      "name": "law106_d2_step4",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0014117310001893202,
+      "cnf_sha256": "c0fecc06bcc63eeca77b6e9f4165f6f5acf2ab192d8512c0016b2dd78d100797",
+      "verified": true,
+      "rup_steps": 3,
+      "proof_sha256": "34d2b6ed0b268a0f38767f454ecd29c12625a63c258788a9f28de486d9e9d958"
+    },
+    {
+      "name": "law106_d2_step5",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0012693589997070376,
+      "cnf_sha256": "f7f145c1cf50ad85d862bed7ad4c761be61c0ee5c53cc6f9c7f75d42d4875294",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "b7d379cb3d9c001c9c511b6cdfca9679993e8a2c73bc921014089ead9ac75a18"
+    },
+    {
+      "name": "law106_d2_step6",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0010583749990473734,
+      "cnf_sha256": "29baf8460f5eb10dc799f473bcd9fecb651a0300958f8e3c29cf622ab48f014e",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "b7d379cb3d9c001c9c511b6cdfca9679993e8a2c73bc921014089ead9ac75a18"
+    },
+    {
+      "name": "law107_d2_step0",
+      "variables": 6,
+      "clauses": 13,
+      "verdict": "SAT",
+      "seconds": 0.0012014989988529123,
+      "cnf_sha256": "bd6da3effddacb8224ae34274d68bd52e29998e2b12fb1b6c07b5e94a489231b",
+      "verified": true
+    },
+    {
+      "name": "law107_d2_step1",
+      "variables": 6,
+      "clauses": 14,
+      "verdict": "SAT",
+      "seconds": 0.0013876259999960894,
+      "cnf_sha256": "51f2c16fff4a0ace53301a2ac72843db32d0bfe20bfd36069be0fe337aa01f39",
+      "verified": true
+    },
+    {
+      "name": "law107_d2_step2",
+      "variables": 6,
+      "clauses": 14,
+      "verdict": "SAT",
+      "seconds": 0.0013638799991895212,
+      "cnf_sha256": "5d0d0d00db9306860da8f6bb1eb5434d06d5fcc8583d17d08a5da557849b0547",
+      "verified": true
+    },
+    {
+      "name": "law107_d2_step3",
+      "variables": 8,
+      "clauses": 22,
+      "verdict": "SAT",
+      "seconds": 0.001082752000002074,
+      "cnf_sha256": "2124f8fb89aae09d1f208906008997974cb4de22c4ffceb34001526fbe57dcd5",
+      "verified": true
+    },
+    {
+      "name": "law107_d2_step4",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0011318239994579926,
+      "cnf_sha256": "c0fecc06bcc63eeca77b6e9f4165f6f5acf2ab192d8512c0016b2dd78d100797",
+      "verified": true,
+      "rup_steps": 3,
+      "proof_sha256": "34d2b6ed0b268a0f38767f454ecd29c12625a63c258788a9f28de486d9e9d958"
+    },
+    {
+      "name": "law107_d2_step5",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0009979260012187297,
+      "cnf_sha256": "f7f145c1cf50ad85d862bed7ad4c761be61c0ee5c53cc6f9c7f75d42d4875294",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "b7d379cb3d9c001c9c511b6cdfca9679993e8a2c73bc921014089ead9ac75a18"
+    },
+    {
+      "name": "law107_d2_step6",
+      "variables": 7,
+      "clauses": 18,
+      "verdict": "UNSAT",
+      "seconds": 0.0010416010009066667,
+      "cnf_sha256": "29baf8460f5eb10dc799f473bcd9fecb651a0300958f8e3c29cf622ab48f014e",
+      "verified": true,
+      "rup_steps": 2,
+      "proof_sha256": "b7d379cb3d9c001c9c511b6cdfca9679993e8a2c73bc921014089ead9ac75a18"
+    },
+    {
+      "name": "law113_search_2",
+      "variables": 111,
+      "clauses": 246,
+      "verdict": "UNSAT",
+      "seconds": 0.0030076170005486347,
+      "cnf_sha256": "6bef683da387f01af4c0947070ae3bfeffd5a97eb14d4f82995584815d00e506",
+      "verified": true,
+      "rup_steps": 1,
+      "proof_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "name": "law113_search_3",
+      "variables": 129,
+      "clauses": 281,
+      "verdict": "SAT",
+      "seconds": 0.002418969999780529,
+      "cnf_sha256": "a8c98d004ca28122fd3a676d87f6b945d96de0d8f2d2e863b59e9867f42e3732",
+      "verified": true
+    },
+    {
+      "name": "law113_endpoint_3",
+      "variables": 129,
+      "clauses": 281,
+      "verdict": "SAT",
+      "seconds": 0.0014844699999230215,
+      "cnf_sha256": "a8c98d004ca28122fd3a676d87f6b945d96de0d8f2d2e863b59e9867f42e3732",
+      "verified": true
+    },
+    {
+      "name": "law113_endpoint_2",
+      "variables": 111,
+      "clauses": 246,
+      "verdict": "UNSAT",
+      "seconds": 0.001264152000658214,
+      "cnf_sha256": "6bef683da387f01af4c0947070ae3bfeffd5a97eb14d4f82995584815d00e506",
+      "verified": true,
+      "rup_steps": 1,
+      "proof_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "name": "law116_search_0",
+      "variables": 149,
+      "clauses": 537,
+      "verdict": "UNSAT",
+      "seconds": 0.001792728000509669,
+      "cnf_sha256": "3187f12cb4d94ace343d0bd33a00657485f59db1468d9f6f6feb1941995b35b8",
+      "verified": true,
+      "rup_steps": 1,
+      "proof_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "name": "law116_endpoint_1",
+      "variables": 202,
+      "clauses": 615,
+      "verdict": "SAT",
+      "seconds": 0.0016809619992272928,
+      "cnf_sha256": "4ae4244e6ee16f5d83c2520d29d7742b4282fa4a6f9130b4c1dc5d6a90c84e8c",
+      "verified": true
+    },
+    {
+      "name": "law116_endpoint_0",
+      "variables": 149,
+      "clauses": 537,
+      "verdict": "UNSAT",
+      "seconds": 0.0018572049993963446,
+      "cnf_sha256": "3187f12cb4d94ace343d0bd33a00657485f59db1468d9f6f6feb1941995b35b8",
+      "verified": true,
+      "rup_steps": 1,
+      "proof_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "name": "law118_gates_2",
+      "variables": 28,
+      "clauses": 64,
+      "verdict": "UNSAT",
+      "seconds": 0.0014111799991951557,
+      "cnf_sha256": "42973a761e66a5dbcd658e78b0b9b60eab0bf668afce7e7017013749fa7f4381",
+      "verified": true,
+      "rup_steps": 1,
+      "proof_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "name": "law121_low_k0_r0",
+      "variables": 21,
+      "clauses": 50,
+      "verdict": "SAT",
+      "seconds": 0.001413382999089663,
+      "cnf_sha256": "f0cee044855ef74bd8d86e617d8efa0ac425b1f9ed64c200efa169634d30ad4a",
+      "verified": true
+    },
+    {
+      "name": "law121_low_k0_r1",
+      "variables": 28,
+      "clauses": 64,
+      "verdict": "UNSAT",
+      "seconds": 0.0013245709997136146,
+      "cnf_sha256": "c8337f2b431b1187707543170b09e0654185b49ee4272d1a50644b1ee641e927",
+      "verified": true,
+      "rup_steps": 1,
+      "proof_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "name": "law121_high_k1_r0",
+      "variables": 80,
+      "clauses": 2048,
+      "verdict": "SAT",
+      "seconds": 0.002737323999099317,
+      "cnf_sha256": "918036d1d806ef839a32cd84b8e4c027e005851dc6b720b971109cbe1a67a49c",
+      "verified": true
+    },
+    {
+      "name": "law121_high_k1_r1",
+      "variables": 88,
+      "clauses": 2287,
+      "verdict": "SAT",
+      "seconds": 0.0031407290007336996,
+      "cnf_sha256": "32347057b66aa456f54e5337891db5cc24a25b530e83dba55e2dc6608996dc36",
+      "verified": true
+    },
+    {
+      "name": "law121_high_k1_r2",
+      "variables": 96,
+      "clauses": 2526,
+      "verdict": "SAT",
+      "seconds": 0.0032733819989516633,
+      "cnf_sha256": "dd33630ffd447f9bba78461ee519f8b25844c653fc113b92a5f3d4c89cbc7dbb",
+      "verified": true
+    },
+    {
+      "name": "law123_k1_r0",
+      "variables": 80,
+      "clauses": 2048,
+      "verdict": "SAT",
+      "seconds": 0.0030526430000463733,
+      "cnf_sha256": "918036d1d806ef839a32cd84b8e4c027e005851dc6b720b971109cbe1a67a49c",
+      "verified": true
+    },
+    {
+      "name": "law123_k1_r1",
+      "variables": 88,
+      "clauses": 2287,
+      "verdict": "SAT",
+      "seconds": 0.0033509229997434886,
+      "cnf_sha256": "32347057b66aa456f54e5337891db5cc24a25b530e83dba55e2dc6608996dc36",
+      "verified": true
+    },
+    {
+      "name": "law123_k1_r2",
+      "variables": 96,
+      "clauses": 2526,
+      "verdict": "SAT",
+      "seconds": 0.005407218000982539,
+      "cnf_sha256": "dd33630ffd447f9bba78461ee519f8b25844c653fc113b92a5f3d4c89cbc7dbb",
+      "verified": true
+    },
+    {
+      "name": "law124_k1_r0",
+      "variables": 80,
+      "clauses": 2048,
+      "verdict": "SAT",
+      "seconds": 0.003463645000010729,
+      "cnf_sha256": "918036d1d806ef839a32cd84b8e4c027e005851dc6b720b971109cbe1a67a49c",
+      "verified": true
+    },
+    {
+      "name": "law124_k1_r1",
+      "variables": 88,
+      "clauses": 2287,
+      "verdict": "SAT",
+      "seconds": 0.0034227539999847068,
+      "cnf_sha256": "32347057b66aa456f54e5337891db5cc24a25b530e83dba55e2dc6608996dc36",
+      "verified": true
+    },
+    {
+      "name": "law124_k1_r2",
+      "variables": 96,
+      "clauses": 2526,
+      "verdict": "SAT",
+      "seconds": 0.0034538100007921457,
+      "cnf_sha256": "dd33630ffd447f9bba78461ee519f8b25844c653fc113b92a5f3d4c89cbc7dbb",
+      "verified": true
+    },
+    {
+      "name": "law128",
+      "variables": 10,
+      "clauses": 45,
+      "verdict": "UNSAT",
+      "seconds": 0.001547192001453368,
+      "cnf_sha256": "84028050df8351dbde61a0503629ce8758378ddb7b0d65213ff4e37df449749e",
+      "verified": true,
+      "rup_steps": 8,
+      "proof_sha256": "39734e9c8a3a3d769bfee951b4c14412e21380e629d5da1639b557393fddf5fc"
+    },
+    {
+      "name": "law129",
+      "variables": 10,
+      "clauses": 45,
+      "verdict": "SAT",
+      "seconds": 0.0014554659992427332,
+      "cnf_sha256": "c8232a6f5ad6b86f7f45363f9a576831039cc4171843cc11120b8edd7189c086",
+      "verified": true
+    }
+  ],
+  "native_verified": 59,
+  "native_rup_steps": 1421,
+  "archived_files": 52,
+  "agent_gi": {
+    "scope": "Supported scalar obligations only, not the general matrix or circuit theorems.",
+    "jobs": [
+      {
+        "name": "nonnegative ray",
+        "job": {
+          "kind": "real",
+          "coefficients": [
+            "0",
+            "1"
+          ],
+          "domain": {
+            "kind": "ray",
+            "lower": "0"
+          }
+        },
+        "report": {
+          "schema": "agent-gi11-v1",
+          "claim": {
+            "kind": "real",
+            "coefficients": [
+              "0",
+              "1"
+            ],
+            "domain": {
+              "kind": "ray",
+              "lower": "0"
+            }
+          },
+          "scope": "Univariate rational polynomial on the specified real domain.",
+          "verdict": "PROVED",
+          "evidence": {
+            "coefficients": [
+              "0",
+              "1"
+            ],
+            "domain": {
+              "kind": "ray",
+              "lower": "0"
+            },
+            "mode": "nonnegative",
+            "scale": "1",
+            "square": [
+              "1"
+            ],
+            "odd": [
+              "0",
+              "1"
+            ],
+            "variations": [
+              0,
+              0
+            ]
+          },
+          "sha256": "33329979ff6e881d904cd0554e08a1e434c820a4ceb8e4e4e50d10d7384f80d3"
+        },
+        "replayed": true,
+        "tamper_rejected": true
+      },
+      {
+        "name": "negative constant",
+        "job": {
+          "kind": "real",
+          "coefficients": [
+            "-1"
+          ],
+          "domain": {
+            "kind": "ray",
+            "lower": "0"
+          }
+        },
+        "report": {
+          "schema": "agent-gi11-v1",
+          "claim": {
+            "kind": "real",
+            "coefficients": [
+              "-1"
+            ],
+            "domain": {
+              "kind": "ray",
+              "lower": "0"
+            }
+          },
+          "scope": "Univariate rational polynomial on the specified real domain.",
+          "verdict": "DISPROVED",
+          "evidence": {
+            "coefficients": [
+              "-1"
+            ],
+            "domain": {
+              "kind": "ray",
+              "lower": "0"
+            },
+            "mode": "negative",
+            "point": "0"
+          },
+          "sha256": "f98fb71365f652fad55d44db91f0ca09a5c3a48ecaddb510d75dd26a661944e9"
+        },
+        "replayed": true,
+        "tamper_rejected": true
+      },
+      {
+        "name": "square nonnegative",
+        "job": {
+          "kind": "real",
+          "coefficients": [
+            "1",
+            "-2",
+            "1"
+          ],
+          "domain": {
+            "kind": "ray",
+            "lower": "0"
+          }
+        },
+        "report": {
+          "schema": "agent-gi11-v1",
+          "claim": {
+            "kind": "real",
+            "coefficients": [
+              "1",
+              "-2",
+              "1"
+            ],
+            "domain": {
+              "kind": "ray",
+              "lower": "0"
+            }
+          },
+          "scope": "Univariate rational polynomial on the specified real domain.",
+          "verdict": "PROVED",
+          "evidence": {
+            "coefficients": [
+              "1",
+              "-2",
+              "1"
+            ],
+            "domain": {
+              "kind": "ray",
+              "lower": "0"
+            },
+            "mode": "nonnegative",
+            "scale": "1",
+            "square": [
+              "-1",
+              "1"
+            ],
+            "odd": [
+              "1"
+            ],
+            "variations": [
+              0,
+              0
+            ]
+          },
+          "sha256": "259cda27ca5ccf3a9a5b0b6c1ba40b10d8331a5a0e395e9cc85e959954d33fb3"
+        },
+        "replayed": true,
+        "tamper_rejected": true
+      }
+    ],
+    "proved": 2,
+    "disproved": 1,
+    "replayed": 3,
+    "tamper_rejected": 3
+  }
+}

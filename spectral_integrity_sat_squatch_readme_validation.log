@@ -1,0 +1,623 @@
+
+LAW 75 | Prime-power modular rank reserve | RUN 19
+LAW LXXV: Prime-power modular rank reserve
+EQUATIONS
+M=p^h; H(x)=sum a_i x^i; d=min(M,ord_(x-1) H mod p).
+rank_Fp Circ(a)=M-d; nullity=d. Over GF(2), substitution x=y+1
+is the binomial/Pascal transform. Polynomial zero has d=M.
+TEACHINGS
+In characteristic p, x^M-1=(x-1)^M. Multiplication by H on the
+quotient ring has exactly d-dimensional kernel: multiples of (x-1)^(M-d).
+This is a modular rank result, not an assertion about complex rank for all H.
+SAT will enumerate actual kernel models on small masks before fitting d.
+{"law": 75, "title": "Prime-power modular rank reserve", "status": "PASS", "result": {"masks": 272, "counterexample_nullity": 2}}
+
+LAW 76 | Frobenius inverse regeneration | RUN 19
+LAW LXXVI: Frobenius inverse regeneration
+EQUATIONS
+For M=p^h and H(1) != 0 mod p: H^M=H(1) in Fp[x]/(x^M-1).
+H^-1=H^(M-1)/H(1). For p=2 and odd weight this is H^(M-1).
+TEACHINGS
+Frobenius removes all mixed terms from the M-th power, while x^M=1.
+For p=2, successive squaring creates the inverse without SAT search.
+The SAT kernel first discovers the finite rank behavior; this algebraic
+formula is a human/AI-derived repair and generalization, not solver invention.
+{"law": 76, "title": "Frobenius inverse regeneration", "status": "PASS", "result": {"inverses": 128}}
+
+LAW 77 | Coprime-radix complete section visibility | RUN 19
+LAW LXXVII: Coprime-radix complete section visibility
+EQUATIONS
+If M=p^h, p does not divide H(1), and gcd(b,p)=1,
+dim_Fp span{(a_(b^e t+r))_t}=M for an M-periodic a.
+TEACHINGS
+Pick e large with b^e=1 mod M and b^e>=M. All M cyclic shifts
+appear as sections. Law LXXV proves they are independent. No assumption
+about the limiting sequence follows from these finite layer results.
+{"law": 77, "title": "Coprime-radix complete section visibility", "status": "PASS", "result": {"depth": 1, "period": 16, "weight": 3, "ternary_exponent": 4, "rank": 16, "inverse_weight": 3, "inverse_hex": "0x2820"}}
+
+LAW 78 | Finite matched-section insufficiency | RUN 19
+LAW LXXVIII: Finite matched-section insufficiency
+EQUATIONS
+a^L(q)=1 iff L forward blocks are possible.
+matched word w length j<=L: a^L(D_w t+r_w)=a^(L-j)(P_w t+s_w).
+For j>=L all admissible matched sections are constant 1.
+Nonempty words yield period dividing 16^(L-1); empty word adds at most 1.
+dim matched <= min(2^L, 1+16^(L-1)) < 16^L.
+There are 2^L-1 words shorter than L, plus the constant section.
+TEACHINGS
+This explicitly disproves finite-layer generation by the matched sections
+alone. It does NOT disprove the limiting generation conjecture; the limit
+can be zero. For each layer ask SAT to synthesize a coefficient vector
+expressing an unmatched cyclic shift in the matched span, then replay UNSAT.
+SAT also synthesizes a two-position separation witness (dual certificate).
+{"law": 78, "title": "Finite matched-section insufficiency", "status": "PASS", "result": {"depth": 1, "period": 16, "matched_columns": 3, "exact_matched_rank": 2, "full_ternary_rank": 16, "missing_dimensions": 14, "queries": [{"shift": 1, "verdict": "UNSAT", "dual_witness": [4, 12]}, {"shift": 2, "verdict": "UNSAT", "dual_witness": [3, 11]}, {"shift": 3, "verdict": "UNSAT", "dual_witness": [2, 10]}, {"shift": 4, "verdict": "UNSAT", "dual_witness": [1, 9]}]}}
+
+LAW 79 | Prime-power cylinder self-inversion | RUN 19
+LAW LXXIX: Prime-power cylinder self-inversion
+EQUATIONS
+M=p^h. Suppose H is the indicator polynomial of a disjoint cylinder
+union, with exactly one singleton r of modulus M and all other cylinders
+of modulus dividing M/p. Then H(x)^p=x^(p*r) in Fp[x]/(x^M-1).
+H^-1=x^(-p*r) H^(p-1). For p=2, H^-1 is a cyclic shift of H itself.
+TEACHINGS
+Frobenius collapses each coarse cylinder into p-fold repeated exponents,
+whose coefficients vanish mod p. The sole singleton survives. This is
+sharper than the generic Frobenius inverse in Law LXXVI: the entire
+inverse filter of the binary survivor population has exactly 3^L ones.
+The shift was suggested by observing equal weights in the first run,
+then SAT synthesized the actual shift. The universal proof is algebraic.
+Ternary reverse visibility has the corresponding cubic collapse.
+{"law": 79, "title": "Prime-power cylinder self-inversion", "status": "PASS", "result": [{"depth": 1, "shift": 6, "weight": 3}, {"depth": 2, "shift": 118, "weight": 9}, {"depth": 3, "shift": 374, "weight": 27}]}
+
+LAW 80 | Folded spectral inverse regeneration | RUN 20
+LAW LXXX: Folded spectral inverse regeneration
+EQUATIONS
+M=2m; h_bar(x)=H(x) mod (x^m-1).
+H(x)^2=h_bar(x^2); H^-1=H * h_bar^-1(x^2) if H(1)=1.
+TEACHINGS
+Squaring cancels cross terms; opposite positions fold by XOR. Invert
+a half-size filter recursively. Law 79 is the monomial base case.
+{"law": 80, "title": "Folded spectral inverse regeneration", "status": "PASS", "result": {"folded_inverses": 128}}
+
+LAW 81 | Permutation-invariant Gram inversion | RUN 20
+LAW LXXXI: Permutation-invariant Gram inversion
+EQUATIONS
+H^2=S^j, H^T commutes with H, (HH^T)^2=I.
+M=R H C^T => (MM^T)^2=I => M^-1=M^T M M^T.
+TEACHINGS
+Independent row and column permutations hide the circulant pattern.
+The Gram identity survives. No original ordering is needed. In fact
+every square binary M with (MM^T)^2=I has the same inverse formula.
+{"law": 81, "title": "Permutation-invariant Gram inversion", "status": "PASS", "result": {"dimension": 16, "inverse_verified": true}}
+
+LAW 82 | Certified inverse-program synthesis | RUN 20
+LAW LXXXII: Certified inverse-program synthesis
+EQUATIONS
+J_j=M^T(MM^T)^j; M J_j=(MM^T)^(j+1).
+If G=MM^T has order d, the shortest word in this grammar is j=d-1.
+TEACHINGS
+SAT returns an explicit input on which a candidate inverse fails.
+UNSAT proves it for every input vector of the fixed matrix. Bounded
+grammar synthesis, not unrestricted autonomous algorithm invention.
+{"law": 82, "title": "Certified inverse-program synthesis", "status": "PASS", "result": {"minimum_j": 1, "attempts": [{"j": 0, "verdict": "SAT", "counterexample_b": 239}, {"j": 1, "verdict": "UNSAT"}]}}
+
+LAW 83 | Clause-to-spectral recovery | RUN 20
+LAW LXXXIII: Clause-to-spectral recovery
+EQUATIONS
+A full k-XOR encoding excludes exactly 2^(k-1) assignments of parity 1-b.
+Recovered square system Mx=b and verified inverse J give x=Jb.
+TEACHINGS
+Group clauses by variable support, recover forbidden parity masks.
+Direct XOR encodings only, not arbitrary Tseitin circuits. An extracted
+equation is a consequence of the input CNF, even with extra clauses.
+{"law": 83, "title": "Clause-to-spectral recovery", "status": "PASS", "result": {"clauses": [[1, 2, 3], [-1, -2, 3], [-1, 2, -3], [1, -2, -3]], "recovered": [[7, 1]]}}
+
+LAW 84 | Fail-closed spectral solving and conflict transport | RUN 20
+LAW LXXXIV: Fail-closed spectral solving and conflict transport
+EQUATIONS
+SAT: verify every original clause under x. UNSAT: if XOR combinations
+force every literal of an original clause false, that clause is impossible.
+TEACHINGS
+A failed candidate inverse never licenses UNSAT. The independent replay
+reconstructs the XOR equations and checks each forcing combination.
+Specialized XOR proof, not DRAT/RUP. Unsupported inputs return UNKNOWN.
+{"law": 84, "title": "Fail-closed spectral solving and conflict transport", "status": "PASS", "result": ["SAT", "UNSAT"]}
+
+LAW 85 | Low-rank spectral defect budget | RUN 21
+LAW LXXXV: Low-rank spectral defect budget
+EQUATIONS
+M=M0+Delta, rank(Delta)=r, G=M M^T, G0=M0 M0^T, G0^2=I.
+G+G0=Delta M^T+M0 Delta^T; rank(G+G0)<=2r.
+E=G^2+I=G(G+G0)+(G+G0)G0; rank(E)<=4r.
+TEACHINGS
+No commutativity assumption; low-rank corruption bounds defect rank.
+This does not guarantee the damaged matrix is invertible.
+{"law": 85, "title": "Low-rank spectral defect budget", "status": "PASS", "result": {"perturbation_rank": 2, "defect_rank": 8}}
+
+LAW 86 | Matrix-free defect orbit compression | RUN 21
+LAW LXXXVI: Matrix-free defect orbit compression
+EQUATIONS
+J=M^T M M^T; E=MJ+I; (I+E)y=b, x=Jy.
+K_b=span{b,Eb,E^2b,...}; dim(K_b)<=rank(E)+1.
+TEACHINGS
+Apply E with four matrix-vector products, without constructing dense E.
+Record the first exact linear dependence m(E)b=0, using XOR elimination.
+{"law": 86, "title": "Matrix-free defect orbit compression", "status": "PASS", "result": {"orbit_dimension": 5, "defect_rank": 8, "relation": 42}}
+
+LAW 87 | Exact defect polynomial repair | RUN 21
+LAW LXXXVII: Exact defect polynomial repair
+EQUATIONS
+m(E)b=0. If m(1)=1, Q(t)=(m(t)+1)/(t+1).
+(I+E)Q(E)b=b and x=J Q(E)b.
+For the first monic relation, m(1)=0 iff no y in K_b solves
+(I+E)y=b. This does not exclude solutions outside K_b.
+TEACHINGS
+If M is invertible then I+E is invertible, also on its invariant orbit
+space, so m(1)=1. Otherwise abstain if the certificate cannot be found.
+{"law": 87, "title": "Exact defect polynomial repair", "status": "PASS", "result": {"degree": 5, "relation": 32, "repair_polynomial": 31, "status": "SOLVED"}}
+
+LAW 88 | Certified dual defect transport | RUN 21
+LAW LXXXVIII: Certified dual defect transport
+EQUATIONS
+M^T c=e_i => c^T M=e_i^T => x_i=c^T b for every solution.
+TEACHINGS
+Use repair on the transposed system to force literals of a false clause.
+Replay against original CNF using unchanged Run 20 checker; otherwise UNKNOWN.
+{"law": 88, "title": "Certified dual defect transport", "status": "PASS", "result": {"verdict": "UNSAT", "conflict": [1, -5, 8], "forced": [{"variable": 0, "combination": 32785, "value": 0}, {"variable": 4, "combination": 25088, "value": 1}, {"variable": 7, "combination": 1741, "value": 0}]}}
+
+LAW 89 | Low-dimensional invertibility witness | RUN 21
+LAW LXXXIX: Low-dimensional invertibility witness
+EQUATIONS
+M=M0+UV^T; K=I+V^T M0^-1 U.
+M invertible iff K invertible. M^-1=M0^-1+M0^-1 U K^-1 V^T M0^-1.
+TEACHINGS
+Standard low-rank update identity in characteristic 2. Here K is used
+only to certify benchmark invertibility; the blind solver never sees it.
+{"law": 89, "title": "Low-dimensional invertibility witness", "status": "PASS", "result": {"reduced_matrix": [3, 2], "reduced_dimension": 2}}
+
+LAW 90 | Rectangular defect transport | RUN 22
+LAW XC: Rectangular defect transport
+EQUATIONS
+D=I_n+JM, E=I_m+MJ; MD=EM.
+Mx=b iff x=Jb+u with u in im(D) and Mu=Eb.
+TEACHINGS
+Any rectangular candidate J is allowed. For an actual solution,
+x=Jb+Dx. Conversely, a correction solves the original system.
+{"law": 90, "title": "Rectangular defect transport", "status": "PASS", "result": {"status": "AFFINE", "origin": 1, "kernel": [7], "d": 1, "reduced_rank": 0}}
+
+LAW 91 | Exact nullspace conservation | RUN 22
+LAW XCI: Exact nullspace conservation
+EQUATIONS
+B is a basis map onto im(D); L=MB; d=rank(D).
+B ker(L)=ker(M); nullity(M)=d-rank(L).
+TEACHINGS
+D acts as identity on ker(M). All original free directions survive.
+{"law": 91, "title": "Exact nullspace conservation", "status": "PASS", "result": {"status": "AFFINE", "origin": 6, "kernel": [7], "d": 1, "reduced_rank": 0}}
+
+LAW 92 | Dual inconsistency transport | RUN 22
+LAW XCII: Dual inconsistency transport
+EQUATIONS
+c^T MB=0, c^T Eb=1 => w^T=c^T E, w^T M=0, w^T b=1.
+TEACHINGS
+Lift the contradiction into an exact original-equation certificate.
+{"law": 92, "title": "Dual inconsistency transport", "status": "PASS", "result": {"status": "INCONSISTENT", "witness": 3, "d": 3}}
+
+LAW 93 | Nonlinear affine quotient | RUN 22
+LAW XCIII: Nonlinear affine quotient
+EQUATIONS
+x=x0+Kz; z in F2^nullity(M); substitute in every residual clause.
+TEACHINGS
+Only verified direct XOR encodings are removed. Auxiliary variables
+encode affine forms, not additional independent degrees of freedom.
+{"law": 93, "title": "Nonlinear affine quotient", "status": "PASS", "result": {"original_variables": 3, "free_parameters": 2, "quotient_clauses": 1}}
+
+LAW 94 | Defect budget under deletion and perturbation | RUN 22
+LAW XCIV: Defect budget under deletion and perturbation
+EQUATIONS
+M=M0+Delta, J0 M0=I => D=J0 Delta, rank(D)<=rank(Delta).
+Delete s rows from invertible M0; delete matching columns of inverse.
+D is a rank-s projection, and every RHS has an s-dimensional solution space.
+TEACHINGS
+Sharp budget requires the reference inverse. For Gram-involutive M0,
+row selection R gives J=M^T M M^T differing from M0^-1 R^T by rank
+at most s (the missing-row projection). Thus blind rank(D)<=2s.
+{"law": 94, "title": "Defect budget under deletion and perturbation", "status": "PASS", "result": {"reference_defect": 2, "blind_defect": 2}}
+
+LAW 95 | Certified affine freedom accumulation | RUN 23
+LAW XCV: Certified affine freedom accumulation
+EQUATIONS
+S=projection of SAT(F); H=aff(S)=x0+span{x+x0:x in S}.
+Each model outside the current hull increases rank by exactly one.
+At most d+1 model witnesses and one final UNSAT query (d=dim H).
+TEACHINGS
+A model is a seed, not a proof of completeness. Ask SAT-SQUATCH for
+a counterexample outside the current affine hull, then grow the basis.
+{"law": 95, "title": "Certified affine freedom accumulation", "status": "PASS", "result": {"status": "COMPLETE", "models": [5, 3, 6], "origin": 5, "basis": [6, 3], "terminal": "law95_outside_2"}}
+
+LAW 96 | Dual separating-query completeness | RUN 23
+LAW XCVI: Dual separating-query completeness
+EQUATIONS
+H=x0+span(D); x not in H iff exists v in basis(D^perp): v.(x+x0)=1.
+UNSAT(F and outside(H)) certifies S subset H. Witnesses certify H subset aff(S).
+TEACHINGS
+The disjunction of violated dual equations is one counterexample query.
+An empty disjunction is false. UNKNOWN is not a completeness certificate.
+{"law": 96, "title": "Dual separating-query completeness", "status": "PASS", "result": {"dual_basis": [7], "separation": "UNSAT"}}
+
+LAW 97 | Optimal exact affine compression | RUN 23
+LAW XCVII: Optimal exact affine compression
+EQUATIONS
+d=dim aff(S); any affine decoder of k parameters covering S has k>=d.
+x=x0+Bz is an injective decoder attaining d. Residual formula still matters.
+TEACHINGS
+This optimizes affine degrees of freedom, not arbitrary nonlinear codes,
+clause count, auxiliary variables or the complexity of SAT itself.
+{"law": 97, "title": "Optimal exact affine compression", "status": "PASS", "result": {"affine_dimension": 2, "original_dimension": 3, "quotient_variables": 5}}
+
+LAW 98 | Affine regeneration and fixed-point integrity | RUN 23
+LAW XCVIII: Affine regeneration and fixed-point integrity
+EQUATIONS
+x=a+Kz; z=b+Lw => x=(a+Kb)+(KL)w. Injective maps preserve affine dimension.
+Phi=dimension of current affine parameter space; strict exact quotient
+decreases Phi. Once the full projected hull is found, no further strict
+affine compression exists for that same solution set.
+TEACHINGS
+Recursive composition preserves every solution; stop at the true affine
+hull, even if nonlinear constraints still exclude many parameter choices.
+{"law": 98, "title": "Affine regeneration and fixed-point integrity", "status": "PASS", "result": {"origin": 5, "basis": [3]}}
+
+LAW 99 | Local visibility obstruction | RUN 23
+LAW XCIX: Local visibility obstruction
+EQUATIONS
+S={x in F2^n: XOR(x)=0}; all proper coordinate projections are full,
+but dim aff(S)=n-1. Any bounded-width coordinate projection test misses
+the parity constraint when n exceeds its width.
+TEACHINGS
+Full local freedom does not imply full global freedom. Conversely,
+a full global affine hull does not imply every assignment satisfies F.
+{"law": 99, "title": "Local visibility obstruction", "status": "PASS", "result": {"proper_projection_size": 4, "global_size": 4}}
+
+LAW 100 | Certified nonlinear spectral lifting | RUN 24
+LAW C: Certified nonlinear spectral lifting
+EQUATIONS
+L_d(x)=(x^A)_{1<=|A|<=d}; V_d=span{(1,L_d(x)):x in S}.
+I_d(S)=V_d^perp; dim I_d = sum_{j=0}^d binom(n,j)-rank V_d.
+An UNSAT query outside aff(L_d(S)) plus independent model witnesses
+establishes every degree <=d identity, not just identities guessed in advance.
+TEACHINGS
+Introduce Boolean AND gates with both directions of equivalence. The
+original assignment extends uniquely to the monomial variables. Never
+mistake finite samples for completeness: replay the final native proof.
+{"law": 100, "title": "Certified nonlinear spectral lifting", "status": "PASS", "result": {"features": 7, "identity_dimension": 3, "evaluation_rank": 4}}
+
+LAW 101 | Spectral Hilbert rank saturation | RUN 24
+LAW CI: Spectral Hilbert rank saturation
+EQUATIONS
+R_d=dim span{ x^A|_S : |A|<=d }.
+R_0=1 for nonempty S, R_n=|S|; R_d=R_(d+1) => R_d=|S|.
+If not saturated, rank grows strictly at the next degree.
+TEACHINGS
+A plateau is exact: equality makes the evaluation space invariant under
+multiplication by every coordinate. It contains 1 and hence every
+Boolean polynomial, including the indicator of each point of S.
+{"law": 101, "title": "Spectral Hilbert rank saturation", "status": "PASS", "result": {"ranks": [1, 4, 4, 4]}}
+
+LAW 102 | Degree-bounded Boolean closure | RUN 24
+LAW CII: Degree-bounded Boolean closure
+EQUATIONS
+C_d(S)={x:P(x)=0 for every P in I_d(S)}; S subset C_(d+1) subset C_d.
+If F is a CNF of maximum clause width w, C_w(S)=S.
+A false clause is the product of its literal-failure indicators.
+TEACHINGS
+Width bounds algebraic degree, not the cost of discovering identities.
+For S=cube minus one point, no nonzero identity of degree <n exists:
+every vanishing function is zero or the missing point's indicator,
+whose unique multilinear polynomial has degree n.
+{"law": 102, "title": "Degree-bounded Boolean closure", "status": "PASS", "result": {"quadratic_closure": 8, "cubic_closure": 7}}
+
+LAW 103 | Nonlinear coordinate regeneration | RUN 24
+LAW CIII: Nonlinear coordinate regeneration
+EQUATIONS
+Let T be a subset of coordinate indices. If e_i(x)+P_i(x_T) lies
+in I_d(S) for every i outside T, then projection pi_T is injective on S.
+x_i=P_i(z), i outside T; x_T=z. |S|<=2^|T|.
+TEACHINGS
+Discover polynomials by solving linear equations on a certified lifted
+witness basis, then verify their identities. Search coordinate subsets
+in increasing size; this is combinatorial, not a polynomial-time claim.
+{"law": 103, "title": "Nonlinear coordinate regeneration", "status": "PASS", "result": {"coordinates": [0, 1], "trials": 5, "polynomials": {"2": 8}}}
+
+LAW 104 | Exact nonlinear quotient and freedom lower bound | RUN 24
+LAW CIV: Exact nonlinear quotient and freedom lower bound
+EQUATIONS
+With a certified decoder D and residual F'(z)=F(D(z)), SAT(F)=SAT(F').
+D maps solutions bijectively. Any injective Boolean parameterization needs
+at least ceil(log2 |S|) bits. A graph over a full k-cube attains this bound.
+TEACHINGS
+Bounded truth-table compilation used here costs 2^k evaluations. For
+larger k, use an exact circuit substitution and retain its auxiliaries.
+A low-dimensional coordinate description is not a general SAT shortcut.
+{"law": 104, "title": "Exact nonlinear quotient and freedom lower bound", "status": "PASS", "result": {"optimal_parameters": 2, "residual_clauses": 0, "solutions": 4}}
+
+LAW 105 | Boolean multiplication regeneration | RUN 25
+LAW CV: Boolean multiplication regeneration
+EQUATIONS
+J_d=I_(d-1)+sum_i x_i I_(d-1), embedded in degree <=d.
+In the Boolean ring monomial multiplication is union of supports.
+J_d subset I_d; Delta_d=dim I_d-dim J_d >=0.
+TEACHINGS
+Reuse established identities. Keep original parents and the multiplying
+coordinate as a proof of each regenerated independent identity.
+{"law": 105, "title": "Boolean multiplication regeneration", "status": "PASS", "result": {"regenerated_rank": 4, "parents": [[0, -1], [0, 0], [0, 1], [0, 2]]}}
+
+LAW 106 | Dual spectral deficit conservation | RUN 25
+LAW CVI: Dual spectral deficit conservation
+EQUATIONS
+W=span of certified evaluations; J=span of certified identities.
+W perpendicular J, deficit delta=D-dim W-dim J.
+If delta>0, choose P in W^perp outside J. SAT(F and P=1) adds a
+new independent evaluation. UNSAT adds P to J. Each query pays one unit.
+TEACHINGS
+A completed sequence needs exactly the initial deficit in decided queries.
+UNKNOWN leaves a genuine unresolved deficit; it is never treated as proof.
+{"law": 106, "title": "Dual spectral deficit conservation", "status": "PASS", "result": {"initial_deficit": 7, "decided_queries": 7}}
+
+LAW 107 | Proof-carrying spectral closure | RUN 25
+LAW CVII: Proof-carrying spectral closure
+EQUATIONS
+J subset I_d(S), W subset V_d(S), dim J+dim W=D => J=I_d, W=V_d.
+TEACHINGS
+Replay each polynomial query against its original CNF, not a solver label.
+The dimension equality is the completeness proof; no terminal query needed.
+{"law": 107, "title": "Proof-carrying spectral closure", "status": "PASS", "result": {"rank": 4, "identities": 3, "features": 7}}
+
+LAW 108 | Ideal closure versus one-step degree closure | RUN 25
+LAW CVIII: Ideal closure versus one-step degree closure
+EQUATIONS
+In the Boolean function ring, <I_d(S)> = I(C_d(S)). In particular
+<I_d(S)> = I(S) iff C_d(S)=S. This is unrestricted multiplication,
+not a claim that J_(d+1)=I_(d+1).
+TEACHINGS
+At every excluded point y, choose P(y)=1. Multiplying by the point
+indicator gives that indicator as a polynomial consequence. These span
+the entire vanishing ideal. A finite degree budget may still lose facts.
+{"law": 108, "title": "Ideal closure versus one-step degree closure", "status": "PASS", "result": {"solutions": 14, "ideal_dimension": 18}}
+
+LAW 109 | Irreducible generator reserve and sharp delayed discovery | RUN 25
+LAW CIX: Irreducible generator reserve and sharp delayed discovery
+EQUATIONS
+Delta_d=dim I_d-dim J_d is the minimum number of additional independent
+degree<=d identities needed on top of J_d. If S=cube minus {y},
+I_d=0 for d<n and I_n=span{delta_y}; Delta_n=1.
+TEACHINGS
+Failure to discover a polynomial at lower degree does not imply absence
+of nonlinear structure. Use a certified gap rather than a heuristic stop.
+{"law": 109, "title": "Irreducible generator reserve and sharp delayed discovery", "status": "PASS", "result": {"identity_dimensions": [0, 0, 0, 0, 1], "final_reserve": 1}}
+
+LAW 110 | Filtered Macaulay proof transport | RUN 26
+LAW CX: Filtered Macaulay proof transport
+EQUATIONS
+C_h = span{x^A G_i : deg(x^A G_i)<=h} (actual product degree).
+C_h subset C_(h+1) subset I(Z(G)); C_n=I(Z(G)).
+TEACHINGS
+Do not discard an entire product merely because its formal pre-reduction
+degree exceeds the budget. Boolean idempotence may already lower degree.
+The dictionary is finite and explicit, so a certificate is replayable.
+{"law": 110, "title": "Filtered Macaulay proof transport", "status": "PASS", "result": {"nominal_rank": 10, "reduced_rank": 12}}
+
+LAW 111 | Cancellation reserve and exact degree-fall extraction | RUN 26
+LAW CXI: Cancellation reserve and exact degree-fall extraction
+EQUATIONS
+pi = projection onto monomials of degree > d.
+dim(C_h intersect R_d)=rank(M_h)-rank(pi M_h).
+Null relations in the projected columns give low-degree proofs.
+TEACHINGS
+Keep coefficient provenance through elimination. Cancellation is a
+certificate, not a numerical near-zero test. Every rank here is binary.
+{"law": 111, "title": "Cancellation reserve and exact degree-fall extraction", "status": "PASS", "result": {"rank": 7, "high_rank": 4, "low_rank": 3, "target": 3}}
+
+LAW 112 | Dual degree-budget obstruction | RUN 26
+LAW CXII: Dual degree-budget obstruction
+EQUATIONS
+P not in C_h iff exists ell: ell(x^A G_i)=0 for every dictionary row,
+ell(P)=1. A reduced nonzero remainder provides such a linear functional.
+TEACHINGS
+A lower bound is only for this specified proof dictionary, not all
+polynomial-calculus, resolution, or arbitrary circuit proofs.
+{"law": 112, "title": "Dual degree-budget obstruction", "status": "PASS", "result": {"dual_witness": 13}}
+
+LAW 113 | Proof-support optimality via SAT | RUN 26
+LAW CXIII: Proof-support optimality via SAT
+EQUATIONS
+min ||c||_0 subject to M_h c=P. Encode linear coefficient constraints
+and an at-most-k Boolean counter. SAT gives a proof; UNSAT at k-1 gives
+exact minimum for this finite dictionary.
+TEACHINGS
+Minimal support and minimum degree are different optimization goals.
+This is not a bound on the cost of finding the proof.
+{"law": 113, "title": "Proof-support optimality via SAT", "status": "PASS", "result": {"minimum": 3, "selection": 100, "queries": [[2, "UNSAT", "law113_search_2"], [3, "SAT", "law113_search_3"], [3, "SAT", "law113_endpoint_3"], [2, "UNSAT", "law113_endpoint_2"]]}}
+
+LAW 114 | Boolean pointwise proof completeness and reusable multiplier programs | RUN 26
+LAW CXIV: Boolean pointwise proof completeness and reusable multiplier programs
+EQUATIONS
+For P vanishing on Z(G), assign each x with P(x)=1 to a generator G_i(x)=1.
+Q_i=sum_{assigned x} delta_x. Then P=sum_i Q_i G_i, Q_i Q_j=0 (i!=j).
+max degree of reduced products <=n; C_n=I(Z(G)).
+TEACHINGS
+This constructs a general fallback proof, not an efficient one. Use
+reduced coefficient programs first; the full cube is an exponential bound.
+{"law": 114, "title": "Boolean pointwise proof completeness and reusable multiplier programs", "status": "PASS", "result": {"multipliers": [204, 207, 0], "target": 3}}
+
+LAW 115 | Signed-cube proof regeneration | RUN 27
+LAW CXV: Signed-cube proof regeneration
+EQUATIONS
+L_i^1=x_i; L_i^0=1+x_i; U=G_j product L_i^b.
+U = sum_{B subset N} x^(P union B) G_j, where N=negative indices.
+Every U belongs to the ideal. Its expansion can have up to 2^|N| terms.
+TEACHINGS
+Keep factored expressions as proof modules; no exponential expansion is
+needed to execute them on a Boolean input. Formal polynomial replay below
+is bounded, exact, and distinct from execution on arbitrary larger inputs.
+{"law": 115, "title": "Signed-cube proof regeneration", "status": "PASS", "result": {"factored_module": 50332416, "potential_products": 4}}
+
+LAW 116 | Factored module support versus expanded support | RUN 27
+LAW CXVI: Factored module support versus expanded support
+EQUATIONS
+If t = sum of k cube modules, expanded monomial support <= sum 2^neg.
+Positive-only cubes contain the corresponding width-limited monomial dictionary.
+Neither cost dominates arbitrary circuit size; specify the actual dictionary.
+TEACHINGS
+The same proof may have very different costs depending on the vocabulary.
+Reuse Run 26's native cardinality synthesis and independent proof replay.
+{"law": 116, "title": "Factored module support versus expanded support", "status": "PASS", "result": {"minimum": 1, "selection": 32768, "queries": [[0, "UNSAT", "law116_search_0"], [1, "SAT", "law116_endpoint_1"], [0, "UNSAT", "law116_endpoint_0"]]}}
+
+LAW 117 | Shared-prefix gate conservation | RUN 27
+LAW CXVII: Shared-prefix gate conservation
+EQUATIONS
+Prefix nodes are keyed by (generator, ordered signed literal prefix).
+For nonzero output targets and selected module sets S_o, gate cost is
+|union of nonempty prefixes| + sum_o (|S_o|-1).
+Separate computation costs at least the shared cost for the same selections.
+TEACHINGS
+A proof circuit is a DAG. Count a reused AND node once, not once per proof.
+Signed literals and generator evaluations are free inputs in this model.
+No claim about global circuit optimality beyond this restricted grammar.
+{"law": 117, "title": "Shared-prefix gate conservation", "status": "PASS", "result": {"shared_gates": 3, "separate_gates": 5}}
+
+LAW 118 | Exact bounded shared-circuit synthesis | RUN 27
+LAW CXVIII: Exact bounded shared-circuit synthesis
+EQUATIONS
+For each output o, sum_i c_oi U_i = T_o over GF(2).
+c_oi => activation(p) for each prefix p of U_i.
+sum activations + sum c_oi <= gate_budget + number_of_outputs.
+SAT -> executable circuit; UNSAT -> no circuit in this grammar at budget.
+TEACHINGS
+All cost variables come first so the inherited at-most encoding applies.
+Unused activations only make a candidate more expensive, never cheaper.
+{"law": 118, "title": "Exact bounded shared-circuit synthesis", "status": "PASS", "result": {"optimal": true, "cost": 3, "selections": [[1], [0, 1]], "queries": [{"budget": 2, "verdict": "UNSAT", "job": "law118_gates_2"}], "score": [3, 5, 2, 1]}}
+
+LAW 119 | Proof vocabulary obstruction and rank floor | RUN 27
+LAW CXIX: Proof vocabulary obstruction and rank floor
+EQUATIONS
+A circuit using k distinct modules has output span of rank <= k.
+A width-limited dictionary can miss identities even when they have small
+unrestricted proof programs. Dual obstruction certifies missing span.
+TEACHINGS
+Do not confuse a minimum within a grammar with a universal minimum.
+For G=1, x1+x2 is not a single signed cube (its support is not a subcube).
+For G=1 and width=1, x1*x2 is outside the linear module span.
+{"law": 119, "title": "Proof vocabulary obstruction and rank floor", "status": "PASS", "result": {"target": 3, "factored_gates": 2, "previous_grammar_gates": 3}}
+
+LAW 120 | Provenance-typed spectral circuits | RUN 28
+LAW CXX: Provenance-typed spectral circuits
+EQUATIONS
+XOR: (u,t),(v,s) -> (u+v,t*s). AND: -> (uv,t OR s).
+Tag 1 implies the value lies in the defining vanishing ideal.
+TEACHINGS
+Functional equality alone is not a proof derivation: a signed literal
+could be the desired theorem, but it must be derived from generators.
+A mixed XOR is conservatively data-tagged, not necessarily invalid.
+{"law": 120, "title": "Provenance-typed spectral circuits", "status": "PASS", "result": {"unproved_target_rejected": true}}
+
+LAW 121 | Exact bounded DAG synthesis | RUN 28
+LAW CXXI: Exact bounded DAG synthesis
+EQUATIONS
+For each gate g choose exactly one (op,i,j), i<=j<g.
+Conditional equations enforce the truth table and tag on selected rows.
+Output selectors choose nodes with tag 1 and required values.
+TEACHINGS
+Topological order covers all acyclic circuits of the typed grammar.
+Padding by unused gates makes budget k mean at most k charged gates.
+With all rows, SAT iff a valid typed circuit exists. Partial rows relax it.
+{"law": 121, "title": "Exact bounded DAG synthesis", "status": "PASS", "result": {"minimum": 1, "program": [["AND", 4, 6]]}}
+
+LAW 122 | Exact tagged semantic state quotient | RUN 28
+LAW CXXII: Exact tagged semantic state quotient
+EQUATIONS
+A state A is a set of (truth-table,proof-tag) pairs.
+A' = A union {g(u,v)}. Duplicate pairs do not enlarge reachability.
+BFS depth is the minimum number of gates for a set of requested outputs.
+TEACHINGS
+Identical tagged functions can be substituted in every future gate.
+Do not identify a data node and a proof node just because values coincide.
+This is a small-instance exhaustive cross-check; state growth is enormous.
+{"law": 122, "title": "Exact tagged semantic state quotient", "status": "PASS", "result": {"states_per_layer": [1, 9, 54]}}
+
+LAW 123 | Multiplicative proof novelty reserve | RUN 28
+LAW CXXIII: Multiplicative proof novelty reserve
+EQUATIONS
+W = span(initial generator functions); U = span(W union targets).
+rank(U)-rank(W) <= number of proof-tagged AND gates.
+Distinct target functions absent from proof inputs each need a new node.
+TEACHINGS
+Proof-tagged XOR cannot create an independent direction beyond the span
+of initial proof inputs and earlier proof ANDs. This lower bound survives
+arbitrary sharing and arbitrarily complicated data-side subcircuits.
+{"law": 123, "title": "Multiplicative proof novelty reserve", "status": "PASS", "result": {"lower_bounds": {"and_floor": 1, "node_floor": 1}, "proof_AND": 1}}
+
+LAW 124 | Counterexample-guided spectral circuit completion | RUN 28
+LAW CXXIV: Counterexample-guided spectral circuit completion
+EQUATIONS
+C_R(k) relaxes the full-row synthesis problem to R subset {0,1}^n.
+UNSAT(C_R(k)) -> UNSAT(full). A spurious SAT circuit adds a missing row.
+At most 2^n-|R_initial| refinements plus one final decided query.
+TEACHINGS
+Every counterexample adds a permanent constraint; no false circuit is
+accepted. UNKNOWN never establishes a lower bound. Full-domain replay
+is exponential, so this is a bounded research algorithm, not P=NP.
+{"law": 124, "title": "Counterexample-guided spectral circuit completion", "status": "PASS", "result": {"refinement_history": [{"job": "law124_k1_r0", "rows": [0], "verdict": "SAT", "counterexample": 1}, {"job": "law124_k1_r1", "rows": [0, 1], "verdict": "SAT", "counterexample": 3}, {"job": "law124_k1_r2", "rows": [0, 1, 3], "verdict": "SAT"}], "program": [["AND", 4, 6]]}}
+
+LAW 125 | Typed spectral operator abstraction | RUN 29
+LAW CXXV: Typed spectral operator abstraction
+EQUATIONS
+For a typed DAG P and a type-preserving substitution sigma:
+eval(sigma(P)) = sigma(eval(P)); proof outputs belong to the chosen ideal.
+TEACHINGS
+Abstract only the live inputs of a previously verified program. Each proof
+port must be bound to an independently established element of the new ideal.
+The shape transfers universally; equality to a new requested target does not.
+{"law": 125, "title": "Typed spectral operator abstraction", "status": "PASS", "result": {"name": "degree_fall", "outputs": [4], "program": [["XOR", 1, 2], ["AND", 0, 3]], "roles": ["~x1", "G1", "G2"], "source_record_sha256": "5aa217a77560b772b4a2bb9a46804d3484d612dc289ad5d555d9ee61584862d4", "tags": [0, 1, 1]}}
+
+LAW 126 | Exact spectral semantic fingerprint | RUN 29
+LAW CXXVI: Exact spectral semantic fingerprint
+EQUATIONS
+ANF coefficient c_A = XOR_(B subset A) f(B), and the transform is involutive.
+Equal canonical ANFs on the same ordered typed ports mean equal functions.
+TEACHINGS
+SHA256 indexes a record, but exact coefficients establish equivalence.
+Port ordering, proof type, and output ordering are part of its signature.
+{"law": 126, "title": "Exact spectral semantic fingerprint", "status": "PASS", "result": {"tags": [0, 1, 1], "anf": [40], "output_tags": [1]}}
+
+LAW 127 | Zero Phi append-only integrity | RUN 29
+LAW CXXVII: Zero Phi append-only integrity
+EQUATIONS
+h_i = SHA256(canonical(i,h_(i-1),payload_i)); Phi_old = 0 exactly.
+A trusted prefix digest detects alteration, reordering and truncation.
+TEACHINGS
+This is digital immutability, inspired by Zero Phi's driftless storage.
+A digest chain alone cannot authenticate an adversary who rewrites all hashes.
+Keep the checkpoint independently. Atomic replacement avoids partial writes.
+{"law": 127, "title": "Zero Phi append-only integrity", "status": "PASS", "result": {"records": 1025, "historical_byte_drift": 0, "checkpoint": [1, "a2a6ae437eb3fb90b0c1bccd429cceaa67dabece431124b90003cfd35a558138"]}}
+
+LAW 128 | Certified transfer and amortized synthesis | RUN 29
+LAW CXXVIII: Certified transfer and amortized synthesis
+EQUATIONS
+A valid binding and UNSAT of exists x: P_sigma(x) != T(x) certifies equality.
+Inline cost <= number of live macro gates; no new topology search is needed.
+For N reuses, C_mem = C_train + sum C_bind + sum C_check (not zero).
+TEACHINGS
+Miter verification is a different task from unrestricted circuit synthesis.
+These experiments use small truth tables, not an industrial speed benchmark.
+{"law": 128, "title": "Certified transfer and amortized synthesis", "status": "PASS", "result": {"verdict": "UNSAT", "job": "law128", "binding": [["~x1", 15, 0], ["G1", 130, 1], ["G2", 42, 1]], "target": [8], "n": 3, "macro_sha256": "674b484f58e5a9845652acaa11fe437befe3b58d0742757419c8c44f8ed641e1"}}
+
+LAW 129 | Context-bound negative memory and fail-closed recall | RUN 29
+LAW CXXIX: Context-bound negative memory and fail-closed recall
+EQUATIONS
+key = canonical(macro,binding,target,domain); reject if a replayed witness
+proves inequality in that exact context. Different contexts need new checks.
+TEACHINGS
+Remember failure without treating one bad transfer as universal invalidity.
+No proof port may be supplied by unproved data. A hash is not a proof.
+{"law": 129, "title": "Context-bound negative memory and fail-closed recall", "status": "PASS", "result": {"counterexample": 0, "negative_rejected": true, "positive_unchanged": true}}
+AGENT GI: {'scope': 'Supported scalar obligations only, not the general matrix or circuit theorems.', 'proved': 2, 'disproved': 1, 'replayed': 3, 'tamper_rejected': 3}
+LAB SUMMARY: 55/55 passed; 0 failed. Native jobs: 59; verified: 59.
