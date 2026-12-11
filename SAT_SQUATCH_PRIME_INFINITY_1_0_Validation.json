@@ -1,0 +1,109 @@
+{
+  "checks": {
+    "oracle_verified": 178,
+    "oracle_converted": 160,
+    "oracle_unknown": 42,
+    "field_contradiction": 4,
+    "field_converted": 4,
+    "wide_parity_and_conversion": 1,
+    "conversion_budget_abstained": 1,
+    "residue_transport_controls": 2,
+    "rehashed_arithmetic_tamper_rejected": 1,
+    "rup_tamper_rejected": 1,
+    "proof_input_binding": 1,
+    "budget_unknown": 1,
+    "native_full_agenda": 1
+  },
+  "fields": [
+    {
+      "prime": 2,
+      "rules": {
+        "input": 26,
+        "parity_encoding": 13,
+        "modular_sum": 12,
+        "modular_conflict": 1
+      },
+      "native": [
+        {
+          "steps": 12,
+          "terminal": "UNSAT",
+          "input_rows": 13,
+          "prime": 2
+        }
+      ],
+      "proof_steps": 25
+    },
+    {
+      "prime": 3,
+      "rules": {
+        "input": 39,
+        "onehot_modular": 13,
+        "modular_sum": 16,
+        "modular_conflict": 1
+      },
+      "native": [
+        {
+          "steps": 16,
+          "terminal": "UNSAT",
+          "input_rows": 13,
+          "prime": 3
+        }
+      ],
+      "proof_steps": 171
+    },
+    {
+      "prime": 5,
+      "rules": {
+        "input": 39,
+        "onehot_modular": 13,
+        "modular_sum": 16,
+        "modular_clause": 2,
+        "modular_boolean": 1
+      },
+      "native": [
+        {
+          "steps": 16,
+          "terminal": "nonmodel",
+          "input_rows": 13,
+          "prime": 5
+        }
+      ],
+      "proof_steps": 171
+    },
+    {
+      "prime": 7,
+      "rules": {
+        "input": 39,
+        "onehot_modular": 13,
+        "modular_sum": 16,
+        "modular_clause": 2,
+        "modular_boolean": 1
+      },
+      "native": [
+        {
+          "steps": 16,
+          "terminal": "nonmodel",
+          "input_rows": 13,
+          "prime": 7
+        }
+      ],
+      "proof_steps": 171
+    }
+  ],
+  "seconds": 0.3999207589999969,
+  "external_checker": "not part of self-test",
+  "scope": "synthetic oracle and checked transport tests",
+  "release_validation": {
+    "sha256": "45426624b8e0b88315d1848e446cbf5df1cec645bad43de07f053276b63d7e15",
+    "restored_source_files_verified": 1434,
+    "unchanged_prior_archive_entries": 1574,
+    "standalone_source_bytes": 6592668,
+    "standalone_source_lines": 59657,
+    "smoke_exit_codes": {
+      "SAT": 10,
+      "UNSAT_research": 20,
+      "UNSAT_industrial_without_external_checker": 0
+    },
+    "scope": "rebranding and fresh self-test; no new competition benchmark"
+  }
+}
