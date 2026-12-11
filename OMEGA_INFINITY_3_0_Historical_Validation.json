@@ -1,0 +1,3492 @@
+{
+  "archive": {
+    "Jones_Omega_Run_IV_Audit.py": "cdd95fa89e6f50e99745fabed3076047d213bc855ee311a39a12370ebceb29b3",
+    "Jones_Omega_Run_V.py": "008e94c98966bd6390f790a9220b4251a92936600db7882331b14b96fa22e3b6",
+    "Jones_Omega_Run_VII.py": "be402c30f16534b6964e060759a42619c245fb87f0f07331af6ee10c70ddcbdb",
+    "Jones_Omega_Run_VIII.py": "61080a29c829936c311a9e53d40d24aaa45546645aff65fad557c443ab8e5b9f",
+    "Jones_Omega_Run_VI_Standalone.py": "2791e782828c49f2a6409093387a01e16891afba02497e86dd46561228bf4b41"
+  },
+  "arithmetic_encoding": {
+    "additions": 1376,
+    "encoding": "independent arithmetic/Boolean frontier replay",
+    "proof_format": "addition-only DRAT / RUP",
+    "status": "VERIFIED",
+    "work": 1021800
+  },
+  "base_geometry": {
+    "decimal": {
+      "base": 10,
+      "candidate_numerator_prefix": [
+        1,
+        5,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        9,
+        32,
+        78,
+        155,
+        271,
+        434,
+        652,
+        933,
+        1285,
+        1716
+      ],
+      "dimension": 3,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "status": "FINITE_ENUMERATION_NOT_ALL_LENGTH_PROOF"
+    },
+    "hex": {
+      "base": 16,
+      "candidate_numerator_prefix": [
+        1,
+        9,
+        6,
+        -1,
+        -5,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        15,
+        81,
+        280,
+        745,
+        1673,
+        3337,
+        6098,
+        10417,
+        16867,
+        26145
+      ],
+      "dimension": 5,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "status": "FINITE_ENUMERATION_NOT_ALL_LENGTH_PROOF"
+    },
+    "hex_minimum_states": 6098,
+    "status": "PASS"
+  },
+  "boundary": {
+    "conditional_counts": {
+      "1": 309310,
+      "2": 2432482,
+      "3": 39417,
+      "4": 442274,
+      "5": 4298,
+      "6": 2310130,
+      "7": 82404,
+      "8": 4014040,
+      "9": 365645
+    },
+    "terminal_tv": "199153763/5000000000",
+    "unconditional_counts": {
+      "1": 389610398,
+      "2": 2537869322,
+      "3": 40131451,
+      "4": 410943130,
+      "5": 88755142,
+      "6": 2437578213,
+      "7": 46456730,
+      "8": 3721757919,
+      "9": 326897695
+    }
+  },
+  "discovery": {
+    "next_round": 5,
+    "records": [
+      {
+        "candidate": {
+          "base_case": 0,
+          "denominator": 2,
+          "kind": "power-sum-induction",
+          "numerator_coefficients_ascending": [
+            0,
+            1,
+            1
+          ],
+          "power": 1,
+          "recurrence_certificate": {
+            "degree_bounds": [
+              3
+            ],
+            "grid_points": 4,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "-",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  "n",
+                  [
+                    "+",
+                    1,
+                    [
+                      "*",
+                      "n",
+                      [
+                        "+",
+                        1,
+                        [
+                          "*",
+                          "n",
+                          0
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  [
+                    "-",
+                    "n",
+                    1
+                  ],
+                  [
+                    "+",
+                    1,
+                    [
+                      "*",
+                      [
+                        "-",
+                        "n",
+                        1
+                      ],
+                      [
+                        "+",
+                        1,
+                        [
+                          "*",
+                          [
+                            "-",
+                            "n",
+                            1
+                          ],
+                          0
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "rhs": [
+              "*",
+              2,
+              [
+                "pow",
+                "n",
+                1
+              ]
+            ],
+            "variables": [
+              "n"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "refuted_candidate": {
+            "counterexample": {
+              "n": 0
+            },
+            "lhs_value": 1,
+            "rhs_value": 0,
+            "status": "REFUTED"
+          },
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "69d17f1f3967bb554921afe4432f26ea81a7c42094194eb352c9a91b597b1269"
+          }
+        },
+        "grammar": "power-sum",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "69d17f1f3967bb554921afe4432f26ea81a7c42094194eb352c9a91b597b1269"
+        },
+        "round": 1,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "certificate": {
+            "degree_bounds": [
+              1,
+              1
+            ],
+            "grid_points": 4,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "pow",
+              [
+                "+",
+                "x",
+                "y"
+              ],
+              1
+            ],
+            "rhs": [
+              "+",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  1,
+                  [
+                    "*",
+                    [
+                      "pow",
+                      "x",
+                      0
+                    ],
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "*",
+                1,
+                [
+                  "*",
+                  [
+                    "pow",
+                    "x",
+                    1
+                  ],
+                  [
+                    "pow",
+                    "y",
+                    0
+                  ]
+                ]
+              ]
+            ],
+            "variables": [
+              "x",
+              "y"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "challenge": {
+            "counterexample": {
+              "x": 0,
+              "y": 0
+            },
+            "lhs_value": 0,
+            "rhs_value": 1,
+            "status": "REFUTED"
+          },
+          "coefficients": [
+            1,
+            1
+          ],
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "130c36b0bb95bf840168177ec447a1275289ee3f8118885bc6a34596f181911d"
+          }
+        },
+        "grammar": "binomial-interpolation",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "130c36b0bb95bf840168177ec447a1275289ee3f8118885bc6a34596f181911d"
+        },
+        "round": 1,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "degree": 2,
+          "grid_points": 9,
+          "invariants": [
+            {
+              "certificate": {
+                "degree_bounds": [
+                  1
+                ],
+                "grid_points": 2,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    1
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "c4c342a9a9d51d25ac8e07d284d3bd88c159bf1dc220d5e21488720b082b2ba0"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  2
+                ],
+                "grid_points": 3,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    1
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "891b7104f71e3cdaa361281c211afa8a046e8b0a33a7a4eb2a2c3a212d2ae1a4"
+              }
+            }
+          ],
+          "monomials": 5,
+          "rank": 3,
+          "status": "COMPLETE",
+          "work": 200
+        },
+        "grammar": "generated-polynomial-maps",
+        "replay": {
+          "status": "VERIFIED"
+        },
+        "round": 1,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "base_case": 0,
+          "denominator": 6,
+          "kind": "power-sum-induction",
+          "numerator_coefficients_ascending": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "power": 2,
+          "recurrence_certificate": {
+            "degree_bounds": [
+              4
+            ],
+            "grid_points": 5,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "-",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  "n",
+                  [
+                    "+",
+                    1,
+                    [
+                      "*",
+                      "n",
+                      [
+                        "+",
+                        3,
+                        [
+                          "*",
+                          "n",
+                          [
+                            "+",
+                            2,
+                            [
+                              "*",
+                              "n",
+                              0
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  [
+                    "-",
+                    "n",
+                    1
+                  ],
+                  [
+                    "+",
+                    1,
+                    [
+                      "*",
+                      [
+                        "-",
+                        "n",
+                        1
+                      ],
+                      [
+                        "+",
+                        3,
+                        [
+                          "*",
+                          [
+                            "-",
+                            "n",
+                            1
+                          ],
+                          [
+                            "+",
+                            2,
+                            [
+                              "*",
+                              [
+                                "-",
+                                "n",
+                                1
+                              ],
+                              0
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "rhs": [
+              "*",
+              6,
+              [
+                "pow",
+                "n",
+                2
+              ]
+            ],
+            "variables": [
+              "n"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "refuted_candidate": {
+            "counterexample": {
+              "n": 0
+            },
+            "lhs_value": 1,
+            "rhs_value": 0,
+            "status": "REFUTED"
+          },
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "337763f9c547bbacc5664721e3a3a8326d016e313da2de923cdacf433cd2690c"
+          }
+        },
+        "grammar": "power-sum",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "337763f9c547bbacc5664721e3a3a8326d016e313da2de923cdacf433cd2690c"
+        },
+        "round": 2,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "certificate": {
+            "degree_bounds": [
+              2,
+              2
+            ],
+            "grid_points": 9,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "pow",
+              [
+                "+",
+                "x",
+                "y"
+              ],
+              2
+            ],
+            "rhs": [
+              "+",
+              [
+                "+",
+                [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "*",
+                      [
+                        "pow",
+                        "x",
+                        0
+                      ],
+                      [
+                        "pow",
+                        "y",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "*",
+                  2,
+                  [
+                    "*",
+                    [
+                      "pow",
+                      "x",
+                      1
+                    ],
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "*",
+                1,
+                [
+                  "*",
+                  [
+                    "pow",
+                    "x",
+                    2
+                  ],
+                  [
+                    "pow",
+                    "y",
+                    0
+                  ]
+                ]
+              ]
+            ],
+            "variables": [
+              "x",
+              "y"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "challenge": {
+            "counterexample": {
+              "x": 0,
+              "y": 0
+            },
+            "lhs_value": 0,
+            "rhs_value": 1,
+            "status": "REFUTED"
+          },
+          "coefficients": [
+            1,
+            2,
+            1
+          ],
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "eb43348bbb9cffa34d21511dab0c41d416bac9a4ef955bd3a828a8a20fabe1b6"
+          }
+        },
+        "grammar": "binomial-interpolation",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "eb43348bbb9cffa34d21511dab0c41d416bac9a4ef955bd3a828a8a20fabe1b6"
+        },
+        "round": 2,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "degree": 3,
+          "grid_points": 28,
+          "invariants": [
+            {
+              "certificate": {
+                "degree_bounds": [
+                  1
+                ],
+                "grid_points": 2,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    2
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "c4c342a9a9d51d25ac8e07d284d3bd88c159bf1dc220d5e21488720b082b2ba0"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  2
+                ],
+                "grid_points": 3,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    2
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "891b7104f71e3cdaa361281c211afa8a046e8b0a33a7a4eb2a2c3a212d2ae1a4"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  3
+                ],
+                "grid_points": 4,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      3
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      3
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    2
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    3
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "a8e90620d54c9c80aba55563bc80d7ade09b0a0ba536832af2c1e3ee985cd1bf"
+              }
+            }
+          ],
+          "monomials": 9,
+          "rank": 6,
+          "status": "COMPLETE",
+          "work": 1750
+        },
+        "grammar": "generated-polynomial-maps",
+        "replay": {
+          "status": "VERIFIED"
+        },
+        "round": 2,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "base_case": 0,
+          "denominator": 4,
+          "kind": "power-sum-induction",
+          "numerator_coefficients_ascending": [
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          "power": 3,
+          "recurrence_certificate": {
+            "degree_bounds": [
+              5
+            ],
+            "grid_points": 6,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "-",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  "n",
+                  [
+                    "+",
+                    0,
+                    [
+                      "*",
+                      "n",
+                      [
+                        "+",
+                        1,
+                        [
+                          "*",
+                          "n",
+                          [
+                            "+",
+                            2,
+                            [
+                              "*",
+                              "n",
+                              [
+                                "+",
+                                1,
+                                [
+                                  "*",
+                                  "n",
+                                  0
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  [
+                    "-",
+                    "n",
+                    1
+                  ],
+                  [
+                    "+",
+                    0,
+                    [
+                      "*",
+                      [
+                        "-",
+                        "n",
+                        1
+                      ],
+                      [
+                        "+",
+                        1,
+                        [
+                          "*",
+                          [
+                            "-",
+                            "n",
+                            1
+                          ],
+                          [
+                            "+",
+                            2,
+                            [
+                              "*",
+                              [
+                                "-",
+                                "n",
+                                1
+                              ],
+                              [
+                                "+",
+                                1,
+                                [
+                                  "*",
+                                  [
+                                    "-",
+                                    "n",
+                                    1
+                                  ],
+                                  0
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "rhs": [
+              "*",
+              4,
+              [
+                "pow",
+                "n",
+                3
+              ]
+            ],
+            "variables": [
+              "n"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "refuted_candidate": {
+            "counterexample": {
+              "n": 0
+            },
+            "lhs_value": 1,
+            "rhs_value": 0,
+            "status": "REFUTED"
+          },
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "f73bff889620e8cb60243905b3576d7b1aeb4f1560d10da1a7dbec8404a50f83"
+          }
+        },
+        "grammar": "power-sum",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "f73bff889620e8cb60243905b3576d7b1aeb4f1560d10da1a7dbec8404a50f83"
+        },
+        "round": 3,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "certificate": {
+            "degree_bounds": [
+              3,
+              3
+            ],
+            "grid_points": 16,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "pow",
+              [
+                "+",
+                "x",
+                "y"
+              ],
+              3
+            ],
+            "rhs": [
+              "+",
+              [
+                "+",
+                [
+                  "+",
+                  [
+                    "+",
+                    0,
+                    [
+                      "*",
+                      1,
+                      [
+                        "*",
+                        [
+                          "pow",
+                          "x",
+                          0
+                        ],
+                        [
+                          "pow",
+                          "y",
+                          3
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "*",
+                    3,
+                    [
+                      "*",
+                      [
+                        "pow",
+                        "x",
+                        1
+                      ],
+                      [
+                        "pow",
+                        "y",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "*",
+                  3,
+                  [
+                    "*",
+                    [
+                      "pow",
+                      "x",
+                      2
+                    ],
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "*",
+                1,
+                [
+                  "*",
+                  [
+                    "pow",
+                    "x",
+                    3
+                  ],
+                  [
+                    "pow",
+                    "y",
+                    0
+                  ]
+                ]
+              ]
+            ],
+            "variables": [
+              "x",
+              "y"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "challenge": {
+            "counterexample": {
+              "x": 0,
+              "y": 0
+            },
+            "lhs_value": 0,
+            "rhs_value": 1,
+            "status": "REFUTED"
+          },
+          "coefficients": [
+            1,
+            3,
+            3,
+            1
+          ],
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "755a9a79d7ee942ba680882c36a03e7e9e0ad0a6f191d983c328600dd84ace1b"
+          }
+        },
+        "grammar": "binomial-interpolation",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "755a9a79d7ee942ba680882c36a03e7e9e0ad0a6f191d983c328600dd84ace1b"
+        },
+        "round": 3,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "degree": 4,
+          "grid_points": 65,
+          "invariants": [
+            {
+              "certificate": {
+                "degree_bounds": [
+                  1
+                ],
+                "grid_points": 2,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    3
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "c4c342a9a9d51d25ac8e07d284d3bd88c159bf1dc220d5e21488720b082b2ba0"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  2
+                ],
+                "grid_points": 3,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    3
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "891b7104f71e3cdaa361281c211afa8a046e8b0a33a7a4eb2a2c3a212d2ae1a4"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  3
+                ],
+                "grid_points": 4,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      3
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      3
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    3
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    3
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "a8e90620d54c9c80aba55563bc80d7ade09b0a0ba536832af2c1e3ee985cd1bf"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  4
+                ],
+                "grid_points": 5,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      4
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      4
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    3
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    4
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "2574a8d0966cb2841e9687617288d793027288acf5a37178907faf9381ac5403"
+              }
+            }
+          ],
+          "monomials": 14,
+          "rank": 10,
+          "status": "COMPLETE",
+          "work": 9749
+        },
+        "grammar": "generated-polynomial-maps",
+        "replay": {
+          "status": "VERIFIED"
+        },
+        "round": 3,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "base_case": 0,
+          "denominator": 30,
+          "kind": "power-sum-induction",
+          "numerator_coefficients_ascending": [
+            0,
+            -1,
+            0,
+            10,
+            15,
+            6
+          ],
+          "power": 4,
+          "recurrence_certificate": {
+            "degree_bounds": [
+              6
+            ],
+            "grid_points": 7,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "-",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  "n",
+                  [
+                    "+",
+                    -1,
+                    [
+                      "*",
+                      "n",
+                      [
+                        "+",
+                        0,
+                        [
+                          "*",
+                          "n",
+                          [
+                            "+",
+                            10,
+                            [
+                              "*",
+                              "n",
+                              [
+                                "+",
+                                15,
+                                [
+                                  "*",
+                                  "n",
+                                  [
+                                    "+",
+                                    6,
+                                    [
+                                      "*",
+                                      "n",
+                                      0
+                                    ]
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  [
+                    "-",
+                    "n",
+                    1
+                  ],
+                  [
+                    "+",
+                    -1,
+                    [
+                      "*",
+                      [
+                        "-",
+                        "n",
+                        1
+                      ],
+                      [
+                        "+",
+                        0,
+                        [
+                          "*",
+                          [
+                            "-",
+                            "n",
+                            1
+                          ],
+                          [
+                            "+",
+                            10,
+                            [
+                              "*",
+                              [
+                                "-",
+                                "n",
+                                1
+                              ],
+                              [
+                                "+",
+                                15,
+                                [
+                                  "*",
+                                  [
+                                    "-",
+                                    "n",
+                                    1
+                                  ],
+                                  [
+                                    "+",
+                                    6,
+                                    [
+                                      "*",
+                                      [
+                                        "-",
+                                        "n",
+                                        1
+                                      ],
+                                      0
+                                    ]
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "rhs": [
+              "*",
+              30,
+              [
+                "pow",
+                "n",
+                4
+              ]
+            ],
+            "variables": [
+              "n"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "refuted_candidate": {
+            "counterexample": {
+              "n": 0
+            },
+            "lhs_value": 1,
+            "rhs_value": 0,
+            "status": "REFUTED"
+          },
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "b7375913bddaf6a3923f73a14c7855252364c42f31e390a71c779b60f14fa296"
+          }
+        },
+        "grammar": "power-sum",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "b7375913bddaf6a3923f73a14c7855252364c42f31e390a71c779b60f14fa296"
+        },
+        "round": 4,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "certificate": {
+            "degree_bounds": [
+              4,
+              4
+            ],
+            "grid_points": 25,
+            "kind": "integer-polynomial-identity",
+            "lhs": [
+              "pow",
+              [
+                "+",
+                "x",
+                "y"
+              ],
+              4
+            ],
+            "rhs": [
+              "+",
+              [
+                "+",
+                [
+                  "+",
+                  [
+                    "+",
+                    [
+                      "+",
+                      0,
+                      [
+                        "*",
+                        1,
+                        [
+                          "*",
+                          [
+                            "pow",
+                            "x",
+                            0
+                          ],
+                          [
+                            "pow",
+                            "y",
+                            4
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "*",
+                      4,
+                      [
+                        "*",
+                        [
+                          "pow",
+                          "x",
+                          1
+                        ],
+                        [
+                          "pow",
+                          "y",
+                          3
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "*",
+                    6,
+                    [
+                      "*",
+                      [
+                        "pow",
+                        "x",
+                        2
+                      ],
+                      [
+                        "pow",
+                        "y",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "*",
+                  4,
+                  [
+                    "*",
+                    [
+                      "pow",
+                      "x",
+                      3
+                    ],
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "*",
+                1,
+                [
+                  "*",
+                  [
+                    "pow",
+                    "x",
+                    4
+                  ],
+                  [
+                    "pow",
+                    "y",
+                    0
+                  ]
+                ]
+              ]
+            ],
+            "variables": [
+              "x",
+              "y"
+            ],
+            "version": "omega-infinity-2.0"
+          },
+          "challenge": {
+            "counterexample": {
+              "x": 0,
+              "y": 0
+            },
+            "lhs_value": 0,
+            "rhs_value": 1,
+            "status": "REFUTED"
+          },
+          "coefficients": [
+            1,
+            4,
+            6,
+            4,
+            1
+          ],
+          "status": "PROVED",
+          "verification": {
+            "scope": "universal polynomial identity",
+            "status": "VERIFIED",
+            "theorem_hash": "cc7b57433fb47141109451ab59a52581e09ddc01d4208d749ac5cdb34210431b"
+          }
+        },
+        "grammar": "binomial-interpolation",
+        "replay": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "cc7b57433fb47141109451ab59a52581e09ddc01d4208d749ac5cdb34210431b"
+        },
+        "round": 4,
+        "status": "VERIFIED"
+      },
+      {
+        "candidate": {
+          "degree": 5,
+          "grid_points": 126,
+          "invariants": [
+            {
+              "certificate": {
+                "degree_bounds": [
+                  1
+                ],
+                "grid_points": 2,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      1
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    4
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "c4c342a9a9d51d25ac8e07d284d3bd88c159bf1dc220d5e21488720b082b2ba0"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  2
+                ],
+                "grid_points": 3,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      2
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    4
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "891b7104f71e3cdaa361281c211afa8a046e8b0a33a7a4eb2a2c3a212d2ae1a4"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  3
+                ],
+                "grid_points": 4,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      3
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      3
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    4
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    3
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "a8e90620d54c9c80aba55563bc80d7ade09b0a0ba536832af2c1e3ee985cd1bf"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  4
+                ],
+                "grid_points": 5,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      4
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      4
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    4
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    4
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "2574a8d0966cb2841e9687617288d793027288acf5a37178907faf9381ac5403"
+              }
+            },
+            {
+              "certificate": {
+                "degree_bounds": [
+                  5
+                ],
+                "grid_points": 6,
+                "kind": "integer-polynomial-identity",
+                "lhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      5
+                    ]
+                  ]
+                ],
+                "rhs": [
+                  "+",
+                  0,
+                  [
+                    "*",
+                    1,
+                    [
+                      "pow",
+                      "y",
+                      5
+                    ]
+                  ]
+                ],
+                "variables": [
+                  "y"
+                ],
+                "version": "omega-infinity-2.0"
+              },
+              "mapping": [
+                [
+                  "+",
+                  "x",
+                  [
+                    "pow",
+                    "y",
+                    4
+                  ]
+                ],
+                "y"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    5
+                  ],
+                  1
+                ]
+              ],
+              "variables": [
+                "x",
+                "y"
+              ],
+              "verification": {
+                "scope": "universal polynomial identity",
+                "status": "VERIFIED",
+                "theorem_hash": "a59864c1554ec1c4c858e5dcfa7937e6a8738651af18e7b2102089e95978a61e"
+              }
+            }
+          ],
+          "monomials": 20,
+          "rank": 15,
+          "status": "COMPLETE",
+          "work": 39184
+        },
+        "grammar": "generated-polynomial-maps",
+        "replay": {
+          "status": "VERIFIED"
+        },
+        "round": 4,
+        "status": "VERIFIED"
+      }
+    ],
+    "scope": "registered proof-producing grammars; no unrestricted theorem guarantee",
+    "verified": 12
+  },
+  "exact_raw_canonical_and_brute": {
+    "lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      20
+    ],
+    "positive_inputs_checked": 111105,
+    "status": "PASS"
+  },
+  "external_drat_trim": {
+    "reason": "DRAT-trim executable not found",
+    "status": "UNAVAILABLE"
+  },
+  "gaussian": {
+    "gaussian_even_lords": 0.8701028687003147,
+    "gaussian_terminal_mass": {
+      "1": 0.023474585497246826,
+      "2": 0.24853937492989064,
+      "3": 0.003966127714386728,
+      "4": 0.039817029854304985,
+      "5": 0.005637798134576754,
+      "6": 0.22253763297023021,
+      "7": 0.0018407516624656685,
+      "8": 0.3990258608001939,
+      "9": 0.024970809525871607
+    },
+    "l1_error_on_reachable_support": 0.16492210778284683,
+    "status": "FINITE_APPROXIMATION",
+    "window_mass": 0.9698099710891672
+  },
+  "joint": {
+    "fourier_bound": 0.7755555455785551,
+    "independence_tv": "87183/15625000",
+    "joint": [
+      [
+        1,
+        0,
+        457
+      ],
+      [
+        1,
+        1,
+        478
+      ],
+      [
+        1,
+        2,
+        492
+      ],
+      [
+        1,
+        3,
+        461
+      ],
+      [
+        1,
+        4,
+        465
+      ],
+      [
+        1,
+        5,
+        494
+      ],
+      [
+        1,
+        6,
+        475
+      ],
+      [
+        2,
+        0,
+        3894
+      ],
+      [
+        2,
+        1,
+        3912
+      ],
+      [
+        2,
+        2,
+        3842
+      ],
+      [
+        2,
+        3,
+        3941
+      ],
+      [
+        2,
+        4,
+        4026
+      ],
+      [
+        2,
+        5,
+        3949
+      ],
+      [
+        2,
+        6,
+        3894
+      ],
+      [
+        3,
+        0,
+        248
+      ],
+      [
+        3,
+        1,
+        244
+      ],
+      [
+        3,
+        2,
+        237
+      ],
+      [
+        3,
+        3,
+        255
+      ],
+      [
+        3,
+        4,
+        246
+      ],
+      [
+        3,
+        5,
+        247
+      ],
+      [
+        3,
+        6,
+        259
+      ],
+      [
+        4,
+        0,
+        882
+      ],
+      [
+        4,
+        1,
+        910
+      ],
+      [
+        4,
+        2,
+        879
+      ],
+      [
+        4,
+        3,
+        928
+      ],
+      [
+        4,
+        4,
+        928
+      ],
+      [
+        4,
+        5,
+        921
+      ],
+      [
+        4,
+        6,
+        902
+      ],
+      [
+        5,
+        0,
+        468
+      ],
+      [
+        5,
+        1,
+        496
+      ],
+      [
+        5,
+        2,
+        475
+      ],
+      [
+        5,
+        3,
+        476
+      ],
+      [
+        5,
+        4,
+        489
+      ],
+      [
+        5,
+        5,
+        480
+      ],
+      [
+        5,
+        6,
+        476
+      ],
+      [
+        6,
+        0,
+        3373
+      ],
+      [
+        6,
+        1,
+        3308
+      ],
+      [
+        6,
+        2,
+        3320
+      ],
+      [
+        6,
+        3,
+        3303
+      ],
+      [
+        6,
+        4,
+        3299
+      ],
+      [
+        6,
+        5,
+        3333
+      ],
+      [
+        6,
+        6,
+        3295
+      ],
+      [
+        7,
+        0,
+        118
+      ],
+      [
+        7,
+        1,
+        108
+      ],
+      [
+        7,
+        2,
+        111
+      ],
+      [
+        7,
+        3,
+        102
+      ],
+      [
+        7,
+        4,
+        106
+      ],
+      [
+        7,
+        5,
+        114
+      ],
+      [
+        7,
+        6,
+        111
+      ],
+      [
+        8,
+        0,
+        4568
+      ],
+      [
+        8,
+        1,
+        4564
+      ],
+      [
+        8,
+        2,
+        4659
+      ],
+      [
+        8,
+        3,
+        4564
+      ],
+      [
+        8,
+        4,
+        4485
+      ],
+      [
+        8,
+        5,
+        4485
+      ],
+      [
+        8,
+        6,
+        4598
+      ],
+      [
+        9,
+        0,
+        278
+      ],
+      [
+        9,
+        1,
+        266
+      ],
+      [
+        9,
+        2,
+        271
+      ],
+      [
+        9,
+        3,
+        256
+      ],
+      [
+        9,
+        4,
+        242
+      ],
+      [
+        9,
+        5,
+        262
+      ],
+      [
+        9,
+        6,
+        275
+      ]
+    ],
+    "sieved_mass": 85714,
+    "sieved_terminal_counts": {
+      "1": 2865,
+      "2": 23564,
+      "3": 1488,
+      "4": 5468,
+      "5": 2892,
+      "6": 19858,
+      "7": 652,
+      "8": 27355,
+      "9": 1572
+    }
+  },
+  "modular_witness_checks": 81,
+  "moments": {
+    "canonical_log10_scale": 0.45597630328767935,
+    "collision_constant": 0.10813009110031732,
+    "covariance": [
+      [
+        "31/25",
+        "-7/50",
+        "-3/50"
+      ],
+      [
+        "-7/50",
+        "11/25",
+        "-1/25"
+      ],
+      [
+        "-3/50",
+        "-1/25",
+        "9/100"
+      ]
+    ],
+    "determinant": "431/10000",
+    "entropy_constant_bits": 3.8732025953117475,
+    "mean": [
+      "3/5",
+      "2/5",
+      "1/10"
+    ],
+    "parity_chernoff_factor": "67/80"
+  },
+  "native_affine": {
+    "differential_cases": 80,
+    "status": "PASS"
+  },
+  "native_build": {
+    "executable": "/tmp/omega_native_3/omega_full",
+    "executable_sha256": "690fabbfc7cb3cd2ce015933f0279550ee4fc3dd16987d07a7aaf20a1b3d90bf",
+    "source_sha256": "201897a5415b42f304094527502d3c36ada9f14c13fd3763b2726bce4ecee052",
+    "status": "BUILT"
+  },
+  "native_invariant_discovery": {
+    "degree": 2,
+    "grid_points": 9,
+    "invariants": [
+      {
+        "certificate": {
+          "degree_bounds": [
+            1,
+            2
+          ],
+          "grid_points": 6,
+          "kind": "integer-polynomial-identity",
+          "lhs": [
+            "+",
+            [
+              "+",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  -1,
+                  [
+                    "pow",
+                    [
+                      "+",
+                      "y",
+                      1
+                    ],
+                    1
+                  ]
+                ]
+              ],
+              [
+                "*",
+                -2,
+                [
+                  "pow",
+                  [
+                    "+",
+                    "x",
+                    "y"
+                  ],
+                  1
+                ]
+              ]
+            ],
+            [
+              "*",
+              1,
+              [
+                "pow",
+                [
+                  "+",
+                  "y",
+                  1
+                ],
+                2
+              ]
+            ]
+          ],
+          "rhs": [
+            "+",
+            [
+              "+",
+              [
+                "+",
+                0,
+                [
+                  "*",
+                  -1,
+                  [
+                    "pow",
+                    "y",
+                    1
+                  ]
+                ]
+              ],
+              [
+                "*",
+                -2,
+                [
+                  "pow",
+                  "x",
+                  1
+                ]
+              ]
+            ],
+            [
+              "*",
+              1,
+              [
+                "pow",
+                "y",
+                2
+              ]
+            ]
+          ],
+          "variables": [
+            "x",
+            "y"
+          ],
+          "version": "omega-infinity-2.0"
+        },
+        "mapping": [
+          [
+            "+",
+            "x",
+            "y"
+          ],
+          [
+            "+",
+            "y",
+            1
+          ]
+        ],
+        "terms": [
+          [
+            [
+              0,
+              1
+            ],
+            -1
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            -2
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            1
+          ]
+        ],
+        "variables": [
+          "x",
+          "y"
+        ],
+        "verification": {
+          "scope": "universal polynomial identity",
+          "status": "VERIFIED",
+          "theorem_hash": "cfba28638888b755c0ca40f58afdb364c7652151c2b7168a0c845e05fe68d1d5"
+        }
+      }
+    ],
+    "monomials": 5,
+    "rank": 4,
+    "status": "COMPLETE",
+    "work": 150
+  },
+  "native_rational_and_signed": {
+    "rational_cases": 40,
+    "signed_convolution_cases": 40,
+    "status": "PASS"
+  },
+  "native_rup_mixed": {
+    "output": "VERIFIED 1376 8230371",
+    "scope": "native RUP addition checker",
+    "status": "VERIFIED"
+  },
+  "native_weighted": {
+    "lengths": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "states": 14127,
+    "status": "PASS"
+  },
+  "neighborhood": {
+    "direct_energy": "56232457804448869/312500000000000000",
+    "iid_reference": "19/8",
+    "sqrt_energy_upper_bound": 4.067267408582719,
+    "unit_tv": "1176861409/10000000000",
+    "window_energy": "8551806881/4000000000"
+  },
+  "obstructions": {
+    "entropy_compensation": {
+      "fixed_output": "2457657249498926627656986854040603528528134255042399745352342667549231273674022327388028224852321028155104639514412199328907700204811907007559648392700998982471523647787033530476789760000000000000000000000000000000000000000",
+      "tests": 100
+    },
+    "fixed_points": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "parity_escape": [
+      1512,
+      10,
+      1
+    ],
+    "reserve_escape": [
+      408410100000,
+      128,
+      16,
+      6
+    ],
+    "spectral_collapse": {
+      "canonical_outputs": [
+        2,
+        32,
+        2,
+        12
+      ],
+      "inputs": [
+        12,
+        48,
+        54,
+        126
+      ]
+    }
+  },
+  "prime_extinction": {
+    "all_padded_strings": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+    "missing_digit_exception_upper_bound": 1062455955503499077355125288143118507316933810613577983898299846956369963605208731977538796176004,
+    "pnt_asymptotic_exception_scale": 0.027182169390056764,
+    "pnt_scale_is_not_finite_prime_bound": true,
+    "uniform_exception_bound": 0.00010624559555035018
+  },
+  "regeneration_bound": {
+    "block_digits": 2,
+    "failure_upper_bound": 1,
+    "uniform_bad_count": 2500,
+    "uniform_population": 2500
+  },
+  "seconds": 15.743387835000249,
+  "status": "PASS",
+  "transport": {
+    "even_lords_count": 89759907438213632574,
+    "length": 20,
+    "positive_population": 99999999999999999999,
+    "semantics": "transport uses padded strings including 0; terminal removes 0",
+    "stages": [
+      {
+        "collision_probability": "6079020605393440642594880054848234499/5000000000000000000000000000000000000000",
+        "entropy_bits": 10.265556510107993,
+        "entropy_loss_bits": 2.1584764794802567,
+        "leading_digit_counts": {
+          "1": 30108639990332200434,
+          "2": 17598112601341350891,
+          "3": 12508054527023404804,
+          "4": 9675826682690617879,
+          "5": 7921658237128782522,
+          "6": 6677753353535951661,
+          "7": 5827141434816862282,
+          "8": 5103580573553438786,
+          "9": 4579232599577390741
+        },
+        "modular": {
+          "125": {
+            "balance_tv": 0.29148613886773156,
+            "collision_deficit_bits": 0.05324438373018252,
+            "energy_in_exact": "375956840527686179137794294549893043/10000000000000000000000000000000000000",
+            "energy_out_exact": "4830466915145144680194039858637789531/10000000000000000000000000000000000000",
+            "ineligible_count": 2192454486308706476,
+            "input_tv": 0.08729346178898462,
+            "leakage": 0.6996268300886896,
+            "output_tv": 0.2894636362822099,
+            "zero_mass_rows": 0
+          },
+          "25": {
+            "balance_tv": 0.07040157432682126,
+            "collision_deficit_bits": 1.210895218441988e-13,
+            "energy_in_exact": "20988644264876793947704859/250000000000000000000000000000000000000",
+            "energy_out_exact": "7393478237185450175353728004937044409/250000000000000000000000000000000000000",
+            "ineligible_count": 1207241553705507786,
+            "input_tv": 1.1182968022438455e-07,
+            "leakage": 0.17197067129927948,
+            "output_tv": 0.07040157231039629,
+            "zero_mass_rows": 0
+          },
+          "5": {
+            "balance_tv": 0.014939882825141443,
+            "collision_deficit_bits": 0.0,
+            "energy_in_exact": "1/4768371582031250000000000000000000",
+            "energy_out_exact": "1186488686770952781157360477117051351/1250000000000000000000000000000000000000",
+            "ineligible_count": 620502159284597266,
+            "input_tv": 0.0,
+            "leakage": 0.030808942685797595,
+            "output_tv": 0.014939882825141457,
+            "zero_mass_rows": 0
+          }
+        },
+        "next_entropy_bits": 8.107080030627737,
+        "next_mean_reserve": 0.3192635820524123,
+        "next_reserve_histogram": {
+          "0": 70984195825645704463,
+          "1": 26120319505588291945,
+          "2": 2880543490134600802,
+          "3": 14812995141873310,
+          "4": 128183489529480
+        },
+        "next_states": 1394,
+        "population": 100000000000000000000,
+        "stage": 1,
+        "states": 12131,
+        "translation_defects": [
+          "8347683711375284347/100000000000000000000",
+          "14022521034798541363/100000000000000000000",
+          "15246862483952971779/50000000000000000000"
+        ]
+      },
+      {
+        "collision_probability": "6610516308494740206159141180086013923/1250000000000000000000000000000000000000",
+        "entropy_bits": 8.107080030627737,
+        "entropy_loss_bits": 1.9819420013762938,
+        "leading_digit_counts": {
+          "1": 20998435890393885197,
+          "2": 22601517844018626794,
+          "3": 15937221734588206856,
+          "4": 11213731815886211467,
+          "5": 9543502931662957410,
+          "6": 9104944590852340239,
+          "7": 3842321238313062312,
+          "8": 3786624898768257811,
+          "9": 2971699055516451914
+        },
+        "modular": {
+          "125": {
+            "balance_tv": 0.4911665531775757,
+            "collision_deficit_bits": 0.5685640196105073,
+            "energy_in_exact": "4830466915145144680194039858637789531/10000000000000000000000000000000000000",
+            "energy_out_exact": "28855330196251918244953948723554262441/12500000000000000000000000000000000000",
+            "ineligible_count": 11353814087438141116,
+            "input_tv": 0.2894636362822099,
+            "leakage": 1.281226979391952,
+            "output_tv": 0.5309734910002373,
+            "zero_mass_rows": 0
+          },
+          "25": {
+            "balance_tv": 0.18430018120559655,
+            "collision_deficit_bits": 0.042047404537337824,
+            "energy_in_exact": "7393478237185450175353728004937044409/250000000000000000000000000000000000000",
+            "energy_out_exact": "5171384665320502584465878693153395939/25000000000000000000000000000000000000",
+            "ineligible_count": 6232669125796183317,
+            "input_tv": 0.07040157231039629,
+            "leakage": 0.4520363773907765,
+            "output_tv": 0.18332463304079732,
+            "zero_mass_rows": 0
+          },
+          "5": {
+            "balance_tv": 0.050614632241144014,
+            "collision_deficit_bits": 0.0013687435787887111,
+            "energy_in_exact": "1186488686770952781157360477117051351/1250000000000000000000000000000000000000",
+            "energy_out_exact": "18548842241127920923283832112114794349/1250000000000000000000000000000000000000",
+            "ineligible_count": 3096512433724844723,
+            "input_tv": 0.014939882825141457,
+            "leakage": 0.1193488569845079,
+            "output_tv": 0.0519183259787806,
+            "zero_mass_rows": 0
+          }
+        },
+        "next_entropy_bits": 6.125138029251443,
+        "next_mean_reserve": 0.06641858615156915,
+        "next_reserve_histogram": {
+          "0": 93371472588042950576,
+          "1": 6615196208757183554,
+          "2": 13331203199865870
+        },
+        "next_states": 370,
+        "population": 100000000000000000000,
+        "stage": 2,
+        "states": 1394,
+        "translation_defects": [
+          "9073705359902254019/20000000000000000000",
+          "50839871294753342471/100000000000000000000",
+          "12522104401409942693/20000000000000000000"
+        ]
+      },
+      {
+        "collision_probability": "122563748069164383687090963553796597549/5000000000000000000000000000000000000000",
+        "entropy_bits": 6.125138029251443,
+        "entropy_loss_bits": 1.6687128866363716,
+        "leading_digit_counts": {
+          "1": 38948594140540343031,
+          "2": 30242956175345930183,
+          "3": 10046623735917118483,
+          "4": 7522280098796977500,
+          "5": 3057160153922487725,
+          "6": 2234648567187680608,
+          "7": 1989041372497038692,
+          "8": 2125319319494274394,
+          "9": 3833376436298149384
+        },
+        "modular": {
+          "125": {
+            "balance_tv": 0.5394797069080444,
+            "collision_deficit_bits": 1.7261451922386835,
+            "energy_in_exact": "28855330196251918244953948723554262441/12500000000000000000000000000000000000",
+            "energy_out_exact": "343727588969935984556877017670303082863/50000000000000000000000000000000000000",
+            "ineligible_count": 31816806676770060888,
+            "input_tv": 0.5309734910002373,
+            "leakage": 1.4326416359255933,
+            "output_tv": 0.7164992480354845,
+            "zero_mass_rows": 1
+          },
+          "25": {
+            "balance_tv": 0.24797233546971983,
+            "collision_deficit_bits": 0.27125281319655925,
+            "energy_in_exact": "5171384665320502584465878693153395939/25000000000000000000000000000000000000",
+            "energy_out_exact": "9681440525200819146753418080143648239/12500000000000000000000000000000000000",
+            "ineligible_count": 20112130691976463954,
+            "input_tv": 0.18332463304079732,
+            "leakage": 0.5836589583711125,
+            "output_tv": 0.32721894721184686,
+            "zero_mass_rows": 0
+          },
+          "5": {
+            "balance_tv": 0.12819427433706404,
+            "collision_deficit_bits": 0.02125097288068327,
+            "energy_in_exact": "18548842241127920923283832112114794349/1250000000000000000000000000000000000000",
+            "energy_out_exact": "136465182929561876636904056216021234677/1250000000000000000000000000000000000000",
+            "ineligible_count": 7315620207006841793,
+            "input_tv": 0.0519183259787806,
+            "leakage": 0.2983852861401791,
+            "output_tv": 0.14119580316087438,
+            "zero_mass_rows": 0
+          }
+        },
+        "next_entropy_bits": 4.456425142615071,
+        "next_mean_reserve": 0.011359597534788615,
+        "next_reserve_histogram": {
+          "0": 98864040246521138504,
+          "1": 1135959753478861496
+        },
+        "next_states": 126,
+        "population": 100000000000000000000,
+        "stage": 3,
+        "states": 370,
+        "translation_defects": [
+          "53660279266615944847/100000000000000000000",
+          "3262192553442686989/5000000000000000000",
+          "20554713015611528543/25000000000000000000"
+        ]
+      },
+      {
+        "collision_probability": "365688460220281486511135066772567514309/5000000000000000000000000000000000000000",
+        "entropy_bits": 4.456425142615071,
+        "entropy_loss_bits": 1.3801143675890564,
+        "leading_digit_counts": {
+          "1": 34897331566411630048,
+          "2": 21548455171496193168,
+          "3": 5158595563614078823,
+          "4": 5853324121706091771,
+          "5": 3621384086049770948,
+          "6": 5461227455210901864,
+          "7": 2547929391033141378,
+          "8": 17254906606529903571,
+          "9": 3656846037948288429
+        },
+        "modular": {
+          "125": {
+            "balance_tv": 0.47143005962336515,
+            "collision_deficit_bits": 2.977197807431101,
+            "energy_in_exact": "343727588969935984556877017670303082863/50000000000000000000000000000000000000",
+            "energy_out_exact": "471451308798963703178036127937594572237/25000000000000000000000000000000000000",
+            "ineligible_count": 48027781234989062762,
+            "input_tv": 0.7164992480354845,
+            "leakage": 1.318824491011377,
+            "output_tv": 0.8352513658706099,
+            "zero_mass_rows": 31
+          },
+          "25": {
+            "balance_tv": 0.4258007811795776,
+            "collision_deficit_bits": 0.827424966332671,
+            "energy_in_exact": "9681440525200819146753418080143648239/12500000000000000000000000000000000000",
+            "energy_out_exact": "37708389246958294907571551920632610243/12500000000000000000000000000000000000",
+            "ineligible_count": 41134148747300658974,
+            "input_tv": 0.32721894721184686,
+            "leakage": 1.0264106275645275,
+            "output_tv": 0.5618138951922234,
+            "zero_mass_rows": 0
+          },
+          "5": {
+            "balance_tv": 0.1207599890180967,
+            "collision_deficit_bits": 0.1494832928239275,
+            "energy_in_exact": "136465182929561876636904056216021234677/1250000000000000000000000000000000000000",
+            "energy_out_exact": "56304592861226350790483844510944268801/250000000000000000000000000000000000000",
+            "ineligible_count": 6815094939552490977,
+            "input_tv": 0.14119580316087438,
+            "leakage": 0.3127087362667255,
+            "output_tv": 0.18281982833170912,
+            "zero_mass_rows": 0
+          }
+        },
+        "next_entropy_bits": 3.076310775026015,
+        "next_mean_reserve": 0.00015549955941068837,
+        "next_reserve_histogram": {
+          "0": 99984450044058931164,
+          "1": 15549955941068836
+        },
+        "next_states": 49,
+        "population": 100000000000000000000,
+        "stage": 4,
+        "states": 126,
+        "translation_defects": [
+          "32258599618835663683/50000000000000000000",
+          "65194020037794216047/100000000000000000000",
+          "92479776163382964809/100000000000000000000"
+        ]
+      },
+      {
+        "collision_probability": "494513136828509827697496450946979062219/2500000000000000000000000000000000000000",
+        "entropy_bits": 3.076310775026015,
+        "entropy_loss_bits": 0.7076760934703517,
+        "leading_digit_counts": {
+          "1": 12637219643588878616,
+          "2": 20404713286505739313,
+          "3": 5026780245880285856,
+          "4": 4322113001471355304,
+          "5": 2765469537175196942,
+          "6": 14730501511330030513,
+          "7": 1120902067636773196,
+          "8": 36313581953426344824,
+          "9": 2678718752985395436
+        },
+        "modular": {
+          "125": {
+            "balance_tv": 0.30993768244284026,
+            "collision_deficit_bits": 4.31165222732264,
+            "energy_in_exact": "471451308798963703178036127937594572237/25000000000000000000000000000000000000",
+            "energy_out_exact": "128644548276846882168793688670108506177/5000000000000000000000000000000000000",
+            "ineligible_count": 50986649974468466022,
+            "input_tv": 0.8352513658706099,
+            "leakage": 0.9376836467755904,
+            "output_tv": 0.8893310290706214,
+            "zero_mass_rows": 61
+          },
+          "25": {
+            "balance_tv": 0.4287100825779754,
+            "collision_deficit_bits": 2.006000347252438,
+            "energy_in_exact": "37708389246958294907571551920632610243/12500000000000000000000000000000000000",
+            "energy_out_exact": "109529584262242148572375268794020791363/25000000000000000000000000000000000000",
+            "ineligible_count": 46713933906835243017,
+            "input_tv": 0.5618138951922234,
+            "leakage": 1.09698405435132,
+            "output_tv": 0.7094141855031957,
+            "zero_mass_rows": 0
+          },
+          "5": {
+            "balance_tv": 0.06279156172809569,
+            "collision_deficit_bits": 0.293038904594194,
+            "energy_in_exact": "56304592861226350790483844510944268801/250000000000000000000000000000000000000",
+            "energy_out_exact": "291322944874632509424278048793637720103/1250000000000000000000000000000000000000",
+            "ineligible_count": 6179325304143393296,
+            "input_tv": 0.18281982833170912,
+            "leakage": 0.14598928156550145,
+            "output_tv": 0.18371181925611396,
+            "zero_mass_rows": 0
+          }
+        },
+        "next_entropy_bits": 2.368634681555663,
+        "next_mean_reserve": 0.0,
+        "next_reserve_histogram": {
+          "0": 100000000000000000000
+        },
+        "next_states": 25,
+        "population": 100000000000000000000,
+        "stage": 5,
+        "states": 49,
+        "translation_defects": [
+          "3106683338198805031/4000000000000000000",
+          "37894215283825736579/50000000000000000000",
+          "4931997523628622391/5000000000000000000"
+        ]
+      },
+      {
+        "collision_probability": "167038180551067189210864724857683276279/625000000000000000000000000000000000000",
+        "entropy_bits": 2.368634681555663,
+        "entropy_loss_bits": 0.21469186525618822,
+        "leading_digit_counts": {
+          "1": 3596171383244272011,
+          "2": 22156014517930955427,
+          "3": 1894831040622837492,
+          "4": 4075770238334475398,
+          "5": 2683103330970169923,
+          "6": 21564693545528062986,
+          "7": 494608423885072770,
+          "8": 40997006251652207397,
+          "9": 2537801267831946596
+        },
+        "modular": {
+          "125": {
+            "balance_tv": 0.1886179092324205,
+            "collision_deficit_bits": 4.74032908222985,
+            "energy_in_exact": "128644548276846882168793688670108506177/5000000000000000000000000000000000000",
+            "energy_out_exact": "171892160516095476969676091132268468171/6250000000000000000000000000000000000",
+            "ineligible_count": 56495885675797939773,
+            "input_tv": 0.8893310290706214,
+            "leakage": 0.6466057646216725,
+            "output_tv": 0.9147876011909591,
+            "zero_mass_rows": 78
+          },
+          "25": {
+            "balance_tv": 0.39931343545425063,
+            "collision_deficit_bits": 2.4279234692510903,
+            "energy_in_exact": "109529584262242148572375268794020791363/25000000000000000000000000000000000000",
+            "energy_out_exact": "73688005189390767685046330955968773063/15625000000000000000000000000000000000",
+            "ineligible_count": 52420151774528688933,
+            "input_tv": 0.7094141855031957,
+            "leakage": 0.933087116213728,
+            "output_tv": 0.7343665721644577,
+            "zero_mass_rows": 3
+          },
+          "5": {
+            "balance_tv": 0.0554866335184684,
+            "collision_deficit_bits": 0.3022410785525057,
+            "energy_in_exact": "291322944874632509424278048793637720103/1250000000000000000000000000000000000000",
+            "energy_out_exact": "304242235933358239860456535427492940873/1250000000000000000000000000000000000000",
+            "ineligible_count": 6163778036286804416,
+            "input_tv": 0.18371181925611396,
+            "leakage": 0.15258227449322107,
+            "output_tv": 0.17961541337413464,
+            "zero_mass_rows": 0
+          }
+        },
+        "next_entropy_bits": 2.153942816299475,
+        "next_mean_reserve": 0.0,
+        "next_reserve_histogram": {
+          "0": 100000000000000000000
+        },
+        "next_states": 16,
+        "population": 100000000000000000000,
+        "stage": 6,
+        "states": 25,
+        "translation_defects": [
+          "21711930635267628999/25000000000000000000",
+          "19183011622424032189/25000000000000000000",
+          "12478580365918804309/12500000000000000000"
+        ]
+      }
+    ],
+    "terminal_counts": {
+      "1": 2453883089774786842,
+      "2": 25580469853045996937,
+      "3": 459497228261709548,
+      "4": 4076314525499563010,
+      "5": 541856585736777569,
+      "6": 22750971140093054378,
+      "7": 170739864681583860,
+      "8": 41428466445074581259,
+      "9": 2537801267831946596
+    }
+  },
+  "witness_audit": [
+    {
+      "coordinates": [
+        18,
+        39,
+        27
+      ],
+      "input_length": 53,
+      "input_sha256": "e59eed2f935a054fc127b12e7a9e24856ada50485369b80fa8a8f80b296fe17c",
+      "lengths": [
+        53,
+        47,
+        34,
+        17,
+        10,
+        7,
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "persistence": 13,
+      "terminal": 2
+    },
+    {
+      "coordinates": [
+        98,
+        102,
+        28
+      ],
+      "input_length": 112,
+      "input_sha256": "a364435d4cc436b9b125663cc34ddc3a9133b4b6a022ceee6581356b11668b1b",
+      "lengths": [
+        112,
+        102,
+        66,
+        35,
+        20,
+        10,
+        7,
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "persistence": 14,
+      "terminal": 2
+    },
+    {
+      "coordinates": [
+        740,
+        1433,
+        920
+      ],
+      "input_length": 1884,
+      "input_sha256": "315a20f2eb034022941a88792dcbcdac25a07bc4c330c07eac3141f951c197ac",
+      "lengths": [
+        1884,
+        1684,
+        928,
+        434,
+        199,
+        100,
+        47,
+        20,
+        9,
+        7,
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "persistence": 17,
+      "terminal": 2
+    },
+    {
+      "coordinates": [
+        7792,
+        5498,
+        2584
+      ],
+      "input_length": 7931,
+      "input_sha256": "f61914b55299bbae1315f5ea5ed666ed4f87d38345c5bf750d8fb8b21a9ac924",
+      "lengths": [
+        7931,
+        7153,
+        4007,
+        1818,
+        850,
+        373,
+        170,
+        88,
+        35,
+        20,
+        10,
+        7,
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "persistence": 19,
+      "terminal": 2
+    },
+    {
+      "coordinates": [
+        29885,
+        19972,
+        4948
+      ],
+      "input_length": 24896,
+      "input_sha256": "1bf27d30f1d08225905555a9a294ad5db944fdc7b3f859ecbca773b13aac24c7",
+      "lengths": [
+        24896,
+        22707,
+        12610,
+        5806,
+        2646,
+        1205,
+        554,
+        255,
+        118,
+        55,
+        29,
+        18,
+        11,
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "persistence": 20,
+      "terminal": 2
+    }
+  ]
+}

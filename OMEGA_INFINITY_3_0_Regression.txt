@@ -1,0 +1,28 @@
+NATIVE BUILD {"status": "BUILT", "executable": "/tmp/omega_native_3/omega_full", "source_sha256": "201897a5415b42f304094527502d3c36ada9f14c13fd3763b2726bce4ecee052", "executable_sha256": "690fabbfc7cb3cd2ce015933f0279550ee4fc3dd16987d07a7aaf20a1b3d90bf"}
+PASS native + CNF arithmetic conversion vs exhaustive counts 114 SAT 52 UNSAT 62
+PASS arbitrary precision model count 2^130 and certificate corruption
+PASS 80 sparse convolutions with >64-bit coefficients and 300 nonlinear transports
+PASS 15 synthesized power-sum proofs, 15 exact counterexamples, 15 statement tamper checks, multivariate identity
+PASS polynomial invariant synthesis, 3 maps including nonlinear, verified invariants 5
+EXTENSION SELFTEST PASS
+PASS exhaustive differential + count tampering 227
+PASS affine contradiction certificate
+PASS affine tampering rejection
+PASS factor and symbolic quotient tampering
+PASS symbolic population and universal base geometry
+PASS operator discovery and fresh-family transfer (in solver) 16
+PASS DRUP export, replay, tamper and SAT refusal
+PASS immutable ledger and fail-closed budget
+PASS forced recursive separator and missing branch rejection
+PASS compressed circuit 11 DAG nodes; 101 monomials; tamper rejection
+PASS multi-coordinate conservation forge 272
+ADVANCED SELFTEST PASS
+PASS 9,999 exact arithmetic / canonical / verifier checks
+PASS canonical enumeration and minimal reconstruction for L=1..8
+PASS 250 random coupled exact-count comparisons against brute force
+PASS raw persistence versus canonical terminal separation
+PASS DIMACS parsing, SAT, UNSAT, empty clause
+PASS coupled arithmetic UNSAT (Boolean constraint rules out arithmetic model)
+PASS certificate mutation, cross-problem rejection, budget UNKNOWN, immutable ledger integrity
+PASS 40 semantic quotient discoveries, exact count agreement, tamper rejection
+SELFTEST_SECONDS 0.566

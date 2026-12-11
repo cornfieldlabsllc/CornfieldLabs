@@ -1,0 +1,508 @@
+[
+  {
+    "mode": "raw",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "raw",
+          "target": [
+            99,
+            0,
+            0,
+            0
+          ],
+          "scope": [
+            0,
+            1
+          ]
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "b2d1bef034666748463eccaea6e61434adbb3343e193d21046798900646265d5",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  },
+  {
+    "mode": "canonical",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "canonical",
+          "target": [
+            99,
+            0,
+            0
+          ],
+          "scope": [
+            0,
+            1
+          ]
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "1a763b65bc75b59323387147b0893ed4cbb35b67ac91e0755ae956864f022b1a",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  },
+  {
+    "mode": "terminal",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "terminal",
+          "target": [
+            7
+          ],
+          "scope": [
+            0,
+            1
+          ]
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "8aa2efbdb681abdc3b4727dcec9d215841b3680b50bcaf2f73834464fe9355db",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  },
+  {
+    "mode": "product",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "product",
+          "target": 11,
+          "scope": [
+            0,
+            1
+          ]
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "b189c7eb4b6488fae36d7913db04eda24983dcfbc056e20d5175be99d6eeadd3",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  },
+  {
+    "mode": "product_mod",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "product_mod",
+          "target": [
+            7
+          ],
+          "scope": [
+            0,
+            1
+          ],
+          "modulus": 1208925819614629174706183
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "67437b478adaf084af2f16ebc77b71fbf079dd90c6be5cc3bf1b4f1e50e770ac",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  },
+  {
+    "mode": "persistence",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "persistence",
+          "target": [
+            99
+          ],
+          "scope": [
+            0,
+            1
+          ]
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "1819cb7b73989479be222b0874da7d15c252d2649a6898f1dfbcd5788e0cb7fb",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  },
+  {
+    "mode": "reserve",
+    "spec": {
+      "domains": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "constraints": [
+        {
+          "mode": "reserve",
+          "target": 9,
+          "scope": [
+            0,
+            1
+          ]
+        }
+      ],
+      "clauses": [
+        [
+          [
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ]
+    },
+    "proof_bundle": {
+      "version": "omega-infinity-2.0",
+      "problem_hash": "b1946cc2896f0ca0dc5e4d90b96f57c45e380fbb00fb92f32428568ac7295015",
+      "order": [
+        0,
+        1
+      ],
+      "cnf": "p cnf 10 21\n1 2 3 0\n-1 -2 0\n-1 -3 0\n-2 -3 0\n4 5 6 0\n-4 -5 0\n-4 -6 0\n-5 -6 0\n7 0\n-7 -1 8 0\n-7 -2 9 0\n-7 -3 10 0\n-8 -4 0\n-8 -5 0\n-8 -6 0\n-9 -4 0\n-9 -5 0\n-9 -6 0\n-10 -4 0\n-10 -5 0\n-10 -6 0\n",
+      "proof": "-8 0\n-9 0\n-10 0\n-7 -1 0\n-7 -2 0\n-7 -3 0\n-7 0\n0\n"
+    },
+    "arithmetic_verification": {
+      "status": "VERIFIED",
+      "additions": 8,
+      "work": 147,
+      "encoding": "independent arithmetic/Boolean frontier replay",
+      "proof_format": "addition-only DRAT / RUP"
+    },
+    "native_verification": {
+      "status": "VERIFIED",
+      "scope": "native RUP addition checker",
+      "output": "VERIFIED 8 710"
+    },
+    "external_checker": {
+      "status": "UNAVAILABLE",
+      "reason": "DRAT-trim executable not found"
+    }
+  }
+]
